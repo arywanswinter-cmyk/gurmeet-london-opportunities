@@ -526,26 +526,13 @@
     display: inline-flex;
     align-items: center;
   }
-  .select-wrap::after {
-    content: "";
-    position: absolute;
-    right: 10px;
-    width: 10px;
-    height: 10px;
-    pointer-events: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%236b6860' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-size: contain;
-  }
 
   .control-select {
-    appearance: none;
-    -webkit-appearance: none;
     height: 32px;
     background: var(--paper);
     border: 1px solid var(--hairline-med);
     border-radius: var(--radius-sm);
-    padding: 0 28px 0 10px;
+    padding: 0 10px;
     font-size: 0.74rem;
     font-weight: 500;
     font-family: inherit;
