@@ -1118,7 +1118,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-05
 - **Location**: Marylebone / Portland Place, Westminster (W1B 1AD) — 3.59 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Oxford Circus + 6 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTP259/education-projects-coordinator](https://www.jobs.ac.uk/job/DTP259/education-projects-coordinator)
+- **Direct Vacancy Application**: [https://www.fjwilson.com/job/riba-education-projects-coordinator-6085777](https://www.fjwilson.com/job/riba-education-projects-coordinator-6085777)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@riba.org`  
@@ -2525,31 +2525,26 @@ Gurmeet Kaur
 
 ---
 
-### [ART-20] London Metropolitan University — Casual - Specialist Letterpress Technical Demonstrator
-- **Remuneration**: £36,345 – £43,110 / yr (Part-Time · Fixed-Term)
-- **Match Rating**: 7.9 / 10 (Good Fit)
-- **Application Deadline**: 2027-01-04
-- **Location**: Arsenal, Islington (N7 8DB) — 6.13 mi from SW6
-- **Commute Route**: 36 min — Overground to West Brompton, Piccadilly Line from Earl's Court directly to Holloway Road + 4 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTS209/casual-specialist-letterpress-technical-demonstrator](https://www.jobs.ac.uk/job/DTS209/casual-specialist-letterpress-technical-demonstrator)
+### [ART-34] London Sinfonietta — Administration Officer
+- **Remuneration**: Up to £16,920 / yr (£28,200 FTE) (Part-Time (3 days/wk) · Permanent)
+- **Match Rating**: 8.1 / 10 (Strong Fit)
+- **Application Deadline**: 2027-01-06
+- **Location**: Camden / Mornington Crescent, Camden (NW1 1TT) — 4.67 mi from SW6
+- **Commute Route**: 38 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 12 min walk (estimate)
+- **Direct Vacancy Application**: [https://londonsinfonietta.org.uk/wp-content/uploads/2026/12/LS-Administration-Officer-Application-Pack-26-Draft-6.pdf](https://londonsinfonietta.org.uk/wp-content/uploads/2026/12/LS-Administration-Officer-Application-Pack-26-Draft-6.pdf)
 
 #### ✉️ Draft Speculative / Outreach Email (Verified Desk)
-**To**: `recruitment@londonmet.ac.uk`  
-**Subject**: `Application: Casual - Specialist Letterpress Technical Demonstrator — Gurmeet Kaur`
+**To**: `recruitment@londonsinfonietta.org.uk`\
+**Subject**: `Administration Officer — Gurmeet Kaur`
 
 ```text
-Dear London Metropolitan University Selection Panel,
+Dear London Sinfonietta Recruitment Team,
 
-I am writing to express my strong interest in the Casual - Specialist Letterpress Technical Demonstrator opportunity at London Metropolitan University.
+I’m interested in the part-time Administration Officer vacancy. As Producer of Education Programs at Museums Victoria, I coordinated work across teams, kept programmes on schedule and communicated with colleagues, artists and external partners. My work editing Culture Makers also strengthened my attention to detail and my ability to keep shared records and deadlines clear.
 
-Combining an MA in Poetry (Birch Family Scholar) from UEA, editorship of 'Culture Makers' (2025), and over four years producing exhibitions, live public events, and multi-channel cultural campaigns at Museums Victoria, I bring strong editorial judgement and hands-on production discipline to Casual - Specialist Letterpress Technical Demonstrator.
+I would welcome the chance to bring that experience to the office and programme support behind your concerts and learning work. I am relocating from Melbourne to London in February 2027 and would be happy to discuss arrangements for the January interviews.
 
-Alongside my BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE, I excel at turning complex cultural ideas into compelling audience programmes.
-
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is at https://gurmeet-kaur.com, and my CV is attached for your consideration.
-
-Warm regards,
-
+Best wishes,
 Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
@@ -2561,22 +2556,21 @@ Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
-Selection Panel
-London Metropolitan University
-Arsenal, London N7 8DB
+London Sinfonietta Recruitment Team
+Theatro Technis, 26 Crowndale Road
+London NW1 1TT
 
-Dear Selection Panel,
+Dear Recruitment Team,
 
-Re: Casual - Specialist Letterpress Technical Demonstrator
+I am applying for the Administration Officer position. My museums and education work has taught me how much a public programme depends on reliable administration, clear information and everyday follow-through. I would welcome the chance to support the small team behind the London Sinfonietta’s concerts, commissions and learning projects.
 
-I am delighted to apply for Casual - Specialist Letterpress Technical Demonstrator at London Metropolitan University. Having spent over four years shaping high-profile public cultural programmes at Museums Victoria and editing the anthology 'Culture Makers' (2025), I am drawn to the chance to focus on supporting hands-on letterpress, book-arts, and print craft workshops at London Metropolitan University.
+As Producer of Education Programs at Museums Victoria, I coordinated live programmes and learning resources with internal and external partners. For Threads, I helped agree a shared brief across teams with different responsibilities, then kept the work moving through clear communication and coordination. Editing Culture Makers called for similar care with timelines, contributors and revisions. These experiences would help me maintain records, follow up actions, and organise meetings and documentation for colleagues working across development, finance and artistic programmes.
 
-Trained with an MA in Poetry (Birch Family Scholar) from UEA and a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE, I pair editorial craft with practical delivery—running complex live event calendars, digital storytelling campaigns, and multi-partner stakeholder briefings without losing warmth or creative rigour.
+My background in secondary teaching has also made me attentive to safeguarding and practical access. I would bring that care to handling confidential information, supporting recruitment logistics and following the organisation’s finance and office procedures. I am relocating from Melbourne to London in February 2027 and would be glad to discuss interview arrangements and the start date.
 
-I am relocating from Melbourne to London in February 2027. I would welcome the opportunity to discuss how I can contribute to London Metropolitan University.
+Thank you for considering my application.
 
 Yours sincerely,
-
 Gurmeet Kaur
 ```
 
@@ -2585,10 +2579,10 @@ Gurmeet Kaur
 ### [ART-21] UCL — Multimedia Content Officer, DIU
 - **Remuneration**: £44,861 – £55,099 / yr (Full-Time · Permanent)
 - **Match Rating**: 8.2 / 10 (Strong Fit)
-- **Application Deadline**: 2026-12-20
+- **Application Deadline**: 2027-01-03
 - **Location**: Bloomsbury / Euston, Camden (WC1E 6BT) — 3.99 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 5 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTX100/multimedia-content-officer-diu](https://www.jobs.ac.uk/job/DTX100/multimedia-content-officer-diu)
+- **Direct Vacancy Application**: [https://www.ucl.ac.uk/about/work-at-ucl/search-jobs/details?jobId=50740&jobTitle=Multimedia+Content+Officer%2C+DIU](https://www.ucl.ac.uk/about/work-at-ucl/search-jobs/details?jobId=50740&jobTitle=Multimedia+Content+Officer%2C+DIU)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@ucl.ac.uk`  
@@ -2645,7 +2639,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-18
 - **Location**: St Katharine Docks / Wapping, Tower Hamlets (E1W 1LP) — 5.29 mi from SW6
 - **Commute Route**: 37 min — Overground to West Brompton, District Line to Tower Hill + 7 min walk to St Katharine Docks
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTT737/senior-events-manager](https://www.jobs.ac.uk/job/DTT737/senior-events-manager)
+- **Direct Vacancy Application**: [https://northeastern.wd1.myworkdayjobs.com/GBR_NULondonCareers/job/London-UK/Senior-Events-Manager_R143531](https://northeastern.wd1.myworkdayjobs.com/GBR_NULondonCareers/job/London-UK/Senior-Events-Manager_R143531)
 
 #### ✉️ Draft Speculative / Outreach Email (Named Contact)
 **To**: `suzi.broadaway@nulondon.ac.uk`  
@@ -6375,7 +6369,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-03
 - **Location**: South Kensington, Westminster (SW7 2AZ) — 1.67 mi from SW6
 - **Commute Route**: 15 min — Overground to West Brompton, District Line 2 stops to South Kensington + 5 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTW790/learning-designer](https://www.jobs.ac.uk/job/DTW790/learning-designer)
+- **Direct Vacancy Application**: [https://www.imperial.ac.uk/jobs/search-jobs/apply/index.php?jobId=PMMFK026203F3VBQB8NLOV4CQ-30301&langCode=en_GB](https://www.imperial.ac.uk/jobs/search-jobs/apply/index.php?jobId=PMMFK026203F3VBQB8NLOV4CQ-30301&langCode=en_GB)
 
 #### ✉️ Draft Speculative / Outreach Email (Named Contact)
 **To**: `t.zoubir@imperial.ac.uk`  
@@ -8757,7 +8751,7 @@ Coordinating a multi-partner public symposium on migration, civic belonging, and
 - **Application Deadline**: 2027-01-05
 - **Location**: Bloomsbury / Russell Square, Camden (WC1B 5JP) — 4.05 mi from SW6
 - **Commute Route**: 30 min — Overground to West Brompton, Piccadilly Line from Earl's Court to Russell Square + 4 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTW070/research-fellow-in-international-law-and-sanctions](https://www.jobs.ac.uk/job/DTW070/research-fellow-in-international-law-and-sanctions)
+- **Direct Vacancy Application**: [https://www.biicl.org/documents/13475_biicl_job_description_rf_sanctions_final.pdf](https://www.biicl.org/documents/13475_biicl_job_description_rf_sanctions_final.pdf)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `jobs@biicl.org`  
@@ -9966,7 +9960,7 @@ At Museums Victoria, I was creative producer for 'Threads', a stop-motion animat
 - **Application Deadline**: 2027-01-03
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk up to Houghton Street
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTQ930/head-of-country-programmes-and-senior-policy-fellow](https://www.jobs.ac.uk/job/DTQ930/head-of-country-programmes-and-senior-policy-fellow)
+- **Direct Vacancy Application**: [https://jobs.lse.ac.uk/Vacancies/W/5475/0/477109/15539/senior-policy-fellow-green-and-resilient-transitions](https://jobs.lse.ac.uk/Vacancies/W/5475/0/477109/15539/senior-policy-fellow-green-and-resilient-transitions)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `Gri.Hr@lse.ac.uk`  
@@ -10027,7 +10021,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-06
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk up to Houghton Street
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTP598/programme-manager-economic-analysis-for-green-and-resilient-transitions-initiative](https://www.jobs.ac.uk/job/DTP598/programme-manager-economic-analysis-for-green-and-resilient-transitions-initiative)
+- **Direct Vacancy Application**: [https://jobs.lse.ac.uk/Vacancies/W/4294/0/476915/15539/programme-manager-economic-analysis-for-green-and-resilient-transitions-initiative](https://jobs.lse.ac.uk/Vacancies/W/4294/0/476915/15539/programme-manager-economic-analysis-for-green-and-resilient-transitions-initiative)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `Gri.Hr@lse.ac.uk`  
@@ -10088,7 +10082,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-08
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk up to Houghton Street
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTR311/research-officer-health-and-conflict-in-the-middle-east-and-north-africa](https://www.jobs.ac.uk/job/DTR311/research-officer-health-and-conflict-in-the-middle-east-and-north-africa)
+- **Direct Vacancy Application**: [https://jobs.lse.ac.uk/Vacancies/W/2920/0/477204/15539/research-officer-health-and-conflict-in-the-middle-east-and-north-africa](https://jobs.lse.ac.uk/Vacancies/W/2920/0/477204/15539/research-officer-health-and-conflict-in-the-middle-east-and-north-africa)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `t.leone@lse.ac.uk`  
@@ -10149,7 +10143,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-13
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk to LSE Library
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTT823/academic-support-librarian-and-copyright-officer](https://www.jobs.ac.uk/job/DTT823/academic-support-librarian-and-copyright-officer)
+- **Direct Vacancy Application**: [https://jobs.lse.ac.uk/Vacancies/W/3959/0/477466/15539/academic-support-librarian-and-copyright-officer](https://jobs.lse.ac.uk/Vacancies/W/3959/0/477466/15539/academic-support-librarian-and-copyright-officer)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `w.j.lynwood@lse.ac.uk`  
@@ -10210,7 +10204,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-11
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk to Houghton Street
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTW967/foundation-partnerships-manager](https://www.jobs.ac.uk/job/DTW967/foundation-partnerships-manager)
+- **Direct Vacancy Application**: [https://jobs.lse.ac.uk/Vacancies/W/1501/0/477969/15539/foundation-partnerships-manager](https://jobs.lse.ac.uk/Vacancies/W/1501/0/477969/15539/foundation-partnerships-manager)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `j.mackelworth@lse.ac.uk`  
@@ -10271,7 +10265,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-17
 - **Location**: Bloomsbury, Camden (WC1E 6BT) — 3.99 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 3 min walk to Gower Street
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU508/engagement-manager](https://www.jobs.ac.uk/job/DTU508/engagement-manager)
+- **Direct Vacancy Application**: [https://www.ucl.ac.uk/about/work-at-ucl/search-jobs/details?jobId=50490&jobTitle=Engagement+Manager](https://www.ucl.ac.uk/about/work-at-ucl/search-jobs/details?jobId=50490&jobTitle=Engagement+Manager)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `lccos-recruitment@ucl.ac.uk`  
@@ -10332,7 +10326,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-13
 - **Location**: Strand / Somerset House, Westminster (WC2R 0RN) — 3.76 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Temple + 4 min walk to Somerset House
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU830/international-administrator-maternity-cover](https://www.jobs.ac.uk/job/DTU830/international-administrator-maternity-cover)
+- **Direct Vacancy Application**: [https://ce0942li.webitrent.com/ce0942li_webrecruitment/wrd/run/ETREC107GF.open?LANG=USA&VACANCY_ID=6270063h7X&WVID=7234972FGb](https://ce0942li.webitrent.com/ce0942li_webrecruitment/wrd/run/ETREC107GF.open?LANG=USA&VACANCY_ID=6270063h7X&WVID=7234972FGb)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `peoplequeries@courtauld.ac.uk`  
@@ -10393,7 +10387,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-15
 - **Location**: Bloomsbury / Malet Street, Camden (WC1E 7HX) — 3.95 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 5 min walk to Malet Street
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTV253/education-directorate-manager-12-month-maternity-leave-cover](https://www.jobs.ac.uk/job/DTV253/education-directorate-manager-12-month-maternity-leave-cover)
+- **Direct Vacancy Application**: [https://cis7.bbk.ac.uk/vacancy/education-directorate-manager-12month-maternity-leave-cover-624337.html](https://cis7.bbk.ac.uk/vacancy/education-directorate-manager-12month-maternity-leave-cover-624337.html)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `suzie.morris@bbk.ac.uk`  
@@ -10454,7 +10448,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-13
 - **Location**: Strand, Westminster (WC2R 2LS) — 3.82 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Temple + 4 min walk to Strand Campus
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU448/senior-pgr-manager](https://www.jobs.ac.uk/job/DTU448/senior-pgr-manager)
+- **Direct Vacancy Application**: [https://www.kcl.ac.uk/jobs/163945-senior-pgr-manager](https://www.kcl.ac.uk/jobs/163945-senior-pgr-manager)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@kcl.ac.uk`  
@@ -10515,7 +10509,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-07
 - **Location**: Holborn, Camden (WC1V 7EY) — 4.11 mi from SW6
 - **Commute Route**: 27 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Holborn + 3 min walk to High Holborn
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTV688/head-of-careers-education-and-college-partnership](https://www.jobs.ac.uk/job/DTV688/head-of-careers-education-and-college-partnership)
+- **Direct Vacancy Application**: [https://ual.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-1/spa-1/candidate/so/pm/6/pl/1/opp/12849-Head-of-Careers-Education-College-Partnership/en-GB](https://ual.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-1/spa-1/candidate/so/pm/6/pl/1/opp/12849-Head-of-Careers-Education-College-Partnership/en-GB)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@arts.ac.uk`  
@@ -10576,7 +10570,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-15
 - **Location**: Roehampton / Putney, Wandsworth (SW15 5PJ) — 3.08 mi from SW6
 - **Commute Route**: 24 min — Overground to Clapham Junction, rail to Barnes + 72/265 bus to Roehampton Lane (or 20 min cycle across Putney Bridge)
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU610/tutor-in-academic-english-part-time](https://www.jobs.ac.uk/job/DTU610/tutor-in-academic-english-part-time)
+- **Direct Vacancy Application**: [https://unroeli.webitrent.com/unroeli_webrecruitment/wrd/run/ETREC179GF.open?VACANCY_ID=931335EHhJ&WVID=636993DL04](https://unroeli.webitrent.com/unroeli_webrecruitment/wrd/run/ETREC179GF.open?VACANCY_ID=931335EHhJ&WVID=636993DL04)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `Leah.Smith@roehampton.ac.uk`  
@@ -10631,31 +10625,26 @@ Gurmeet Kaur
 
 ---
 
-### [UNI-12] University of Roehampton — Online Education and Partnerships Officer
-- **Remuneration**: £41,878 – £45,248 / yr (Full-Time · Permanent)
-- **Match Rating**: 8.6 / 10 (Strong Fit)
-- **Application Deadline**: 2026-12-18
-- **Location**: Roehampton / Putney, Wandsworth (SW15 5PJ) — 3.08 mi from SW6
-- **Commute Route**: 24 min — Overground to Clapham Junction, rail to Barnes + 72/265 bus to Roehampton Lane (or 20 min cycle, Hybrid)
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTR720/online-education-and-partnerships-officer](https://www.jobs.ac.uk/job/DTR720/online-education-and-partnerships-officer)
+### [UNI-41] King's College London (KCL) — Senior Programmes Officer (Arts & Humanities)
+- **Remuneration**: £39,755 – £41,445 / yr (Full-Time · Fixed-Term (to March 2028))
+- **Match Rating**: 8.8 / 10 (Strong Fit)
+- **Application Deadline**: 2027-01-04
+- **Location**: Strand Campus, Westminster (WC2R 2LS) — 3.82 mi from SW6
+- **Commute Route**: 25 min — Overground to West Brompton, District Line to Temple + 4 min walk to Strand Campus
+- **Direct Vacancy Application**: [https://www.kcl.ac.uk/jobs/164487-senior-programmes-officer](https://www.kcl.ac.uk/jobs/164487-senior-programmes-officer)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `scott.carter@roehampton.ac.uk`  
-**Subject**: `Application: Online Education and Partnerships Officer (Ref: RU05292) — Gurmeet Kaur`
+#### ✉️ Draft Speculative / Outreach Email (Named Contact)
+**To**: `amrit.gill@kcl.ac.uk`\
+**Subject**: `Senior Programmes Officer (164487) — Gurmeet Kaur`
 
 ```text
-Dear University of Roehampton Selection Panel,
+Dear Amrit Gill,
 
-I am writing to submit my application for the Online Education and Partnerships Officer (Roehampton Ref RU05292) position at University of Roehampton.
+I am interested in the Senior Programmes Officer vacancy in Arts and Humanities and plan to apply through King's recruitment portal. At Museums Victoria I coordinated learning programmes across multiple teams, supported and line-managed educators, and kept partner communications, programme budgets and delivery schedules on track.
 
-Combining four years managing digital and partner-delivered education programmes at Museums Victoria with Upper Second Class Honours (2:1) from LSE and Qualified Teacher Status (QTS), I am excited to apply for Online Education and Partnerships Officer (Ref: RU05292).
+My secondary teaching experience and postgraduate study in Poetry also shape how I would support students and academic staff. I am relocating from Melbourne to London in February 2027 and would welcome the opportunity to discuss the role and recruitment timeline.
 
-I bring disciplined academic-partnership coordination, clear stakeholder documentation, and deep enthusiasm for widening access through high-quality online learning.
-
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is available at https://gurmeet-kaur.com, and my CV is attached for your consideration.
-
-Warm regards,
-
+Kind regards,
 Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
@@ -10667,26 +10656,19 @@ Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
-Scott Carter & UK Partnerships Selection Panel
-University of Roehampton
-Roehampton Lane, London SW15 5PJ
-
-RE: Application for Online Education and Partnerships Officer (Roehampton Ref RU05292)
-
 Dear Members of the Selection Panel,
 
-I am writing to apply for the permanent Online Education and Partnerships Officer role at the University of Roehampton. Managing UK and global online education partnerships with academic rigour and commercial awareness matches my background spanning public education production, teaching, and institutional governance.
+I am applying for the Senior Programmes Officer role in the Faculty of Arts and Humanities. I bring experience coordinating learning programmes, managing educators and working with partners, alongside a strong interest in making academic processes easy for students and staff to navigate.
 
-During four years as Producer of Education Programs at Museums Victoria, I coordinated hybrid and digital learning programmes ('Threads', 'Culture Makers') across more than 240 partner schools, state curriculum bodies, and university collaborators. I oversaw partner service-level deliverables, quality assurance reviews, content rollouts, and stakeholder communications smoothly under tight academic calendars.
+At Museums Victoria I coordinated learning programmes that involved school partners, museum teams and external educators. My work included managing delivery schedules and budgets, supporting educators, and evaluating programmes after delivery. Working across teams taught me to agree responsibilities early, maintain clear records, and keep colleagues informed when schedules or requirements changed. I would bring that approach to coordinating programme delivery, preparing information for colleagues and supporting the team through assessment periods.
 
-My BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE equips me for strategic partnership governance, while my Qualified Teacher Status (QTS) and MA in Poetry (Birch Family Scholar) from UEA ensure strong command over online pedagogical standards and polished external reporting.
+As Head of Projects at Future First, I oversaw projects to widen access to careers and higher education. I worked with schools and other partners, supported staff and adapted delivery as educational requirements changed. I would apply that experience when advising students, escalating complex issues and supporting Programmes Officers in their day-to-day work.
 
-I look forward to supporting Roehampton's expanding online partnerships.
+My secondary teaching experience and MA in Poetry at the University of East Anglia give me perspectives on education from both sides of the classroom. I would welcome the opportunity to work with Arts and Humanities colleagues to support students throughout the academic year. I am relocating from Melbourne to London in February 2027 and would be glad to discuss the recruitment timeline.
 
-I am relocating from Melbourne to London in February 2027. Thank you for your time and consideration; I would welcome the opportunity to discuss my candidacy at interview.
+Thank you for considering my application.
 
 Yours sincerely,
-
 Gurmeet Kaur
 ```
 
@@ -10698,7 +10680,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-11
 - **Location**: Mile End, Tower Hamlets (E1 4NS) — 7.01 mi from SW6
 - **Commute Route**: 42 min — Overground to West Brompton, District Line direct eastbound to Mile End + 4 min walk to Mile End Campus
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU001/postdoctoral-research-associate-creative-skills-and-workforce](https://www.jobs.ac.uk/job/DTU001/postdoctoral-research-associate-creative-skills-and-workforce)
+- **Direct Vacancy Application**: [https://peoplespalaceprojects.org.uk/en/workwithus/postdoctoral-research-associate-creative-skills-and-workforce/](https://peoplespalaceprojects.org.uk/en/workwithus/postdoctoral-research-associate-creative-skills-and-workforce/)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr-recruitment@qmul.ac.uk`  
@@ -10759,7 +10741,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-05
 - **Location**: Mile End, Tower Hamlets (E1 4NS) — 7.01 mi from SW6
 - **Commute Route**: 42 min — Overground to West Brompton, District Line direct eastbound to Mile End + 4 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTW861/events-data-and-crm-lead](https://www.jobs.ac.uk/job/DTW861/events-data-and-crm-lead)
+- **Direct Vacancy Application**: [https://qmul-jobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11452-Events-Data-and-CRM-Lead/en-GB](https://qmul-jobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11452-Events-Data-and-CRM-Lead/en-GB)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr-recruitment@qmul.ac.uk`  
@@ -10820,7 +10802,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-22
 - **Location**: Poplar / Canary Wharf, Tower Hamlets (E14 6JE) — 7.25 mi from SW6
 - **Commute Route**: 38 min — Overground to West Brompton, District Line to Westminster, Jubilee Line to Canary Wharf + 8 min walk / DLR to All Saints
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTT786/lecturer-in-education-london](https://www.jobs.ac.uk/job/DTT786/lecturer-in-education-london)
+- **Direct Vacancy Application**: [https://jobs.cumbria.ac.uk/vacancy.aspx?ref=XX160126-R2](https://jobs.cumbria.ac.uk/vacancy.aspx?ref=XX160126-R2)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@cumbria.ac.uk`  
@@ -10881,7 +10863,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-03
 - **Location**: Clerkenwell / Northampton Square, Islington (EC1V 0HB) — 5.01 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Farringdon + 8 min walk to Northampton Square
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTW039/global-partnerships-lead-part-time](https://www.jobs.ac.uk/job/DTW039/global-partnerships-lead-part-time)
+- **Direct Vacancy Application**: [https://jobs.citystgeorges.ac.uk/en/sites/CX_1001/job/100648](https://jobs.citystgeorges.ac.uk/en/sites/CX_1001/job/100648)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@citystgeorges.ac.uk`  
@@ -11003,7 +10985,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-17
 - **Location**: Bloomsbury / Senate House, Camden (WC1E 7HU) — 3.91 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 5 min walk to Senate House
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTX104/project-coordinator-foundagent-project](https://www.jobs.ac.uk/job/DTX104/project-coordinator-foundagent-project)
+- **Direct Vacancy Application**: [https://www.jobs.london.ac.uk/Job/JobDetail?JobId=3355](https://www.jobs.london.ac.uk/Job/JobDetail?JobId=3355)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@london.ac.uk`  
@@ -11181,7 +11163,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-13
 - **Location**: Clerkenwell / Islington, Islington (EC1V 0HB) — 5.01 mi from SW6
 - **Commute Route**: 34 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Farringdon + 8 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU458/head-of-uk-student-recruitment-and-school](https://www.jobs.ac.uk/job/DTU458/head-of-uk-student-recruitment-and-school)
+- **Direct Vacancy Application**: [https://jobs.citystgeorges.ac.uk/en/sites/CX_1001/job/100672](https://jobs.citystgeorges.ac.uk/en/sites/CX_1001/job/100672)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@citystgeorges.ac.uk`  
@@ -11238,7 +11220,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-13
 - **Location**: Clerkenwell / Islington, Islington (EC1V 0HB) — 5.01 mi from SW6
 - **Commute Route**: 34 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Farringdon + 8 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTS465/uk-student-recruitment-and-schools-liaison-manager](https://www.jobs.ac.uk/job/DTS465/uk-student-recruitment-and-schools-liaison-manager)
+- **Direct Vacancy Application**: [https://jobs.citystgeorges.ac.uk/en/sites/CX_1001/job/100703](https://jobs.citystgeorges.ac.uk/en/sites/CX_1001/job/100703)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@citystgeorges.ac.uk`  
@@ -11295,7 +11277,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-10
 - **Location**: Clerkenwell / Islington, Islington (EC1V 0HB) — 5.01 mi from SW6
 - **Commute Route**: 34 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Farringdon + 8 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTV207/student-support-hub-adviser](https://www.jobs.ac.uk/job/DTV207/student-support-hub-adviser)
+- **Direct Vacancy Application**: [https://jobs.citystgeorges.ac.uk/en/sites/CX_1001/job/100476](https://jobs.citystgeorges.ac.uk/en/sites/CX_1001/job/100476)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@citystgeorges.ac.uk`  
@@ -11349,10 +11331,10 @@ Gurmeet Kaur
 ### [UNI-24] Goldsmiths, University of London — UK Student Recruitment Officer (Maternity Cover)
 - **Remuneration**: £39,297 – £42,473 / yr (Full-Time · Fixed-Term)
 - **Match Rating**: 9.2 / 10 (Top Match)
-- **Application Deadline**: 2026-12-09
+- **Application Deadline**: 2026-12-13
 - **Location**: New Cross, Lewisham (SE14 6NW) — 6.36 mi from SW6
 - **Commute Route**: 35 min — Overground to Clapham Junction, Windrush Overground directly to New Cross Gate + 5 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU445/uk-student-recruitment-officer-maternity-cover](https://www.jobs.ac.uk/job/DTU445/uk-student-recruitment-officer-maternity-cover)
+- **Direct Vacancy Application**: [https://jobs.gold.ac.uk/Vacancy.aspx?ref=075PS2026](https://jobs.gold.ac.uk/Vacancy.aspx?ref=075PS2026)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@gold.ac.uk`  
@@ -11409,7 +11391,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-13
 - **Location**: South Kensington, Westminster (SW7 2AZ) — 1.67 mi from SW6
 - **Commute Route**: 15 min — Overground to West Brompton, District Line 2 stops to South Kensington + 5 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTV076/senior-student-administrator-postgraduate-programmes](https://www.jobs.ac.uk/job/DTV076/senior-student-administrator-postgraduate-programmes)
+- **Direct Vacancy Application**: [https://www.imperial.ac.uk/jobs/search-jobs/apply/index.php?jobId=PMMFK026203F3VBQB8NLOV4CQ-30189&langCode=en_GB](https://www.imperial.ac.uk/jobs/search-jobs/apply/index.php?jobId=PMMFK026203F3VBQB8NLOV4CQ-30189&langCode=en_GB)
 
 #### ✉️ Draft Speculative / Outreach Email (Named Contact)
 **To**: `r.mangsat@imperial.ac.uk`  
@@ -11466,7 +11448,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-16
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk up to Houghton Street
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTV723/student-complaints-and-misconduct-case-handler](https://www.jobs.ac.uk/job/DTV723/student-complaints-and-misconduct-case-handler)
+- **Direct Vacancy Application**: [https://jobs.lse.ac.uk/Vacancies/W/6681/0/477798/15539/student-complaints-and-misconduct-case-handler](https://jobs.lse.ac.uk/Vacancies/W/6681/0/477798/15539/student-complaints-and-misconduct-case-handler)
 
 #### ✉️ Draft Speculative / Outreach Email (Named Contact)
 **To**: `a.mansell@lse.ac.uk`  
@@ -11523,7 +11505,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-18
 - **Location**: Bloomsbury / Euston, Camden (WC1E 6BT) — 3.99 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 5 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTW733/education-administrator-taught-programmes](https://www.jobs.ac.uk/job/DTW733/education-administrator-taught-programmes)
+- **Direct Vacancy Application**: [https://www.ucl.ac.uk/about/work-at-ucl/search-jobs/details?jobId=50742&jobTitle=Education+Administrator+%28Taught+Programmes%29](https://www.ucl.ac.uk/about/work-at-ucl/search-jobs/details?jobId=50742&jobTitle=Education+Administrator+%28Taught+Programmes%29)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@ucl.ac.uk`  
@@ -11580,7 +11562,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-02-04
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk up to Houghton Street
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTV625/research-assistant-public-economics-programme](https://www.jobs.ac.uk/job/DTV625/research-assistant-public-economics-programme)
+- **Direct Vacancy Application**: [https://jobs.lse.ac.uk/Vacancies/W/1577/0/477690/15539/research-assistant-public-economics-programme](https://jobs.lse.ac.uk/Vacancies/W/1577/0/477690/15539/research-assistant-public-economics-programme)
 
 #### ✉️ Draft Speculative / Outreach Email (Named Contact)
 **To**: `c.l.harman@lse.ac.uk`  
@@ -11637,7 +11619,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-18
 - **Location**: King's Cross, Camden (N1C 4DN) — 4.99 mi from SW6
 - **Commute Route**: 33 min — Overground to West Brompton, Piccadilly Line from Earl's Court directly to King's Cross St Pancras + 6 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTV463/lecturer-in-education-development-and-teacher-education](https://www.jobs.ac.uk/job/DTV463/lecturer-in-education-development-and-teacher-education)
+- **Direct Vacancy Application**: [https://tiism.jobs.people-first.com/jobs/details/recruitment%2Fjobdetails%2F261f0e4c-4bfa-4905-a1b1-1a23686b99d0](https://tiism.jobs.people-first.com/jobs/details/recruitment%2Fjobdetails%2F261f0e4c-4bfa-4905-a1b1-1a23686b99d0)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@iis.ac.uk`  
@@ -11688,31 +11670,26 @@ Gurmeet Kaur
 
 ---
 
-### [UNI-30] University of Roehampton — International Officer (Study Abroad and Full-Degree), Full time
-- **Remuneration**: £41,878 – £45,247 / yr (Full-Time · Permanent)
-- **Match Rating**: 9.0 / 10 (Top Match)
-- **Application Deadline**: 2026-12-15
-- **Location**: Roehampton / Putney, Wandsworth (SW15 5PU) — 2.88 mi from SW6
-- **Commute Route**: 22 min — Overground to Clapham Junction, South Western Railway to Barnes / Bus 72 to Roehampton
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTS143/international-officer-study-abroad-and-full-degree-full-time](https://www.jobs.ac.uk/job/DTS143/international-officer-study-abroad-and-full-degree-full-time)
+### [UNI-42] King's College London (KCL) — Work-based Learning Senior Support Officer
+- **Remuneration**: £39,755 – £44,685 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.9 / 10 (Strong Fit)
+- **Application Deadline**: 2027-01-03
+- **Location**: Waterloo Campus, Lambeth (SE1 9NH) — 3.82 mi from SW6
+- **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk
+- **Direct Vacancy Application**: [https://www.kcl.ac.uk/jobs/162765-work-based-learning-senior-support-officer](https://www.kcl.ac.uk/jobs/162765-work-based-learning-senior-support-officer)
 
 #### ✉️ Draft Speculative / Outreach Email (Named Contact)
-**To**: `gina.ralph@roehampton.ac.uk`  
-**Subject**: `Application: International Officer (Study Abroad and Full-Degree), Full time — Gurmeet Kaur`
+**To**: `Eleanor.hannan@kcl.ac.uk`\
+**Subject**: `Work-based Learning Senior Support Officer (162765) — Gurmeet Kaur`
 
 ```text
-Dear University of Roehampton Selection Panel,
+Dear Eleanor Hannan,
 
-I am writing to express my strong interest in the International Officer (Study Abroad and Full-Degree), Full time opportunity at University of Roehampton.
+I am interested in the Work-based Learning Senior Support Officer role and plan to apply through King's recruitment portal. As Head of Projects at Future First I led projects to widen access to careers and higher education, working with schools and partner organisations to reach learners who faced barriers to these opportunities.
 
-As a graduate of LSE with a BSc in International Relations and History (Upper Second Class Honours, 2:1) with an MA in Poetry (Birch Family Scholar) from UEA and four years delivering research-informed public programmes at Museums Victoria, I am excited to apply for International Officer (Study Abroad and Full-Degree), Full time at University of Roehampton.
+At Museums Victoria I coordinated learning activities, supported educators and evaluated programmes. I would welcome the chance to apply that experience to internships, placements and the Insights programme. I am relocating from Melbourne to London in February 2027 and would be glad to discuss the recruitment timeline.
 
-I bring proven project coordination, student and community outreach expertise, and clear institutional communication across busy academic calendars.
-
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is at https://gurmeet-kaur.com, and my CV is attached for your consideration.
-
-Warm regards,
-
+Kind regards,
 Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
@@ -11724,22 +11701,19 @@ Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
-Selection Panel
-University of Roehampton
-Roehampton / Putney, London SW15 5PU
+Dear Members of the Selection Panel,
 
-Dear Selection Panel,
+I am applying for the Work-based Learning Senior Support Officer role in King's Careers & Employability. I am interested in how internships, placements and shorter opportunities can help students understand different workplaces and make informed decisions about their next steps.
 
-Re: International Officer (Study Abroad and Full-Degree), Full time
+As Head of Projects at Future First, I led school-based widening-access projects that helped learners explore careers and higher education. I worked with school teams, funders and charity partners, adapted programme delivery as needs changed, and supported staff to communicate clearly with participating schools. This work showed me the value of straightforward guidance, well-planned logistics and accessible entry points for learners who may have had limited exposure to professional networks.
 
-I am pleased to apply for International Officer (Study Abroad and Full-Degree), Full time at University of Roehampton. As a alumna of LSE with a BSc in International Relations and History (Upper Second Class Honours, 2:1) with an MA in Poetry (Birch Family Scholar) from UEA and four years managing multi-stakeholder public engagement programmes at Museums Victoria, I am excited by the prospect of managing global study-abroad partnerships and international student outreach at the University of Roehampton.
+At Museums Victoria I coordinated education programmes with partners across the museum and the wider community. I supported educators, managed delivery schedules and budgets, and used evaluation to refine activities. I would bring the same care to tracking opportunities, responding to participant questions and keeping clear records that help the team understand uptake and improve access.
 
-At Museums Victoria, I coordinated concurrent institutional calendars, student and school outreach events, budgets, and collaborative partnerships across curatorial, academic, and community teams—delivering the 'Threads' animation and 'Culture Makers' (2025). Combined with my secondary teaching background, I communicate effortlessly with academics, prospective students, and external partners to advance institutional excellence.
+My secondary teaching experience in London and Melbourne informs how I support people who are learning to navigate unfamiliar systems. I would welcome the chance to apply that experience to the Insights programme and to other work-based learning opportunities for King's students and researchers. I am relocating from Melbourne to London in February 2027 and would be glad to discuss the recruitment timeline.
 
-I am relocating from Melbourne to London in February 2027. I would welcome the opportunity to discuss how I can contribute to University of Roehampton.
+Thank you for considering my application.
 
 Yours sincerely,
-
 Gurmeet Kaur
 ```
 
@@ -11751,7 +11725,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-09
 - **Location**: Mile End / Bethnal Green, Tower Hamlets (E1 4NS) — 7.01 mi from SW6
 - **Commute Route**: 38 min — Overground to West Brompton, District Line directly to Whitechapel / Mile End + 5 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU118/senior-research-and-innovation-analyst](https://www.jobs.ac.uk/job/DTU118/senior-research-and-innovation-analyst)
+- **Direct Vacancy Application**: [https://qmul-jobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11961-Senior-Research-Innovation-Analyst/en-GB](https://qmul-jobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11961-Senior-Research-Innovation-Analyst/en-GB)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@qmul.ac.uk`  
@@ -11808,7 +11782,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-15
 - **Location**: Greenwich, Greenwich (SE10 9LS) — 7.73 mi from SW6
 - **Commute Route**: 44 min — Overground to Clapham Junction, South Western Railway to Waterloo East, Southeastern Rail to Greenwich
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTX000/research-culture-data-and-evaluation-analyst](https://www.jobs.ac.uk/job/DTX000/research-culture-data-and-evaluation-analyst)
+- **Direct Vacancy Application**: [https://jobs.gre.ac.uk/Vacancy.aspx?ref=5505-E](https://jobs.gre.ac.uk/Vacancy.aspx?ref=5505-E)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@gre.ac.uk`  
@@ -11865,7 +11839,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-09
 - **Location**: Mile End / Bethnal Green, Tower Hamlets (E1 4NS) — 7.01 mi from SW6
 - **Commute Route**: 38 min — Overground to West Brompton, District Line directly to Whitechapel / Mile End + 5 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU460/library-planning-and-project-support-coordinator](https://www.jobs.ac.uk/job/DTU460/library-planning-and-project-support-coordinator)
+- **Direct Vacancy Application**: [https://qmul-jobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11971-Library-Planning-and-Project-Support-Coordinator/en-GB](https://qmul-jobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/3/opp/11971-Library-Planning-and-Project-Support-Coordinator/en-GB)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `hr@qmul.ac.uk`  
@@ -11922,7 +11896,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-03
 - **Location**: South Kensington, Westminster (SW7 2AZ) — 1.67 mi from SW6
 - **Commute Route**: 15 min — Overground to West Brompton, District Line 2 stops to South Kensington + 5 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTX108/network-coordinator](https://www.jobs.ac.uk/job/DTX108/network-coordinator)
+- **Direct Vacancy Application**: [https://www.imperial.ac.uk/jobs/search-jobs/apply/index.php?jobId=PMMFK026203F3VBQB8NLOV4CQ-30294&langCode=en_GB](https://www.imperial.ac.uk/jobs/search-jobs/apply/index.php?jobId=PMMFK026203F3VBQB8NLOV4CQ-30294&langCode=en_GB)
 
 #### ✉️ Draft Speculative / Outreach Email (Named Contact)
 **To**: `james.seddon@imperial.ac.uk`  
@@ -11979,7 +11953,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-03
 - **Location**: South Kensington, Westminster (SW7 2AZ) — 1.67 mi from SW6
 - **Commute Route**: 15 min — Overground to West Brompton, District Line 2 stops to South Kensington + 5 min walk
-- **Direct Vacancy Application**: [https://www.jobs.ac.uk/job/DTU447/research-operations-assistant](https://www.jobs.ac.uk/job/DTU447/research-operations-assistant)
+- **Direct Vacancy Application**: [https://www.imperial.ac.uk/jobs/search-jobs/apply/index.php?jobId=PMMFK026203F3VBQB8NLOV4CQ-30088&langCode=en_GB](https://www.imperial.ac.uk/jobs/search-jobs/apply/index.php?jobId=PMMFK026203F3VBQB8NLOV4CQ-30088&langCode=en_GB)
 
 #### ✉️ Draft Speculative / Outreach Email (Named Contact)
 **To**: `r.bowman@imperial.ac.uk`  
