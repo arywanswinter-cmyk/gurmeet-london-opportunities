@@ -6090,7 +6090,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-28
 - **Location**: Borough / Southwark, Southwark (SE1 1UN) — 4.34 mi from SW6
 - **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/caretrade-/building-independence-tutor-pathway-lead/1092690](https://www.charityjob.co.uk/jobs/caretrade-/building-independence-tutor-pathway-lead/1092690)
+- **Direct Vacancy Application**: [https://www.eteach.com/job/building-independence-tutor-pathway-lead-1584523](https://www.eteach.com/job/building-independence-tutor-pathway-lead-1584523)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@caretradeuk.org`  
@@ -6147,7 +6147,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-03
 - **Location**: Victoria / Belgravia, Westminster (SW1W 9SH) — 2.0 mi from SW6
 - **Commute Route**: 20 min — Overground to West Brompton, District Line to Victoria + 5 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/sophie-hayes-foundation-/programme-coordinator/1092842](https://www.charityjob.co.uk/jobs/sophie-hayes-foundation-/programme-coordinator/1092842)
+- **Direct Vacancy Application**: [https://www.sophiehayesfoundation.org/s/Programme-Coordinator-Candidate-Pack-1226.pdf](https://www.sophiehayesfoundation.org/s/Programme-Coordinator-Candidate-Pack-1226.pdf)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@sophiehayesfoundation.org`  
