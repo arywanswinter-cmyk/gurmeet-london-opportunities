@@ -593,54 +593,92 @@
     border: 1px solid #d5b456;
   }
 
+  .desk-only-lbl { display: inline; }
+  .mob-only-inline { display: none; }
+  .mob-util-bar { display: none; }
+
   /* ------------------------------------------------------------------
      MOBILE VIEW TOGGLE & RESPONSIVE CHROME (< 1024px)
      ------------------------------------------------------------------ */
   .mobile-view-toggle {
     display: none;
-    background: var(--paper-subtle);
+    background: var(--paper);
     border-bottom: 1px solid var(--hairline);
-    padding: 6px 14px;
-    gap: 6px;
+    padding: 6px 12px;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
     flex-shrink: 0;
+  }
+  .mob-seg-track {
+    flex: 1;
+    display: flex;
+    background: #efede7;
+    padding: 2px;
+    border-radius: 7px;
+    gap: 2px;
   }
   .mob-tab-btn {
     flex: 1;
-    height: 30px;
+    height: 28px;
     font-family: inherit;
-    font-size: 0.73rem;
+    font-size: 0.74rem;
     font-weight: 600;
-    border: 1px solid var(--hairline-med);
-    background: var(--paper);
+    border: none;
+    background: transparent;
     color: var(--mute);
-    border-radius: var(--radius-sm);
+    border-radius: 5px;
     cursor: pointer;
     text-align: center;
-    transition: all 0.14s ease;
+    transition: all 0.14s var(--ease);
   }
   .mob-tab-btn.active {
-    background: var(--ink);
-    color: #ffffff;
-    border-color: var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+    box-shadow: 0 1px 3px rgba(22, 22, 20, 0.12);
+  }
+  .mob-sort-btn {
+    height: 32px;
+    padding: 0 10px;
+    border: 1px solid var(--hairline-med);
+    background: var(--paper-subtle);
+    color: var(--ink);
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 0.72rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.14s ease;
+  }
+  .mob-sort-btn.salary-active {
+    background: var(--salary-bg);
+    border-color: var(--salary-border);
+    color: var(--salary-ink);
   }
 
   @media (max-width: 1023px) {
+    body { -webkit-tap-highlight-color: transparent; }
     .site-head {
-      height: 40px;
+      height: 44px;
       padding: 0 12px;
     }
-    .wordmark { font-size: 1.15rem; }
+    .wordmark { font-size: 1.24rem; }
     .brand-divider, .head-caption, .desktop-only-util { display: none; }
-    .head-dossier-btn { height: 26px; padding: 0 9px; font-size: 0.70rem; }
+    .head-dossier-btn { height: 28px; padding: 0 10px; font-size: 0.72rem; }
 
     .mob-filter-btn {
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      height: 26px;
-      padding: 0 8px;
+      height: 28px;
+      padding: 0 9px;
       font-family: inherit;
-      font-size: 0.70rem;
+      font-size: 0.72rem;
       font-weight: 500;
       color: var(--ink-secondary);
       background: var(--paper-subtle);
@@ -655,42 +693,96 @@
     }
 
     .cat-tabs {
-      padding: 0 8px;
+      padding: 0 10px;
+      scroll-snap-type: x proximity;
     }
     .cat-btn {
-      padding: 6px 8px;
-      font-size: 0.72rem;
+      padding: 7px 9px;
+      font-size: 0.74rem;
+      scroll-snap-align: start;
     }
-    .cat-btn.shortlist-tab { margin-left: 0; padding-left: 8px; }
+    .cat-btn.shortlist-tab { margin-left: 0; padding-left: 9px; }
 
     .toolbar-controls {
       display: none;
       flex-direction: column;
       align-items: stretch;
-      padding: 10px 12px;
-      gap: 8px;
+      padding: 10px 12px 12px;
+      gap: 9px;
+      background: var(--paper-subtle);
     }
     .toolbar-controls.mobile-open {
       display: flex;
     }
     .controls-left, .controls-right {
       width: 100%;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
     }
     .search-box, .search-box:focus-within {
       width: 100%;
     }
-    .select-wrap { flex: 1; }
-    .control-select { width: 100%; }
+    .search-input {
+      height: 38px;
+      font-size: 16px; /* Prevents iOS Safari zoom on focus */
+    }
+    .search-kbd { display: none !important; }
+    .select-wrap { flex: 1; min-width: 0; }
+    .control-select { width: 100%; height: 36px; font-size: 0.80rem; }
     .results-meta { display: none; }
+
+    .mob-util-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--hairline);
+    }
+    .mob-util-actions {
+      display: flex;
+      gap: 8px;
+    }
+    .mob-util-actions .btn-secondary {
+      flex: 1;
+      justify-content: center;
+      height: 34px;
+      font-size: 0.74rem;
+    }
+    .mob-boards-strip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+    .mob-boards-strip::-webkit-scrollbar { display: none; }
+    .mob-boards-label {
+      font-size: 0.66rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--mute);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .mob-board-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 4px 9px;
+      font-size: 0.71rem;
+      font-weight: 500;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--hairline-med);
+      border-radius: 99px;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
 
     .mobile-view-toggle {
       display: flex;
-      padding: 4px 12px;
-    }
-    .mob-tab-btn {
-      height: 27px;
-      font-size: 0.71rem;
     }
   }
 
@@ -1002,22 +1094,200 @@
     color: #ffffff !important;
   }
 
-  /* Mobile Ledger Column Adaptation */
-  @media (max-width: 1023px) {
-    thead th:first-child, tbody td:first-child { padding-left: 12px; padding-right: 6px; }
-    thead th:last-child, tbody td:last-child { padding-right: 12px; }
-    td, tbody th { padding: 11px 6px; }
-    .col-loc, .col-actions { display: none; }
-    .col-salary { width: 32% !important; }
-    .col-role { width: 47% !important; }
-    .col-dist { width: 21% !important; text-align: right !important; padding-right: 12px !important; }
-    .cell-dist { text-align: right; padding-right: 12px !important; }
-    .salary-badge-front { font-size: 0.76rem; }
-    .row-org { font-size: 0.79rem; }
-    .row-title { font-size: 0.72rem; }
-    .role-cell-flex { gap: 5px; }
+  /* Tablet Ledger Adaptation (768px–1023px) */
+  @media (max-width: 1023px) and (min-width: 768px) {
+    thead th:first-child, tbody td:first-child { padding-left: 16px; padding-right: 8px; }
+    thead th:last-child, tbody td:last-child { padding-right: 16px; }
+    .col-actions { display: none; }
+    .col-salary { width: 25% !important; }
+    .col-role { width: 43% !important; }
+    .col-loc { width: 18% !important; }
+    .col-dist { width: 14% !important; text-align: right !important; padding-right: 16px !important; }
+    .cell-dist { text-align: right; padding-right: 16px !important; }
+  }
+
+  /* Bespoke Phone Editorial Cards (<= 767px) */
+  .meta-left-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-width: 0;
+  }
+  .meta-right-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .mob-card-area, .mob-card-chevron { display: none; }
+  .dist-pill-sep { display: none; }
+
+  @media (max-width: 767px) {
+    .desk-only-lbl { display: none !important; }
+    .mob-only-inline { display: inline !important; }
+
+    .table-wrapper {
+      background: var(--bg-canvas);
+      padding: 10px 12px max(24px, env(safe-area-inset-bottom));
+    }
+    table, tbody {
+      display: block;
+      width: 100%;
+    }
+    thead { display: none; }
+    .col-loc, .col-actions { display: none !important; }
+
+    tbody tr {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      grid-template-areas:
+        "salary dist"
+        "role role";
+      row-gap: 9px;
+      column-gap: 8px;
+      background: var(--paper);
+      border: 1px solid var(--hairline);
+      border-radius: 10px;
+      padding: 12px 14px 11px;
+      margin-bottom: 9px;
+      box-shadow: 0 1px 2px rgba(22, 22, 20, 0.04);
+      position: relative;
+      transition: transform 0.12s var(--ease), border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+    tbody tr:hover { background: var(--paper); }
+    tbody tr:active { transform: scale(0.992); background: var(--paper-hover); }
+    tbody tr.active {
+      background: var(--paper);
+      border-color: rgba(22, 22, 20, 0.28);
+      box-shadow: 0 2px 10px rgba(22, 22, 20, 0.07), inset 3px 0 0 var(--ink);
+    }
+    tbody tr.active.is-g44 {
+      border-color: rgba(78, 28, 82, 0.42);
+      box-shadow: 0 2px 10px rgba(78, 28, 82, 0.12), inset 3px 0 0 var(--sector-g44);
+    }
+    tbody tr.empty-row {
+      display: block;
+      padding: 24px 16px;
+    }
+    tbody tr.empty-row td {
+      display: block;
+      padding: 12px 0 !important;
+    }
+
+    tbody td.cell-salary {
+      grid-area: salary;
+      width: auto !important;
+      padding: 0 !important;
+      align-self: center;
+      min-width: 0;
+    }
+    .salary-badge-front {
+      font-size: 0.94rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .cell-contract {
+      font-size: 0.71rem;
+      margin-top: 2px;
+      white-space: normal;
+      overflow: visible;
+      text-overflow: unset;
+    }
+
+    tbody td.cell-dist {
+      grid-area: dist;
+      width: auto !important;
+      padding: 0 36px 0 0 !important;
+      align-self: start;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+    .dist-pill-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--paper-subtle);
+      border: 1px solid var(--hairline);
+      border-radius: 99px;
+      padding: 3px 8px;
+      white-space: nowrap;
+    }
+    .dist-miles {
+      font-size: 0.71rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+    .dist-pill-sep {
+      display: inline;
+      font-size: 0.68rem;
+      color: var(--mute-light);
+    }
+    .dist-time {
+      display: inline;
+      font-size: 0.70rem;
+      margin-top: 0;
+      color: var(--mute);
+    }
+
+    tbody th.col-role {
+      grid-area: role;
+      width: auto !important;
+      padding: 9px 0 0 !important;
+      border-top: 1px solid var(--hairline);
+    }
+    .role-cell-flex { display: block; }
+    .save-toggle {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 34px;
+      height: 34px;
+      margin: 0;
+      border-radius: 8px;
+    }
+    .save-toggle svg { width: 16px; height: 16px; }
+    .row-org {
+      font-size: 0.88rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    .row-title {
+      font-size: 0.79rem;
+      line-height: 1.38;
+      margin-top: 2px;
+    }
+    .row-meta-line {
+      margin-top: 8px;
+      font-size: 0.71rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: nowrap;
+      gap: 8px;
+    }
     .meta-sep { display: none; }
-    .row-meta-line { gap: 2px 7px; }
+    .meta-left-group {
+      flex: 1;
+      overflow: hidden;
+    }
+    .mob-card-area {
+      display: inline;
+      color: var(--mute);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .meta-right-group {
+      flex-shrink: 0;
+      color: var(--mute);
+    }
+    .mob-card-chevron {
+      display: inline-block;
+      font-size: 0.88rem;
+      color: var(--mute-light);
+      line-height: 1;
+    }
   }
 
   /* ------------------------------------------------------------------
@@ -1068,7 +1338,7 @@
     align-items: center;
     gap: 6px;
     min-width: 0;
-    max-width: calc(100% - 136px);
+    max-width: calc(100% - 140px);
     background: rgba(255, 255, 255, 0.94);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
@@ -1102,10 +1372,69 @@
   }
 
   .map-actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 500;
     display: flex;
     gap: 5px;
     pointer-events: auto;
-    flex-shrink: 0;
+  }
+
+  @media (max-width: 767px) {
+    .map-pane {
+      height: 38%;
+      min-height: 195px;
+      max-height: 280px;
+    }
+    .map-overlay-bar {
+      top: 10px;
+      left: 10px;
+      right: 10px;
+    }
+    .map-badge {
+      max-width: 100%;
+    }
+    .map-actions {
+      top: auto;
+      right: auto;
+      bottom: 26px;
+      left: 10px;
+    }
+    .focus-card {
+      padding: 13px 16px 12px;
+    }
+    .focus-title {
+      font-size: 1.24rem;
+    }
+    .focus-metrics {
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 12px;
+      padding: 10px 12px;
+    }
+    .focus-metrics .metric-cell:first-child {
+      grid-column: 1 / -1;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .focus-metrics .metric-cell:nth-child(2) {
+      border-left: none;
+      padding-left: 0;
+    }
+    .focus-footer {
+      padding: 10px 14px max(10px, env(safe-area-inset-bottom));
+    }
+    .focus-actions {
+      flex-wrap: nowrap;
+      gap: 6px;
+    }
+    .focus-actions .btn-primary,
+    .focus-actions .btn-secondary,
+    .focus-actions .btn-portal-cta {
+      height: 34px;
+      padding: 0 10px;
+      font-size: 0.73rem;
+    }
   }
 
   .map-tool-btn {
@@ -1794,21 +2123,84 @@
       border: none;
       border-radius: 0;
     }
-    .app-modal-header { padding: 12px 14px 10px; }
-    .app-modal-title { font-size: 1.18rem; }
+    .app-modal-header {
+      padding: 11px 14px 10px;
+      gap: 10px;
+    }
+    .app-modal-kicker {
+      font-size: 0.67rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .app-modal-title {
+      font-size: 1.15rem;
+      line-height: 1.2;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .app-modal-meta {
+      margin-top: 6px;
+      gap: 6px;
+      font-size: 0.72rem;
+    }
     .app-modal-tabs {
       overflow-x: auto;
       flex-wrap: nowrap;
       scrollbar-width: none;
       padding: 0 10px;
+      gap: 2px;
+      justify-content: space-between;
     }
     .app-modal-tabs::-webkit-scrollbar { display: none; }
-    .app-tab-btn { white-space: nowrap; flex-shrink: 0; padding: 9px 11px; font-size: 0.73rem; }
-    .app-modal-body { padding: 12px 10px; }
-    .letter-paper { padding: 18px 16px; font-size: 0.96rem; line-height: 1.6; }
-    .email-paper { padding: 14px 14px; }
-    .app-modal-footer { padding: 10px 14px; gap: 8px; }
-    .btn-modal-action { height: 30px; padding: 0 10px; font-size: 0.71rem; }
+    .app-tab-btn {
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 9px 10px;
+      font-size: 0.74rem;
+    }
+    .app-tab-btn.active::after {
+      left: 8px;
+      right: 8px;
+    }
+    .app-modal-body { padding: 12px 12px 20px; }
+    .letter-paper { padding: 20px 18px; font-size: 1.02rem; line-height: 1.66; }
+    .email-paper { padding: 14px 15px; }
+    .email-body-text { padding: 14px; font-size: 0.87rem; }
+    .star-card { padding: 14px 15px; }
+    .star-card-title { font-size: 1.04rem; }
+    .star-body-text { font-size: 0.87rem; }
+    .app-modal-footer {
+      padding: 9px 12px max(9px, env(safe-area-inset-bottom));
+      gap: 6px;
+      flex-wrap: nowrap;
+    }
+    .modal-actions-left {
+      gap: 6px;
+      flex-wrap: nowrap;
+      min-width: 0;
+    }
+    .modal-nav-right {
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .modal-counter {
+      min-width: 32px;
+      font-size: 0.71rem;
+    }
+    .btn-modal-action {
+      height: 33px;
+      padding: 0 9px;
+      font-size: 0.72rem;
+      gap: 4px;
+    }
+    .btn-modal-action.nav-step-btn {
+      width: 32px;
+      padding: 0;
+      justify-content: center;
+    }
   }
 
   /* ------------------------------------------------------------------
@@ -1903,7 +2295,7 @@
     flex-shrink: 0;
   }
   .drawer-footer {
-    padding: 11px 16px;
+    padding: 11px 14px max(11px, env(safe-area-inset-bottom));
     border-top: 1px solid var(--hairline);
     display: flex;
     gap: 7px;
@@ -1914,9 +2306,9 @@
   .drawer-footer .btn-primary,
   .drawer-footer .btn-secondary,
   .drawer-footer .btn-portal-cta {
-    height: 32px;
+    height: 34px;
     padding: 0 10px;
-    font-size: 0.72rem;
+    font-size: 0.73rem;
   }
 
   /* ------------------------------------------------------------------
@@ -2086,13 +2478,32 @@
           </select>
         </div>
       </div>
+
+      <!-- Mobile-only Utility Access inside Filter Sheet -->
+      <div class="mob-util-bar">
+        <div class="mob-util-actions">
+          <button type="button" class="btn-secondary" onclick="exportShortlist()">Export Shortlist</button>
+          <a class="btn-secondary" href="gurmeet-london-application-pack.md" target="_blank" download>Download .md</a>
+        </div>
+        <div class="mob-boards-strip" aria-label="Live UK Job Boards">
+          <span class="mob-boards-label">Live Boards:</span>
+          <a class="mob-board-chip" href="https://www.artsjobs.org.uk/jobs/search" target="_blank" rel="noopener">ArtsJobs &nearr;</a>
+          <a class="mob-board-chip" href="https://www.museumsassociation.org/careers/find-a-job/" target="_blank" rel="noopener">Museums Assoc. &nearr;</a>
+          <a class="mob-board-chip" href="https://www.nationalmuseums.org.uk/jobs/" target="_blank" rel="noopener">NMDC Jobs &nearr;</a>
+          <a class="mob-board-chip" href="https://teaching-vacancies.service.gov.uk/jobs?location=SW6+2ZH&amp;radius=5" target="_blank" rel="noopener">DfE SW6 &nearr;</a>
+          <a class="mob-board-chip" href="https://www.tes.com/jobs/browse/london" target="_blank" rel="noopener">TES London &nearr;</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- MOBILE VIEW TOGGLE (< 1024px) -->
+  <!-- MOBILE VIEW TOGGLE & 1-TAP SORT (< 1024px) -->
   <nav class="mobile-view-toggle" aria-label="Mobile View Selector">
-    <button type="button" id="mobTabList" class="mob-tab-btn active" onclick="setMobileView('list')">Directory (<span id="mobCount">50</span>)</button>
-    <button type="button" id="mobTabMap" class="mob-tab-btn" onclick="setMobileView('map')">Commute Map</button>
+    <div class="mob-seg-track">
+      <button type="button" id="mobTabList" class="mob-tab-btn active" onclick="setMobileView('list')">List (<span id="mobCount">50</span>)</button>
+      <button type="button" id="mobTabMap" class="mob-tab-btn" onclick="setMobileView('map')">Commute Map</button>
+    </div>
+    <button type="button" id="mobQuickSortBtn" class="mob-sort-btn" onclick="toggleMobileQuickSort()" title="Toggle between Nearest to SW6 and Highest Salary">Nearest &uarr;</button>
   </nav>
 
   <!-- 3. SPLIT WORKSPACE -->
@@ -2125,10 +2536,10 @@
             <span class="badge-home-dot" aria-hidden="true"></span>
             <span class="badge-org-name">Imperial Wharf (SW6)</span>
           </div>
-          <div class="map-actions">
-            <button type="button" class="map-tool-btn" onclick="fitActiveCategory()" title="Reset map zoom to view all filtered opportunities">Fit all</button>
-            <button type="button" class="map-tool-btn" onclick="map.setView([IMPERIAL_WHARF.lat, IMPERIAL_WHARF.lng], 13)" title="Center on Imperial Wharf SW6">SW6 Base</button>
-          </div>
+        </div>
+        <div class="map-actions">
+          <button type="button" class="map-tool-btn" onclick="fitActiveCategory()" title="Reset map zoom to view all filtered opportunities">Fit all</button>
+          <button type="button" class="map-tool-btn" onclick="map.setView([IMPERIAL_WHARF.lat, IMPERIAL_WHARF.lng], 13)" title="Center on Imperial Wharf SW6">SW6 Base</button>
         </div>
       </div>
 
@@ -2177,19 +2588,19 @@
     <nav class="app-modal-tabs" aria-label="Dossier Section Tabs">
       <button type="button" class="app-tab-btn active" id="tabBtnCover" onclick="switchAppTab('cover')">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2H4a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 4 14h8a1.5 1.5 0 0 0 1.5-1.5V6L9.5 2z"/><path d="M9.5 2v4h4M5.5 8.5h5M5.5 11h3.5"/></svg>
-        Cover Letter
+        <span class="desk-only-lbl">Cover </span>Letter
       </button>
       <button type="button" class="app-tab-btn" id="tabBtnEmail" onclick="switchAppTab('email')">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="M2.5 4.5L8 8.5l5.5-4"/></svg>
-        Outreach Email
+        <span class="desk-only-lbl">Outreach </span>Email
       </button>
       <button type="button" class="app-tab-btn" id="tabBtnDetails" onclick="switchAppTab('details')">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="7" r="2.2"/><path d="M8 14s4.5-3.6 4.5-7a4.5 4.5 0 1 0-9 0c0 3.4 4.5 7 4.5 7z"/></svg>
-        Role &amp; Commute
+        <span class="desk-only-lbl">Role &amp; Commute</span><span class="mob-only-inline">Details</span>
       </button>
       <button type="button" class="app-tab-btn" id="tabBtnStar" onclick="switchAppTab('star')" style="display:none;">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13.5h10M4 11V6.5M8 11V6.5M12 11V6.5M2.5 6.5L8 2.5l5.5 4h-11z"/></svg>
-        Success Profiles (STAR)
+        <span class="desk-only-lbl">Success Profiles (</span>STAR<span class="desk-only-lbl">)</span>
       </button>
     </nav>
 
@@ -2202,9 +2613,9 @@
         <!-- Injected depending on active tab -->
       </div>
       <div class="modal-nav-right">
-        <button type="button" class="btn-modal-action" onclick="navigateAppModal(-1)" title="Previous opportunity (Left Arrow)">&larr; Prev</button>
+        <button type="button" class="btn-modal-action nav-step-btn" onclick="navigateAppModal(-1)" title="Previous opportunity (Left Arrow)" aria-label="Previous opportunity">&larr;<span class="desk-only-lbl"> Prev</span></button>
         <span id="modalCounter" class="modal-counter">1 / 50</span>
-        <button type="button" class="btn-modal-action" onclick="navigateAppModal(1)" title="Next opportunity (Right Arrow)">Next &rarr;</button>
+        <button type="button" class="btn-modal-action nav-step-btn" onclick="navigateAppModal(1)" title="Next opportunity (Right Arrow)" aria-label="Next opportunity"><span class="desk-only-lbl">Next </span>&rarr;</button>
       </div>
     </footer>
   </div>
@@ -3841,7 +4252,25 @@
       btnList.classList.remove('active');
       btnMap.classList.add('active');
       if (map) {
-        setTimeout(() => map.invalidateSize(), 80);
+        setTimeout(() => {
+          map.invalidateSize();
+          const filtered = getFilteredJobs();
+          const active = filtered.find(j => j.id === selectedJobId);
+          if (active) {
+            const bounds = L.latLngBounds([
+              [IMPERIAL_WHARF.lat, IMPERIAL_WHARF.lng],
+              [active.lat, active.lng]
+            ]);
+            map.fitBounds(bounds.pad(0.18), {
+              paddingTopLeft: [20, 44],
+              paddingBottomRight: [20, 46],
+              maxZoom: 14,
+              animate: false
+            });
+          } else {
+            fitActiveCategory();
+          }
+        }, 90);
       }
     } else {
       container.classList.remove('show-map');
@@ -3849,6 +4278,13 @@
       btnMap.classList.remove('active');
       btnList.classList.add('active');
     }
+  }
+
+  function toggleMobileQuickSort() {
+    const sel = document.getElementById('sortSelect');
+    if (!sel) return;
+    sel.value = (sel.value === 'salary' || sel.value === 'salary-desc') ? 'distance' : 'salary';
+    handleSortChange();
   }
 
   function initMap() {
@@ -3995,6 +4431,9 @@
       const isMatch = btn.dataset.cat === cat;
       btn.classList.toggle('active', isMatch);
       btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+      if (isMatch && window.innerWidth < 1024 && typeof btn.scrollIntoView === 'function') {
+        btn.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+      }
     });
     const wrapper = document.getElementById('tableWrapper');
     if (wrapper) wrapper.scrollTop = 0;
@@ -4026,22 +4465,27 @@
     thSal.setAttribute('aria-sort', 'none');
     thSal.textContent = 'Remuneration ↕';
 
+    const mobSortBtn = document.getElementById('mobQuickSortBtn');
     if (mode === 'salary' || mode === 'salary-desc') {
       thSal.classList.add('sorted');
       thSal.setAttribute('aria-sort', 'descending');
       thSal.textContent = 'Remuneration ↓';
+      if (mobSortBtn) { mobSortBtn.textContent = 'Salary ↓'; mobSortBtn.classList.add('salary-active'); }
     } else if (mode === 'salary-asc') {
       thSal.classList.add('sorted');
       thSal.setAttribute('aria-sort', 'ascending');
       thSal.textContent = 'Remuneration ↑';
+      if (mobSortBtn) { mobSortBtn.textContent = 'Salary ↑'; mobSortBtn.classList.add('salary-active'); }
     } else if (mode === 'distance-desc') {
       thDist.classList.add('sorted');
       thDist.setAttribute('aria-sort', 'descending');
       thDist.textContent = 'From SW6 ↓';
+      if (mobSortBtn) { mobSortBtn.textContent = 'Furthest ↓'; mobSortBtn.classList.remove('salary-active'); }
     } else {
       thDist.classList.add('sorted');
       thDist.setAttribute('aria-sort', 'ascending');
       thDist.textContent = 'From SW6 ↑';
+      if (mobSortBtn) { mobSortBtn.textContent = 'Nearest ↑'; mobSortBtn.classList.remove('salary-active'); }
     }
     renderAll(false);
   }
@@ -4126,7 +4570,7 @@
     const tbody = document.getElementById('ledgerBody');
     if (!filtered.length) {
       tbody.innerHTML = `
-        <tr>
+        <tr class="empty-row">
           <td colspan="5" style="padding:56px 24px; text-align:center; color:var(--mute);">
             <div style="font-size:0.86rem; color:var(--ink-secondary); margin-bottom:6px;">No roles match the current filter.</div>
             <button type="button" class="btn-secondary" onclick="resetFilters()" style="margin-top:4px;">Reset all filters</button>
@@ -4170,11 +4614,17 @@
                 </div>
                 <span class="row-title">${escapeHtml(j.title)}</span>
                 <div class="row-meta-line">
-                  <span class="sector-dot" style="background:${dotColor};" aria-hidden="true"></span>
-                  <span>${escapeHtml(sectorName)}</span>
-                  ${starPill}
+                  <span class="meta-left-group">
+                    <span class="sector-dot" style="background:${dotColor};" aria-hidden="true"></span>
+                    <span>${escapeHtml(sectorName)}</span>
+                    ${starPill}
+                    <span class="mob-card-area">&middot; ${escapeHtml(shortArea)}</span>
+                  </span>
                   <span class="meta-sep" aria-hidden="true">&middot;</span>
-                  <span>Closes ${escapeHtml(closeDate)}</span>
+                  <span class="meta-right-group">
+                    <span>Closes ${escapeHtml(closeDate)}</span>
+                    <span class="mob-card-chevron" aria-hidden="true">&rsaquo;</span>
+                  </span>
                 </div>
               </div>
             </div>
@@ -4184,8 +4634,11 @@
             <span class="cell-postcode">${escapeHtml(j.postcode)}</span>
           </td>
           <td class="cell-dist col-dist" title="${escapeHtml(j.transit)}">
-            <span class="dist-miles">${j.distance_miles} mi</span>
-            <span class="dist-time">${escapeHtml(shortTime)}</span>
+            <div class="dist-pill-wrap">
+              <span class="dist-miles">${j.distance_miles} mi</span>
+              <span class="dist-pill-sep" aria-hidden="true">&middot;</span>
+              <span class="dist-time">${escapeHtml(shortTime)}</span>
+            </div>
           </td>
           <td class="cell-action col-actions">
             <div class="cell-action-group">
@@ -4326,7 +4779,11 @@
         fitActiveCategory();
       } else if (flyMap) {
         const bounds = L.latLngBounds(coords);
-        map.fitBounds(bounds.pad(0.35), { maxZoom: 15, animate: true });
+        if (window.innerWidth < 768) {
+          map.fitBounds(bounds.pad(0.18), { paddingTopLeft: [20, 44], paddingBottomRight: [20, 46], maxZoom: 14, animate: true });
+        } else {
+          map.fitBounds(bounds.pad(0.35), { maxZoom: 15, animate: true });
+        }
       }
     } else {
       badgeEl.innerHTML = `<span class="badge-home-dot" aria-hidden="true"></span><span class="badge-org-name">Imperial Wharf (SW6)</span>`;
@@ -4389,7 +4846,7 @@
         </div>
         <div class="metric-cell">
           <div class="metric-label">Closes</div>
-          <div class="metric-value">${escapeHtml(closeFull)}</div>
+          <div class="metric-value" style="white-space:nowrap;">${escapeHtml(closeFull)}</div>
           <div class="metric-sub">${escapeHtml(job.postcode)}</div>
         </div>
       </div>
@@ -4414,10 +4871,10 @@
       footer.style.display = 'block';
       footer.innerHTML = `
         <div class="focus-actions">
-          <button type="button" class="btn-primary" onclick="openAppModal('${job.id}', 'cover')">${SVG_DOC} Cover Letter</button>
-          <button type="button" class="btn-secondary" onclick="openAppModal('${job.id}', 'email')">${SVG_MAIL} Outreach Email</button>
+          <button type="button" class="btn-primary" onclick="openAppModal('${job.id}', 'cover')">${SVG_DOC} <span class="desk-only-lbl">Cover </span>Letter</button>
+          <button type="button" class="btn-secondary" onclick="openAppModal('${job.id}', 'email')">${SVG_MAIL} <span class="desk-only-lbl">Outreach </span>Email</button>
           ${hasStar ? `<button type="button" class="btn-secondary" onclick="openAppModal('${job.id}', 'star')">${SVG_BUILDING} STAR</button>` : ''}
-          <a class="btn-portal-cta" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Apply Portal ${SVG_EXT}</a>
+          <a class="btn-portal-cta" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener"><span class="desk-only-lbl">Apply </span>Portal ${SVG_EXT}</a>
         </div>
       `;
     }
@@ -4456,20 +4913,20 @@
     }
 
     document.getElementById('drawerBody').innerHTML = `
-      <div class="focus-metrics" style="margin-top:0; grid-template-columns: 1.5fr 0.78fr 0.72fr;">
+      <div class="focus-metrics" style="margin-top:0;">
         <div class="metric-cell">
           <div class="metric-label">Remuneration</div>
-          <div class="metric-value salary" style="font-size:0.80rem;">${sal.mainHtml}</div>
-          <div class="metric-sub">${escapeHtml(sal.sub)}</div>
+          <div class="metric-value salary">${escapeHtml(job.salary_display)}</div>
+          <div class="metric-sub">${escapeHtml(job.contract)}</div>
         </div>
         <div class="metric-cell">
           <div class="metric-label">From SW6</div>
-          <div class="metric-value" style="font-size:0.80rem;white-space:nowrap;">${escapeHtml(shortTime)}</div>
-          <div class="metric-sub">${job.distance_miles} mi</div>
+          <div class="metric-value" style="white-space:nowrap;">${escapeHtml(shortTime)}</div>
+          <div class="metric-sub">${job.distance_miles} miles</div>
         </div>
         <div class="metric-cell">
           <div class="metric-label">Closes</div>
-          <div class="metric-value" style="font-size:0.80rem;white-space:nowrap;">${escapeHtml(closeShort)}</div>
+          <div class="metric-value" style="white-space:nowrap;">${escapeHtml(closeShort)}</div>
           <div class="metric-sub">${escapeHtml(job.postcode)}</div>
         </div>
       </div>
@@ -4562,17 +5019,20 @@
     const filtered = getFilteredJobs();
     const idx = Math.max(0, filtered.findIndex(j => j.id === job.id));
     const closeFull = formatDateHuman(job.deadline, true);
+    const closeShort = formatDateHuman(job.deadline, false);
     const shortTime = job.transit.split('—')[0].trim();
+    const sal = formatSalaryParts(job.salary_display, job.contract);
 
-    document.getElementById('modalKicker').textContent = `${job.category_label} · Application Dossier`;
-    document.getElementById('modalOrgTitle').textContent = `${job.org} — ${job.title}`;
+    document.getElementById('modalKicker').textContent = `${job.org} · ${job.category_label}`;
+    document.getElementById('modalOrgTitle').textContent = job.title;
     document.getElementById('modalMeta').innerHTML = `
-      <span class="modal-salary-pill">${escapeHtml(job.salary_display)}</span>
-      <span>${escapeHtml(job.area)} (${escapeHtml(job.postcode)})</span>
+      <span class="modal-salary-pill"><span class="desk-only-lbl">${escapeHtml(job.salary_display)}</span><span class="mob-only-inline">${escapeHtml(sal.mainPlain)}</span></span>
+      <span>${escapeHtml(formatAreaShort(job.area))}<span class="desk-only-lbl"> (${escapeHtml(job.postcode)})</span></span>
       <span>&middot;</span>
-      <span>${job.distance_miles} mi (${escapeHtml(shortTime)})</span>
-      <span>&middot;</span>
-      <span>Closes ${escapeHtml(closeFull)}</span>
+      <span>${escapeHtml(shortTime)}<span class="desk-only-lbl"> (${job.distance_miles} mi)</span></span>
+      <span class="desk-only-lbl">&middot;</span>
+      <span class="desk-only-lbl">Closes ${escapeHtml(closeFull)}</span>
+      <span class="mob-only-inline">&middot; ${escapeHtml(closeShort)}</span>
     `;
 
     document.getElementById('modalCounter').textContent = `${idx + 1} / ${filtered.length}`;
@@ -4586,10 +5046,19 @@
       activeModalTab = 'cover';
     }
 
-    document.getElementById('tabBtnCover').classList.toggle('active', activeModalTab === 'cover');
-    document.getElementById('tabBtnEmail').classList.toggle('active', activeModalTab === 'email');
-    document.getElementById('tabBtnDetails').classList.toggle('active', activeModalTab === 'details');
-    if (tabBtnStar) tabBtnStar.classList.toggle('active', activeModalTab === 'star');
+    const tabMap = {
+      cover: document.getElementById('tabBtnCover'),
+      email: document.getElementById('tabBtnEmail'),
+      details: document.getElementById('tabBtnDetails'),
+      star: tabBtnStar
+    };
+    Object.entries(tabMap).forEach(([k, el]) => {
+      if (!el) return;
+      el.classList.toggle('active', activeModalTab === k);
+    });
+    if (tabMap[activeModalTab] && typeof tabMap[activeModalTab].scrollIntoView === 'function') {
+      tabMap[activeModalTab].scrollIntoView({ inline: 'nearest', block: 'nearest' });
+    }
 
     const bodyEl = document.getElementById('modalBody');
     const actionsLeftEl = document.getElementById('modalActionsLeft');
@@ -4598,9 +5067,9 @@
     if (activeModalTab === 'cover') {
       bodyEl.innerHTML = `<div class="letter-paper">${escapeHtml(job.cover_letter)}</div>`;
       actionsLeftEl.innerHTML = `
-        <button type="button" class="btn-modal-action primary" onclick="copyCurrentCoverLetter()">${SVG_COPY} Copy Letter</button>
-        <button type="button" class="btn-modal-action" onclick="downloadCurrentCoverLetter()">${SVG_DOWNLOAD} Download .txt</button>
-        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Apply Portal ${SVG_EXT}</a>
+        <button type="button" class="btn-modal-action primary" onclick="copyCurrentCoverLetter()">${SVG_COPY} Copy<span class="desk-only-lbl"> Letter</span></button>
+        <button type="button" class="btn-modal-action" onclick="downloadCurrentCoverLetter()" title="Download Cover Letter (.txt)" aria-label="Download Cover Letter">${SVG_DOWNLOAD}<span class="desk-only-lbl"> Download .txt</span></button>
+        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener"><span class="desk-only-lbl">Apply </span>Portal ${SVG_EXT}</a>
       `;
     } else if (activeModalTab === 'email') {
       const cleanMailtoHref = `mailto:${encodeURIComponent(job.email_to)}?subject=${encodeURIComponent(job.email_subject)}`;
@@ -4624,10 +5093,10 @@
         </div>
       `;
       actionsLeftEl.innerHTML = `
-        <button type="button" class="btn-modal-action primary" onclick="copyCurrentEmail()">${SVG_COPY} Copy Email</button>
-        <button type="button" class="btn-modal-action" onclick="copyCurrentSubject()">${SVG_COPY} Subject</button>
-        <a class="btn-modal-action" href="${cleanMailtoHref}" onclick="copyCurrentEmail()" title="Opens mail client with recipient & subject; body copied to clipboard">${SVG_MAIL} Open Mail ${SVG_EXT}</a>
-        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Apply Portal ${SVG_EXT}</a>
+        <button type="button" class="btn-modal-action primary" onclick="copyCurrentEmail()">${SVG_COPY} Copy<span class="desk-only-lbl"> Email</span></button>
+        <button type="button" class="btn-modal-action desk-only-lbl" style="display:inline-flex;" onclick="copyCurrentSubject()">${SVG_COPY} Subject</button>
+        <a class="btn-modal-action" href="${cleanMailtoHref}" onclick="copyCurrentEmail()" title="Opens mail client with recipient & subject; body copied to clipboard">${SVG_MAIL} <span class="desk-only-lbl">Open </span>Mail ${SVG_EXT}</a>
+        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener"><span class="desk-only-lbl">Apply </span>Portal ${SVG_EXT}</a>
       `;
     } else if (activeModalTab === 'star') {
       const starHtml = (job.star_behaviors || []).map((b, bIdx) => {
@@ -4658,9 +5127,9 @@
       `;
 
       actionsLeftEl.innerHTML = `
-        <button type="button" class="btn-modal-action primary" onclick="copyAllStarBehaviors()">${SVG_COPY} Copy All 4 STARs</button>
-        <button type="button" class="btn-modal-action" onclick="downloadAllStarBehaviors()">${SVG_DOWNLOAD} Download .txt</button>
-        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Civil Service Portal ${SVG_EXT}</a>
+        <button type="button" class="btn-modal-action primary" onclick="copyAllStarBehaviors()">${SVG_COPY} Copy<span class="desk-only-lbl"> All 4 STARs</span><span class="mob-only-inline"> All 4</span></button>
+        <button type="button" class="btn-modal-action" onclick="downloadAllStarBehaviors()" title="Download all STAR statements (.txt)" aria-label="Download STAR statements">${SVG_DOWNLOAD}<span class="desk-only-lbl"> Download .txt</span></button>
+        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener"><span class="desk-only-lbl">Civil Service </span>Portal ${SVG_EXT}</a>
       `;
     } else {
       const gmapsUrl = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Imperial Wharf Station, London SW6 2ZH')}&destination=${encodeURIComponent(job.org + ', ' + job.postcode + ', London')}&travelmode=transit`;
@@ -4699,9 +5168,9 @@
         </div>
       `;
       actionsLeftEl.innerHTML = `
-        <button type="button" class="btn-modal-action primary" onclick="switchAppTab('cover')">${SVG_DOC} Cover Letter</button>
-        <button type="button" class="btn-modal-action" onclick="switchAppTab('email')">${SVG_MAIL} Outreach Email</button>
-        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Apply Portal ${SVG_EXT}</a>
+        <button type="button" class="btn-modal-action primary" onclick="switchAppTab('cover')">${SVG_DOC} <span class="desk-only-lbl">Cover </span>Letter</button>
+        <button type="button" class="btn-modal-action" onclick="switchAppTab('email')">${SVG_MAIL} <span class="desk-only-lbl">Outreach </span>Email</button>
+        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener"><span class="desk-only-lbl">Apply </span>Portal ${SVG_EXT}</a>
       `;
     }
   }
@@ -4927,6 +5396,34 @@
     initMap();
     renderAll(false);
     handleHashChange();
+
+    // Native swipe-down-to-close gesture on mobile bottom drawer
+    const sheet = document.getElementById('jobDrawerSheet');
+    if (sheet) {
+      let startY = 0;
+      let deltaY = 0;
+      let dragging = false;
+      sheet.addEventListener('touchstart', (e) => {
+        const body = document.getElementById('drawerBody');
+        if (body && body.contains(e.target) && body.scrollTop > 0) return;
+        startY = e.touches[0].clientY;
+        deltaY = 0;
+        dragging = true;
+        sheet.style.transition = 'none';
+      }, { passive: true });
+      sheet.addEventListener('touchmove', (e) => {
+        if (!dragging) return;
+        deltaY = Math.max(0, e.touches[0].clientY - startY);
+        if (deltaY > 0) sheet.style.transform = `translateY(${deltaY}px)`;
+      }, { passive: true });
+      sheet.addEventListener('touchend', () => {
+        if (!dragging) return;
+        dragging = false;
+        sheet.style.transition = '';
+        sheet.style.transform = '';
+        if (deltaY > 75) closeJobDrawer();
+      });
+    }
   });
 </script>
 </body>
