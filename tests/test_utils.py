@@ -36,10 +36,10 @@ EXPECTED_CATEGORIES = {
     "arts": 18,
     "school": 18,
     "tutor": 18,
-    "policy": 18,
-    "uni": 18,
+    "policy": 19,
+    "uni": 19,
 }
-TOTAL_EXPECTED_JOBS = 108
+TOTAL_EXPECTED_JOBS = 110
 
 COMMON_USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "

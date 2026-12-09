@@ -40,6 +40,7 @@ class TestTier4Scenarios(unittest.TestCase):
             "searchClearBtn",        # Search clear button
             "distanceFilter",        # Commute distance filter slider
             "sortSelect",            # Sort dropdown
+            "thRating",              # Sortable Match Rating column header
             "ledgerBody",            # Job listings ledger
             "tableWrapper",          # Table container
             "appModalBackdrop",      # Application modal overlay
@@ -74,7 +75,7 @@ class TestTier4Scenarios(unittest.TestCase):
 
     def test_candidate_workflow_search_filtering(self):
         """Tier 4.3: Simulate candidate searching for keywords across job title, org, summary, area."""
-        queries = ["Curator", "English", "Learning", "Producer", "London", "Policy", "LSE", "Gallery 44"]
+        queries = ["Curator", "English", "Learning", "Producer", "London", "Policy", "LSE", "Gallery 44", "NEU", "Widening Participation"]
 
         for q in queries:
             q_lower = q.lower()
@@ -132,6 +133,15 @@ class TestTier4Scenarios(unittest.TestCase):
                 by_sal[i]["salary_sort"],
                 by_sal[i + 1]["salary_sort"],
                 f"Salary sort violated at index {i}",
+            )
+
+        # Sort by calibrated match rating descending
+        by_rating = sorted(self.jobs, key=lambda x: (-x.get("fit_score", 0), x.get("distance_miles", 0)))
+        for i in range(len(by_rating) - 1):
+            self.assertGreaterEqual(
+                by_rating[i]["fit_score"],
+                by_rating[i + 1]["fit_score"],
+                f"Rating sort violated at index {i}",
             )
 
     def test_anchor_links_integrity(self):

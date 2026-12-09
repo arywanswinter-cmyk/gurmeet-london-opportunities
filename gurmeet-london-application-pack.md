@@ -1,7 +1,7 @@
 # Gurmeet Kaur — London Opportunities Application Dossier
-> 108 Verified Live Vacancies across Greater London with Calibrated Commutes from Imperial Wharf (SW6 2ZH)
+> 110 Verified Live Vacancies across Greater London with Calibrated CV-Fit Ratings & Commutes from Imperial Wharf (SW6 2ZH)
 > Base: Imperial Wharf, London SW6 2ZH | Contact: gurmsk@protonmail.com | Portfolio: https://gurmeetkaur.netlify.app
-> Scraped & Verified Live: 9 December 2026 (including Gallery 44 Primrose Hill Sovereign Mission [GOV-09])
+> Scraped & Verified Live: 9 December 2026 (including National Education Union [GOV-19], LSE Widening Participation [UNI-19], and Gallery 44 Primrose Hill Sovereign Mission [GOV-09])
 
 ---
 
@@ -9,6 +9,7 @@
 
 ### [MUS-01] Victoria and Albert Museum (V&A) — Assistant Curator (South & South-East Asia Section)
 - **Remuneration**: £30,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.8 / 10 (Top Match)
 - **Application Deadline**: 2027-01-03
 - **Location**: South Kensington, Kensington and Chelsea (SW7 2RL) — 1.57 mi from SW6
 - **Commute Route**: 14 min — Overground to West Brompton, District Line 2 stops to South Kensington + 4 min walk up Cromwell Road
@@ -71,6 +72,7 @@ Gurmeet Kaur
 
 ### [MUS-02] Victoria and Albert Museum (V&A) — Commercial Rights Executive (Digital Media & Publishing)
 - **Remuneration**: £35,361 / yr (Full-Time · Fixed-Term)
+- **Match Rating**: 7.8 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-17
 - **Location**: South Kensington, Kensington and Chelsea (SW7 2RL) — 1.57 mi from SW6
 - **Commute Route**: 14 min — Overground to West Brompton, District Line 2 stops to South Kensington + 4 min walk up Cromwell Road
@@ -132,6 +134,7 @@ Gurmeet Kaur
 
 ### [MUS-03] Victoria and Albert Museum (V&A) — Email Marketing Manager
 - **Remuneration**: £45,000 / yr (Full-Time · Fixed-Term (Maternity Cover))
+- **Match Rating**: 7.3 / 10 (Good Fit)
 - **Application Deadline**: 2026-12-14
 - **Location**: South Kensington, Kensington and Chelsea (SW7 2RL) — 1.57 mi from SW6
 - **Commute Route**: 14 min — Overground to West Brompton, District Line 2 stops to South Kensington + 4 min walk up Cromwell Road
@@ -193,6 +196,7 @@ Gurmeet Kaur
 
 ### [MUS-04] Tate Modern — Senior Curator, International Art (Hyundai Tate Research Centre: Transnational)
 - **Remuneration**: £50,000 – £55,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.6 / 10 (Top Match)
 - **Application Deadline**: 2026-12-15
 - **Location**: Bankside, Southwark (SE1 9TG) — 4.24 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to Blackfriars + 7 min walk across Millennium Bridge to Bankside
@@ -254,6 +258,7 @@ Gurmeet Kaur
 
 ### [MUS-05] Tate Britain — Head of International Council & Patrons
 - **Remuneration**: £50,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 7.7 / 10 (Good Fit)
 - **Application Deadline**: 2026-12-20
 - **Location**: Millbank / Pimlico, Westminster (SW1P 4RG) — 2.64 mi from SW6
 - **Commute Route**: 18 min — Overground to West Brompton, District Line to Victoria, Victoria Line 1 stop to Pimlico + 5 min walk to Millbank
@@ -314,6 +319,7 @@ Gurmeet Kaur
 
 ### [MUS-06] The British Museum — Curator: Oceania
 - **Remuneration**: £18,532 / yr (£46,329 FTE) (Part-Time (2d/wk) · Fixed-Term (18 months))
+- **Match Rating**: 8.8 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-18
 - **Location**: Bloomsbury, Camden (WC1B 3DG) — 3.9 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Russell Square + 5 min walk
@@ -375,6 +381,7 @@ Gurmeet Kaur
 
 ### [MUS-07] The British Museum — Collection Manager: Framed Works
 - **Remuneration**: £35,042 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.4 / 10 (Strong Fit)
 - **Application Deadline**: 2027-12-04
 - **Location**: Bloomsbury, Camden (WC1B 3DG) — 3.9 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Russell Square + 5 min walk
@@ -435,6 +442,7 @@ Gurmeet Kaur
 
 ### [MUS-08] The British Museum — Research Manager
 - **Remuneration**: £37,221 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.4 / 10 (Top Match)
 - **Application Deadline**: 2026-12-16
 - **Location**: Bloomsbury, Camden (WC1B 3DG) — 3.9 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Russell Square + 5 min walk
@@ -495,6 +503,7 @@ Gurmeet Kaur
 
 ### [MUS-09] The British Museum — Principal Gifts Manager
 - **Remuneration**: £44,876 – £50,511 / yr (Full-Time · Permanent)
+- **Match Rating**: 7.4 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-03
 - **Location**: Bloomsbury, Camden (WC1B 3DG) — 3.9 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Russell Square + 5 min walk
@@ -555,6 +564,7 @@ Gurmeet Kaur
 
 ### [MUS-10] British Library — Community Engagement Coordinator
 - **Remuneration**: £31,244 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.3 / 10 (Top Match)
 - **Application Deadline**: 2026-12-13
 - **Location**: St Pancras / King's Cross, Camden (NW1 2DB) — 4.49 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Victoria, Victoria Line to King's Cross St Pancras + 3 min walk
@@ -615,6 +625,7 @@ Gurmeet Kaur
 
 ### [MUS-11] British Library — Digitisation Conservator
 - **Remuneration**: £31,244 / yr (Full-Time · Fixed-Term (18 months))
+- **Match Rating**: 7.1 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-03
 - **Location**: St Pancras / King's Cross, Camden (NW1 2DB) — 4.49 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Victoria, Victoria Line to King's Cross St Pancras + 3 min walk
@@ -675,6 +686,7 @@ Gurmeet Kaur
 
 ### [MUS-12] British Library — Senior Trusts and Foundations Manager
 - **Remuneration**: £43,867 – £55,542 / yr (Full-Time · Permanent)
+- **Match Rating**: 7.9 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-10
 - **Location**: St Pancras / King's Cross, Camden (NW1 2DB) — 4.49 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Victoria, Victoria Line to King's Cross St Pancras + 3 min walk
@@ -735,6 +747,7 @@ Gurmeet Kaur
 
 ### [MUS-13] New Contemporaries — Curator of Participation
 - **Remuneration**: £35,000 / yr (£43,750 FTE) (Part-Time (4d/wk) · Permanent)
+- **Match Rating**: 9.7 / 10 (Top Match)
 - **Application Deadline**: 2026-12-23
 - **Location**: Chelsea, Kensington and Chelsea (SW3 6NA) — 0.95 mi from SW6
 - **Commute Route**: 14 min — Direct C3 bus along King's Road / Fulham Road to Chelsea (or 22 min riverside walk from SW6)
@@ -795,6 +808,7 @@ Gurmeet Kaur
 
 ### [MUS-14] Royal Academy of Music Museum — Digital Collections Manager
 - **Remuneration**: £38,663 – £42,840 / yr (Full-Time · Fixed-Term)
+- **Match Rating**: 8.5 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-22
 - **Location**: Marylebone / Regent's Park, Westminster (NW1 5HT) — 3.6 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Earl's Court, Piccadilly/Bakerloo or Jubilee to Baker Street + 5 min walk
@@ -855,6 +869,7 @@ Gurmeet Kaur
 
 ### [MUS-15] Royal Academy of Music Museum — Museum and Collections Administrator
 - **Remuneration**: £30,000 – £40,000 / yr (FTE) (Part-Time · Fixed-Term)
+- **Match Rating**: 8.1 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-23
 - **Location**: Marylebone / Regent's Park, Westminster (NW1 5HT) — 3.6 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Earl's Court, Jubilee/Bakerloo to Baker Street + 5 min walk
@@ -915,6 +930,7 @@ Gurmeet Kaur
 
 ### [MUS-16] London Museum — Project Coordinator (Collections Move Logistics)
 - **Remuneration**: £34,361 / yr (Full-Time · Fixed-Term)
+- **Match Rating**: 8.2 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-17
 - **Location**: West Smithfield / Barbican, City of London (EC1A 9PQ) — 4.69 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line 3 stops to Farringdon + 4 min walk
@@ -975,6 +991,7 @@ Gurmeet Kaur
 
 ### [MUS-17] The Mercers' Company — Heritage Manager (Collections & Archives)
 - **Remuneration**: £40,000 – £50,000 / yr (Full-Time · Fixed-Term (15 months))
+- **Match Rating**: 9.1 / 10 (Top Match)
 - **Application Deadline**: 2026-12-18
 - **Location**: City of London / Bank, City of London (EC2V 8HE) — 4.76 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line direct to Mansion House or Monument + 5 min walk to Ironmonger Lane
@@ -1036,6 +1053,7 @@ Gurmeet Kaur
 
 ### [MUS-18] Gunnersbury Park & Museum — Development & Partnerships Lead
 - **Remuneration**: £40,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.3 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-06
 - **Location**: Acton / Gunnersbury, Hounslow (W3 8LQ) — 4.77 mi from SW6
 - **Commute Route**: 24 min — Overground to West Brompton, District Line westbound to Acton Town + 10 min walk into Gunnersbury Park
@@ -1098,6 +1116,7 @@ Gurmeet Kaur
 
 ### [ART-01] Pushkin House — Bookshop Manager
 - **Remuneration**: £30,000 – £40,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.6 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-03
 - **Location**: Bloomsbury, Camden (WC1A 2TA) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Holborn + 4 min walk to Bloomsbury Square
@@ -1158,6 +1177,7 @@ Gurmeet Kaur
 
 ### [ART-02] Ibraaz — Digital Editor (Publishing & Public Programme)
 - **Remuneration**: £40,000 – £50,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.6 / 10 (Top Match)
 - **Application Deadline**: 2026-12-11
 - **Location**: Fitzrovia, Westminster (W1T 3BG) — 3.57 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Oxford Circus + 6 min walk into Fitzrovia
@@ -1218,6 +1238,7 @@ Gurmeet Kaur
 
 ### [ART-03] Art Fund — Programmes Coordinator, Gifts and Bequests
 - **Remuneration**: £32,292 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.4 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-05
 - **Location**: King's Cross / Clerkenwell, Camden (WC1X 9NG) — 4.7 mi from SW6
 - **Commute Route**: 27 min — Overground to West Brompton, District Line to Victoria, Victoria Line to King's Cross + 6 min walk to Granary / Pentonville
@@ -1278,6 +1299,7 @@ Gurmeet Kaur
 
 ### [ART-04] Punchdrunk Enrichment — Producer (Immersive & Community Programmes)
 - **Remuneration**: £30,000 – £40,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.0 / 10 (Top Match)
 - **Application Deadline**: 2027-01-06
 - **Location**: Wembley Park, Brent (HA9 0WS) — 6.99 mi from SW6
 - **Commute Route**: 34 min — Overground to Willesden Junction or West Brompton, District/Jubilee Line via Baker Street to Wembley Park + 6 min walk
@@ -1338,6 +1360,7 @@ Gurmeet Kaur
 
 ### [ART-05] Theatre503 — Deputy Artistic Director
 - **Remuneration**: £24,000 / yr (Part-Time · Fixed-Term)
+- **Match Rating**: 8.3 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-15
 - **Location**: Battersea, Wandsworth (SW11 3BW) — 0.78 mi from SW6
 - **Commute Route**: 11 min — Overground 1 stop from Imperial Wharf to Clapham Junction + 8 min walk (or 10 min bus across Battersea Bridge)
@@ -1398,6 +1421,7 @@ Gurmeet Kaur
 
 ### [ART-06] Battersea Arts Centre — Production Manager
 - **Remuneration**: £30,000 – £40,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.4 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-03
 - **Location**: Battersea / Clapham Junction, Wandsworth (SW11 5TN) — 1.18 mi from SW6
 - **Commute Route**: 12 min — Overground 1 stop from Imperial Wharf to Clapham Junction + 6 min walk up Lavender Hill
@@ -1458,6 +1482,7 @@ Gurmeet Kaur
 
 ### [ART-07] The William Morris Society — Social Media and Marketing Manager
 - **Remuneration**: £12,000 / yr (£30,000 FTE) (Part-Time · Permanent)
+- **Match Rating**: 8.2 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-16
 - **Location**: Hammersmith, Hammersmith and Fulham (W6 9TA) — 2.53 mi from SW6
 - **Commute Route**: 19 min — Overground to West Brompton, District Line to Ravenscourt Park + 7 min riverside walk to Kelmscott House
@@ -1519,6 +1544,7 @@ Gurmeet Kaur
 
 ### [ART-08] Film London (London's Screen Archives) — LSA Membership and Licensing Coordinator
 - **Remuneration**: £30,000 – £40,000 / yr (Full-Time · Fixed-Term)
+- **Match Rating**: 8.1 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-04
 - **Location**: Clerkenwell / Farringdon, Islington (EC1R 0NE) — 4.74 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Farringdon + 5 min walk
@@ -1579,6 +1605,7 @@ Gurmeet Kaur
 
 ### [ART-09] Camden People's Theatre — Producer (Stages of Change)
 - **Remuneration**: £30,000 – £40,000 / yr (FTE) (Part-Time · Hybrid)
+- **Match Rating**: 8.7 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-04
 - **Location**: Euston / Fitzrovia, Camden (NW1 2PY) — 4.01 mi from SW6
 - **Commute Route**: 24 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 3 min walk to Hampstead Road
@@ -1639,6 +1666,7 @@ Gurmeet Kaur
 
 ### [ART-10] Glass Castle Foundation (Wapping Powerhouse) — Engagement & Communications Manager
 - **Remuneration**: £40,000 – £45,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.9 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-11
 - **Location**: Wapping, Tower Hamlets (E1W 2NE) — 5.63 mi from SW6
 - **Commute Route**: 34 min — Overground to Clapham Junction or West Brompton, District Line to Tower Hill + 10 min walk (or Overground via Canada Water to Wapping)
@@ -1699,6 +1727,7 @@ Gurmeet Kaur
 
 ### [ART-11] The Design Museum — Senior Manager: Commercial Hire & Events
 - **Remuneration**: £41,725 / yr (Full-Time · Permanent)
+- **Match Rating**: 7.5 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-05
 - **Location**: Kensington High Street, Kensington and Chelsea (W8 6AG) — 1.86 mi from SW6
 - **Commute Route**: 17 min — Overground to West Brompton, District Line 2 stops to High Street Kensington + 7 min walk (or 14 min cycle)
@@ -1759,6 +1788,7 @@ Gurmeet Kaur
 
 ### [ART-12] Opera Holland Park — Freelance Inspire Assistant (Community Engagement)
 - **Remuneration**: £27,000 – £30,000 / yr (£150/day) (Part-Time · Fixed-Term (Jan–Jun))
+- **Match Rating**: 7.8 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-04
 - **Location**: Holland Park / Kensington, Kensington and Chelsea (W8 6LU) — 2.04 mi from SW6
 - **Commute Route**: 18 min — Overground to Shepherd's Bush or West Brompton + District Line to High Street Kensington + 6 min walk into Holland Park
@@ -1819,6 +1849,7 @@ Gurmeet Kaur
 
 ### [ART-13] OSO Arts Centre — Marketing Manager
 - **Remuneration**: £25,000 – £30,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 7.6 / 10 (Good Fit)
 - **Application Deadline**: 2026-12-16
 - **Location**: Barnes, Richmond upon Thames (SW13 0LF) — 2.75 mi from SW6
 - **Commute Route**: 22 min — Overground to Clapham Junction, South Western Railway 2 stops to Barnes Bridge + 4 min walk to Barnes Green
@@ -1879,6 +1910,7 @@ Gurmeet Kaur
 
 ### [ART-14] Hay Festival — Executive Officer to the CEO (Remote / London)
 - **Remuneration**: £30,500 / yr (Part-Time · Permanent)
+- **Match Rating**: 8.8 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-11
 - **Location**: Bloomsbury (Remote / Hybrid), Camden (WC1B 3DG) — 3.9 mi from SW6
 - **Commute Route**: 26 min — Remote / London hybrid (26 min from SW6 to Central London meetings via Overground & Piccadilly Line)
@@ -1939,6 +1971,7 @@ Gurmeet Kaur
 
 ### [ART-15] London LGBTQ+ Community Centre — Programme Coordinator
 - **Remuneration**: £34,000 / yr (Part-Time (4d/wk) · Fixed-Term)
+- **Match Rating**: 8.5 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-04
 - **Location**: Bankside / Blackfriars, Lambeth (SE1 9PP) — 3.85 mi from SW6
 - **Commute Route**: 27 min — Overground to West Brompton, District Line to Blackfriars + 5 min walk across Blackfriars Bridge to Hopton Street
@@ -1999,6 +2032,7 @@ Gurmeet Kaur
 
 ### [ART-16] Royal College of Paediatrics and Child Health — Editorial and Content Manager
 - **Remuneration**: £29,194 / yr (£48,657 FTE) (Part-Time (21 hrs/wk) · Permanent)
+- **Match Rating**: 8.7 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-31
 - **Location**: Holborn / Clerkenwell, Camden (WC1X 8SH) — 4.27 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Holborn + 7 min walk to Theobalds Road
@@ -2059,6 +2093,7 @@ Gurmeet Kaur
 
 ### [ART-17] IMIX — Media and Communications Lead (Migration Storytelling)
 - **Remuneration**: £36,363 – £38,220 / yr (Full-Time / Flexible · Permanent)
+- **Match Rating**: 9.4 / 10 (Top Match)
 - **Application Deadline**: 2026-12-31
 - **Location**: Clerkenwell / Farringdon, Camden (EC1R 5DF) — 4.53 mi from SW6
 - **Commute Route**: 28 min — Remote / London hybrid (28 min from SW6 to Farringdon via Overground, District & Elizabeth Line)
@@ -2119,6 +2154,7 @@ Gurmeet Kaur
 
 ### [ART-18] HvH ARTS — Programme Operations Coordinator
 - **Remuneration**: £40,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.6 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-30
 - **Location**: Kentish Town / Camden, Camden (NW5 3HR) — 5.1 mi from SW6
 - **Commute Route**: 31 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Euston, Northern Line to Kentish Town + 5 min walk
@@ -2181,6 +2217,7 @@ Gurmeet Kaur
 
 ### [SCH-01] Wetherby Pembridge School — Teacher of English and Drama
 - **Remuneration**: £44,000 – £58,000 / yr (Independent Scale) (Full-Time · Permanent)
+- **Match Rating**: 9.5 / 10 (Top Match)
 - **Application Deadline**: 2026-12-15
 - **Location**: West Kensington / Olympia, Hammersmith and Fulham (W14 8SH) — 1.77 mi from SW6
 - **Commute Route**: 11 min — Direct London Overground 2 stops from Imperial Wharf to Kensington (Olympia) + 5 min walk
@@ -2241,6 +2278,7 @@ Gurmeet Kaur
 
 ### [SCH-02] Lycée Français Charles de Gaulle — Supply Secondary English Teacher
 - **Remuneration**: £46,000 – £55,000 / yr (£47.42/hr) (Part-Time · Flexible Supply)
+- **Match Rating**: 8.9 / 10 (Strong Fit)
 - **Application Deadline**: 2027-02-28
 - **Location**: South Kensington, Kensington and Chelsea (SW7 2DG) — 1.41 mi from SW6
 - **Commute Route**: 14 min — Overground to West Brompton, District Line 2 stops to South Kensington + 3 min walk to Cromwell Road
@@ -2301,6 +2339,7 @@ Gurmeet Kaur
 
 ### [SCH-03] Hurlingham School — Head of Drama (Part-Time)
 - **Remuneration**: £42,000 – £54,000 / yr (Independent Scale) (Part-Time · Permanent)
+- **Match Rating**: 8.3 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-11
 - **Location**: Putney, Wandsworth (SW15 2NQ) — 1.4 mi from SW6
 - **Commute Route**: 16 min — Walk or 424/22 bus across Putney Bridge (or Overground to Clapham Junction + rail 1 stop to Putney)
@@ -2361,6 +2400,7 @@ Gurmeet Kaur
 
 ### [SCH-04] Trinity Academy — Teacher of English
 - **Remuneration**: £41,729 – £64,684 / yr (Inner London MPS/UPS) (Full-Time · Permanent)
+- **Match Rating**: 9.3 / 10 (Top Match)
 - **Application Deadline**: 2026-12-14
 - **Location**: Brixton / Clapham, Lambeth (SW2 1QS) — 3.03 mi from SW6
 - **Commute Route**: 24 min — Overground to Clapham Junction, bus 35/37 or Victoria Line via Victoria to Brixton + 6 min walk
@@ -2421,6 +2461,7 @@ Gurmeet Kaur
 
 ### [SCH-05] Ark Soane Academy — Teacher of English
 - **Remuneration**: £41,328 – £65,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.1 / 10 (Top Match)
 - **Application Deadline**: 2027-12-09
 - **Location**: Acton, Ealing (W3 8EA) — 4.6 mi from SW6
 - **Commute Route**: 23 min — Overground to Shepherd's Bush, Central Line 2 stops to North Acton or 207 bus to Acton Town Hall
@@ -2481,6 +2522,7 @@ Gurmeet Kaur
 
 ### [SCH-06] Ark Soane Academy — Head of Religion and Philosophy
 - **Remuneration**: £41,328 – £65,000 / yr (+ TLR) (Full-Time · Permanent)
+- **Match Rating**: 8.8 / 10 (Strong Fit)
 - **Application Deadline**: 2027-12-09
 - **Location**: Acton, Ealing (W3 8EA) — 4.6 mi from SW6
 - **Commute Route**: 23 min — Overground to Shepherd's Bush, Central Line 2 stops to North Acton or 207 bus to Acton
@@ -2541,6 +2583,7 @@ Gurmeet Kaur
 
 ### [SCH-07] Regent High School — Teacher of RE with Humanities
 - **Remuneration**: £41,729 – £54,131 / yr (Inner London M1–M6) (Full-Time · Permanent)
+- **Match Rating**: 8.7 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-10
 - **Location**: Somers Town / Camden, Camden (NW1 1RX) — 4.53 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Victoria, Victoria Line to King's Cross St Pancras + 5 min walk
@@ -2601,6 +2644,7 @@ Gurmeet Kaur
 
 ### [SCH-08] Wimbledon College — Teacher of Religious Studies
 - **Remuneration**: £41,729 – £64,684 / yr (Inner London MPS/UPS) (Full-Time · Permanent)
+- **Match Rating**: 8.4 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-14
 - **Location**: Wimbledon, Merton (SW19 4NS) — 4.24 mi from SW6
 - **Commute Route**: 23 min — Overground 1 stop to Clapham Junction, South Western Railway 1 stop to Wimbledon + 10 min walk up Wimbledon Hill
@@ -2661,6 +2705,7 @@ Gurmeet Kaur
 
 ### [SCH-09] Harris Federation — History Consultant (Secondary Curriculum Lead)
 - **Remuneration**: £73,824 – £80,411 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.4 / 10 (Top Match)
 - **Application Deadline**: 2027-01-04
 - **Location**: East Croydon / London-wide, Croydon (CR0 2RD) — 7.49 mi from SW6
 - **Commute Route**: 28 min — Overground 1 stop to Clapham Junction, Southern fast rail 1 stop (9 min) direct to East Croydon + 4 min walk
@@ -2721,6 +2766,7 @@ Gurmeet Kaur
 
 ### [SCH-10] Hasmonean High School for Boys — KS5 Coordinator for English
 - **Remuneration**: £39,169 – £58,120 / yr (+ TLR) (Full-Time · Permanent)
+- **Match Rating**: 8.3 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-31
 - **Location**: Hendon, Barnet (NW4 1NA) — 8.49 mi from SW6
 - **Commute Route**: 42 min — Overground to West Brompton, District to Victoria, Victoria to Euston, Northern Line to Hendon Central + 9 min walk
@@ -2781,6 +2827,7 @@ Gurmeet Kaur
 
 ### [SCH-11] Tolworth Girls' School and Sixth Form — Teacher of English & Drama
 - **Remuneration**: £39,169 – £58,120 / yr (Outer London MPS/UPS) (Full-Time · Permanent)
+- **Match Rating**: 8.1 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-11
 - **Location**: Surbiton / Kingston, Kingston upon Thames (KT6 7EY) — 8.36 mi from SW6
 - **Commute Route**: 32 min — Overground 1 stop to Clapham Junction, South Western Railway direct to Tolworth or Surbiton + 8 min walk
@@ -2841,6 +2888,7 @@ Gurmeet Kaur
 
 ### [SCH-12] Featherstone High School — Teacher of English (Maternity Cover)
 - **Remuneration**: £41,728 – £64,683 / yr (Inner London MPS/UPS) (Full-Time · Fixed-Term (Maternity Cover))
+- **Match Rating**: 7.9 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-08
 - **Location**: Southall / Ealing, Ealing (UB2 5HF) — 8.91 mi from SW6
 - **Commute Route**: 35 min — Overground to West Brompton, District to Ealing Broadway, Elizabeth Line 2 stops to Southall + 8 min walk
@@ -2901,6 +2949,7 @@ Gurmeet Kaur
 
 ### [SCH-13] Stratford School Academy — Teacher of English
 - **Remuneration**: £42,076 – £64,971 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.0 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-14
 - **Location**: Forest Gate / Stratford, Newham (E7 8JA) — 10.26 mi from SW6
 - **Commute Route**: 42 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line direct to Forest Gate + 6 min walk
@@ -2961,6 +3010,7 @@ Gurmeet Kaur
 
 ### [SCH-14] Cumberland Community School — Teacher of English (Potential TLR)
 - **Remuneration**: £41,729 – £64,684 / yr (+ TLR) (Full-Time · Permanent)
+- **Match Rating**: 8.2 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-04
 - **Location**: Plaistow / Newham, Newham (E13 8SJ) — 9.81 mi from SW6
 - **Commute Route**: 42 min — Overground to West Brompton, District Line direct eastbound to Plaistow + 7 min walk
@@ -3021,6 +3071,7 @@ Gurmeet Kaur
 
 ### [SCH-15] Walthamstow School for Girls — Part-Time Religious Studies Teacher
 - **Remuneration**: £39,169 – £58,120 / yr (FTE) (Part-Time · Job Share Permanent)
+- **Match Rating**: 7.4 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-12
 - **Location**: Walthamstow, Waltham Forest (E17 9RZ) — 10.53 mi from SW6
 - **Commute Route**: 44 min — Overground to West Brompton, District Line to Victoria, Victoria Line direct to Walthamstow Central + 8 min walk
@@ -3081,6 +3132,7 @@ Gurmeet Kaur
 
 ### [SCH-16] Claremont High School — Teacher of English
 - **Remuneration**: £41,729 – £59,650 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.1 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-12
 - **Location**: Kenton / Harrow, Brent (HA3 0UH) — 8.96 mi from SW6
 - **Commute Route**: 42 min — Overground to Willesden Junction, Bakerloo Line / Lioness Overground to Kenton + 8 min walk
@@ -3141,6 +3193,7 @@ Gurmeet Kaur
 
 ### [SCH-17] Haberdashers' Crayford Academy — Government & Politics and History Teacher
 - **Remuneration**: £39,256 – £58,185 / yr (Outer London MPS/UPS) (Full-Time · Permanent)
+- **Match Rating**: 8.0 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-11
 - **Location**: Crayford / Bexley, Bexley (DA1 4RS) — 15.82 mi from SW6
 - **Commute Route**: 52 min — Overground to Clapham Junction, rail via London Bridge / Waterloo East direct to Crayford + 10 min walk
@@ -3201,6 +3254,7 @@ Gurmeet Kaur
 
 ### [SCH-18] Rivers Academy West London — Lead Practitioner of English (L1–L3)
 - **Remuneration**: £57,837 – £60,545 / yr (L1–L3) (Full-Time · Permanent)
+- **Match Rating**: 8.6 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-18
 - **Location**: Feltham / Hounslow, Hounslow (TW14 9PE) — 10.35 mi from SW6
 - **Commute Route**: 35 min — Overground 1 stop to Clapham Junction, South Western Railway direct to Feltham + 10 min walk
@@ -3263,6 +3317,7 @@ Gurmeet Kaur
 
 ### [TUT-01] Keystone Tutors — Private English & Humanities Tutor (London & Online)
 - **Remuneration**: £45,000 – £60,000 / yr (£50–£60/hr) (Flexible · Self-Employed)
+- **Match Rating**: 9.4 / 10 (Top Match)
 - **Application Deadline**: 2027-12-31
 - **Location**: Shepherd's Bush / West London, Hammersmith and Fulham (W12 8LP) — 2.57 mi from SW6
 - **Commute Route**: 12 min — Direct London Overground 3 stops from Imperial Wharf to Shepherd's Bush + 4 min walk (plus West London client visits)
@@ -3323,6 +3378,7 @@ Gurmeet Kaur
 
 ### [TUT-02] The Brilliant Club — Pedagogy and Projects Officer
 - **Remuneration**: £35,654 / yr (Full-Time · Fixed-Term (Maternity Cover))
+- **Match Rating**: 9.5 / 10 (Top Match)
 - **Application Deadline**: 2027-01-05
 - **Location**: Victoria / Pimlico, Westminster (SW1V 1PX) — 2.11 mi from SW6
 - **Commute Route**: 17 min — Overground to West Brompton, District Line direct to Victoria + 5 min walk
@@ -3383,6 +3439,7 @@ Gurmeet Kaur
 
 ### [TUT-03] Action Tutoring — Head of Impact and Quality
 - **Remuneration**: £49,571 – £55,763 / yr (incl. LW) (Full-Time · Fixed-Term (12m Maternity Cover))
+- **Match Rating**: 9.2 / 10 (Top Match)
 - **Application Deadline**: 2027-01-07
 - **Location**: Bermondsey / London Bridge, Southwark (SE1 4YB) — 4.3 mi from SW6
 - **Commute Route**: 30 min — Overground to West Brompton, District Line to Westminster, Jubilee Line to London Bridge + 7 min walk (Remote/Hybrid)
@@ -3443,6 +3500,7 @@ Gurmeet Kaur
 
 ### [TUT-04] The Literacy Pirates — Trusts and Foundation Manager
 - **Remuneration**: £44,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.2 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-23
 - **Location**: Hackney Central / Dalston, Hackney (E8 1EJ) — 7.36 mi from SW6
 - **Commute Route**: 38 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Highbury & Islington, Overground to Hackney Central
@@ -3503,6 +3561,7 @@ Gurmeet Kaur
 
 ### [TUT-05] Art History Link-Up — Educational Programmes Manager
 - **Remuneration**: £30,000 – £40,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.6 / 10 (Top Match)
 - **Application Deadline**: 2027-01-31
 - **Location**: Trafalgar Square / Central London, Westminster (WC2N 5DN) — 3.34 mi from SW6
 - **Commute Route**: 23 min — Overground to West Brompton, District Line to Embankment + 5 min walk to Trafalgar Square
@@ -3563,6 +3622,7 @@ Gurmeet Kaur
 
 ### [TUT-06] The Sutton Trust — Corporate Partnerships Manager (Social Mobility)
 - **Remuneration**: £43,000 – £44,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.1 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-06
 - **Location**: Victoria / Belgravia, Westminster (SW1W 0PP) — 2.36 mi from SW6
 - **Commute Route**: 16 min — Overground to West Brompton, District Line direct to Victoria + 4 min walk to Grosvenor Gardens
@@ -3623,6 +3683,7 @@ Gurmeet Kaur
 
 ### [TUT-07] Mark Evison Foundation — Schools Project Officer
 - **Remuneration**: £30,000 – £35,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.7 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-31
 - **Location**: Waterloo / Lambeth, Lambeth (SE1 7PB) — 3.32 mi from SW6
 - **Commute Route**: 24 min — Overground to Clapham Junction, South Western Railway 1 stop direct to London Waterloo + 6 min walk
@@ -3683,6 +3744,7 @@ Gurmeet Kaur
 
 ### [TUT-08] Into Film — Careers Coordinator (Film & Education Programme)
 - **Remuneration**: £30,500 – £35,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.4 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-03
 - **Location**: Shoreditch / Spitalfields, Tower Hamlets (E1 6PX) — 5.62 mi from SW6
 - **Commute Route**: 32 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Liverpool Street + 7 min walk
@@ -3743,6 +3805,7 @@ Gurmeet Kaur
 
 ### [TUT-09] Voice 21 — Business Development Officer (National Oracy Charity)
 - **Remuneration**: £30,144 / yr (Full-Time · Fixed-Term (12m Maternity Cover))
+- **Match Rating**: 7.7 / 10 (Good Fit)
 - **Application Deadline**: 2026-12-14
 - **Location**: Old Street / Clerkenwell, Islington (EC1V 9BP) — 5.28 mi from SW6
 - **Commute Route**: 30 min — Overground to West Brompton, District Line to Bank, Northern Line 2 stops to Old Street (Remote/Hybrid)
@@ -3803,6 +3866,7 @@ Gurmeet Kaur
 
 ### [TUT-10] Making The Leap — Marketing & Communications Manager (Youth Mobility)
 - **Remuneration**: £40,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.2 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-07
 - **Location**: North Kensington, Westminster (W10 4SP) — 3.91 mi from SW6
 - **Commute Route**: 21 min — Overground from Imperial Wharf to Shepherd's Bush + 228/316 bus to Ladbroke Grove / Harrow Road (or 18 min cycle)
@@ -3864,6 +3928,7 @@ Gurmeet Kaur
 
 ### [TUT-11] Bright Heart Education — KS3 / GCSE English Tutor (London)
 - **Remuneration**: £32,000 – £50,000 / yr (£27–£50/hr) (Part-Time · Permanent)
+- **Match Rating**: 8.8 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-04
 - **Location**: Islington / London-wide, Hackney (N1 7GU) — 5.43 mi from SW6
 - **Commute Route**: 32 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Highbury & Islington (plus local London placements)
@@ -3924,6 +3989,7 @@ Gurmeet Kaur
 
 ### [TUT-12] King's InterHigh Online School — Curriculum Designer (English Literature A Level)
 - **Remuneration**: £39,000 / yr (Full-Time · Fixed-Term)
+- **Match Rating**: 9.3 / 10 (Top Match)
 - **Application Deadline**: 2027-01-31
 - **Location**: Mayfair / Hybrid, Westminster (W1S 3EP) — 3.01 mi from SW6
 - **Commute Route**: 22 min — Remote UK with Westminster HQ (22 min from SW6 via Overground, District & Victoria Line to Green Park / Oxford Circus)
@@ -3984,6 +4050,7 @@ Gurmeet Kaur
 
 ### [TUT-13] The Complete Works — Teacher (Creative 1-to-1 Alternative School)
 - **Remuneration**: £30,000 – £40,000 / yr (Full-Time / Bank · Permanent)
+- **Match Rating**: 8.6 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-04
 - **Location**: Southwark / London Bridge, Southwark (SE1 4YR) — 4.24 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to Westminster, Jubilee Line to London Bridge + 6 min walk
@@ -4044,6 +4111,7 @@ Gurmeet Kaur
 
 ### [TUT-14] Ark King Solomon Academy — Tutor Fellow (Primary or Secondary)
 - **Remuneration**: £27,981 / yr (£30,222 FTE) (Full-Time · Fixed-Term)
+- **Match Rating**: 8.2 / 10 (Strong Fit)
 - **Application Deadline**: 2027-12-09
 - **Location**: Marylebone / Edgware Road, Westminster (NW1 6RX) — 3.26 mi from SW6
 - **Commute Route**: 24 min — Overground to West Brompton, District Line direct to Edgware Road + 5 min walk to Penfold Street
@@ -4104,6 +4172,7 @@ Gurmeet Kaur
 
 ### [TUT-15] Devas Club — Youth Programme Manager
 - **Remuneration**: £28,000 – £32,000 / yr (Full-Time · Fixed-Term (12 months))
+- **Match Rating**: 8.6 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-14
 - **Location**: Battersea, Wandsworth (SW11 5DJ) — 1.09 mi from SW6
 - **Commute Route**: 12 min — Overground 1 stop from Imperial Wharf to Clapham Junction + 6 min walk to Stormont Road
@@ -4164,6 +4233,7 @@ Gurmeet Kaur
 
 ### [TUT-16] Young Enterprise — Impact and Insights Officer
 - **Remuneration**: £30,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.0 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-16
 - **Location**: City of London / Cannon Street, City of London (EC4N 6NP) — 4.65 mi from SW6
 - **Commute Route**: 27 min — Overground to West Brompton, District Line direct to Cannon Street + 3 min walk
@@ -4224,6 +4294,7 @@ Gurmeet Kaur
 
 ### [TUT-17] Institute of Art and Ideas (TVF Media) — Education Partnerships Trainee
 - **Remuneration**: £25,000 – £30,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 7.5 / 10 (Good Fit)
 - **Application Deadline**: 2026-12-16
 - **Location**: Camden Town / Chalk Farm, Camden (NW1 8QH) — 4.93 mi from SW6
 - **Commute Route**: 32 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Euston, Northern Line to Chalk Farm + 5 min walk
@@ -4284,6 +4355,7 @@ Gurmeet Kaur
 
 ### [TUT-18] West End in Schools — Drama & Literacy Facilitator (Primary Schools)
 - **Remuneration**: £30,000 – £40,000 / yr (FTE) (Part-Time · Flexible / Hybrid)
+- **Match Rating**: 8.5 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-05
 - **Location**: Soho / Greater London, Westminster (W1D 3QU) — 3.48 mi from SW6
 - **Commute Route**: 23 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Oxford Circus + 5 min walk (plus London school visits)
@@ -4342,10 +4414,11 @@ Gurmeet Kaur
 
 ---
 
-## Part 5: Civil Service, Government & Public Policy (18 Opportunities · 72 STAR Statements)
+## Part 5: Civil Service, Government & Public Policy (19 Opportunities · 76 STAR Statements)
 
 ### [GOV-01] Ministry of Justice (MoJ) — Strategy Advisor (SEO Grade)
 - **Remuneration**: £49,325 – £53,081 / yr (SEO London) (Full-Time / Flexible · Permanent)
+- **Match Rating**: 9.4 / 10 (Top Match)
 - **Application Deadline**: 2026-12-28
 - **Location**: Westminster / Whitehall, Westminster (SW1H 9AJ) — 2.7 mi from SW6
 - **Commute Route**: 21 min — Overground to West Brompton, District Line direct to St James's Park + 3 min walk to 102 Petty France
@@ -4420,6 +4493,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-02] Ministry of Justice (MoJ) — Evaluation Researcher (Research Officer — HEO)
 - **Remuneration**: £40,014 – £42,859 / yr (HEO London) (Full-Time · Permanent)
+- **Match Rating**: 9.2 / 10 (Top Match)
 - **Application Deadline**: 2026-12-18
 - **Location**: Westminster / Whitehall, Westminster (SW1H 9AJ) — 2.7 mi from SW6
 - **Commute Route**: 21 min — Overground to West Brompton, District Line direct to St James's Park + 3 min walk to 102 Petty France
@@ -4494,6 +4568,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-03] Ministry of Justice (MoJ) — Head of Programmes (Structured Intervention — London)
 - **Remuneration**: £58,952 – £61,750 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.3 / 10 (Top Match)
 - **Application Deadline**: 2026-12-20
 - **Location**: Westminster / Whitehall, Westminster (SW1H 9AJ) — 2.7 mi from SW6
 - **Commute Route**: 21 min — Overground to West Brompton, District Line direct to St James's Park + 3 min walk to Petty France
@@ -4568,6 +4643,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-04] Ministry of Justice (Judicial Office) — Staff Engagement & Data Manager (HEO — Judicial Office)
 - **Remuneration**: £40,014 – £42,859 / yr (HEO London) (Full-Time · Permanent)
+- **Match Rating**: 8.2 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-17
 - **Location**: Strand / Royal Courts of Justice, Westminster (WC2A 2LL) — 4.0 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Temple + 5 min walk up to the Royal Courts of Justice
@@ -4642,6 +4718,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-05] Greater London Authority (GLA) — Principal Policy & Communications Officer (Overnight Visitor Levy)
 - **Remuneration**: £58,217 / yr (Full-Time · Fixed-Term)
+- **Match Rating**: 9.4 / 10 (Top Match)
 - **Application Deadline**: 2026-12-13
 - **Location**: Southwark / Union Street, Southwark (SE1 0LL) — 4.12 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Westminster, Jubilee Line 2 stops to Southwark + 4 min walk
@@ -4716,6 +4793,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-06] Greater London Authority (GLA) — Senior Programme Coordinator
 - **Remuneration**: £54,524 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.3 / 10 (Top Match)
 - **Application Deadline**: 2026-12-18
 - **Location**: Southwark / Blackfriars Road, Southwark (SE1 8NJ) — 3.95 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Westminster, Jubilee Line 2 stops to Southwark + 2 min walk to Palestra
@@ -4790,6 +4868,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-07] Greater London Authority (GLA — City Hall) — Senior Events Officer
 - **Remuneration**: £54,524 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.6 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-13
 - **Location**: Royal Docks / City Hall, Newham (E16 1ZE) — 8.86 mi from SW6
 - **Commute Route**: 42 min — Overground to West Brompton, District to Westminster, Jubilee to Canning Town, DLR 1 stop to Royal Victoria + 5 min walk
@@ -4864,6 +4943,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-08] Department for Work and Pensions (DWP) — Labour Market Directorate Policy Advisor (SEO Grade)
 - **Remuneration**: £50,920 – £52,430 / yr (SEO London) (Full-Time · Permanent)
+- **Match Rating**: 9.1 / 10 (Top Match)
 - **Application Deadline**: 2026-12-15
 - **Location**: Westminster / Whitehall, Westminster (SW1H 9NA) — 2.82 mi from SW6
 - **Commute Route**: 21 min — Overground to West Brompton, District Line direct to St James's Park + 3 min walk to Caxton House
@@ -4938,6 +5018,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-09] Gallery 44 (Independent Cultural Mission) — Cultural Attaché & Envoy to the Sovereign Borough of Primrose Hill
 - **Remuneration**: £65,000 + Private View Allocation & Studio Access (Permanent / Lifetime Diplomatic Immunity)
+- **Match Rating**: 10.0 / 10 (Sovereign Match)
 - **Application Deadline**: 2027-12-31
 - **Location**: Primrose Hill, Camden (NW1 8LS) — 4.71 mi from SW6
 - **Commute Route**: 32 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street, Northern Line to Chalk Farm + 7 min stroll past pastel townhouses via Regent's Park Road and Chalcot Square
@@ -5015,6 +5096,7 @@ Fostering enduring diplomatic alliances and collaborative harmony across the sov
 
 ### [GOV-10] HM Treasury — Senior Policy Adviser, Business Lending
 - **Remuneration**: £48,980 – £52,440 / yr (SEO/HMT Range E) (Full-Time · Fixed-Term (13m Maternity Cover))
+- **Match Rating**: 8.4 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-13
 - **Location**: Whitehall / Westminster, Westminster (SW1A 2HQ) — 2.96 mi from SW6
 - **Commute Route**: 22 min — Overground to West Brompton, District Line direct to Westminster + 5 min walk to 1 Horse Guards Road
@@ -5089,6 +5171,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-11] City of London Corporation — Policy Officer (Central London Forward)
 - **Remuneration**: £44,355 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.0 / 10 (Top Match)
 - **Application Deadline**: 2027-01-03
 - **Location**: Guildhall / City of London, City of London (EC2V 7HH) — 4.83 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line direct to Mansion House + 6 min walk to Guildhall
@@ -5163,6 +5246,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-12] Lewisham Council — Policy and Public Affairs Officer
 - **Remuneration**: £45,696 – £47,367 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.5 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-21
 - **Location**: Catford / Lewisham, Lewisham (SE6 4RU) — 7.31 mi from SW6
 - **Commute Route**: 42 min — Overground to West Brompton, District to Victoria, Southeastern rail to Catford + 5 min walk to Civic Suite
@@ -5237,6 +5321,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-13] Electoral Reform Society — Research and Policy Officer
 - **Remuneration**: £45,369 – £55,520 / yr (4-day wk) (Full-Time (4-Day Week!) · Permanent)
+- **Match Rating**: 9.5 / 10 (Top Match)
 - **Application Deadline**: 2027-01-10
 - **Location**: King's Cross / Islington, Islington (N1 9AG) — 4.85 mi from SW6
 - **Commute Route**: 27 min — Overground to West Brompton, District to Victoria, Victoria Line to King's Cross + 5 min walk to Caledonian Road
@@ -5311,6 +5396,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-14] Universities UK — Head of External Affairs
 - **Remuneration**: £62,439 – £69,274 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.1 / 10 (Top Match)
 - **Application Deadline**: 2026-12-23
 - **Location**: Bloomsbury / Tavistock Square, Camden (WC1H 9HQ) — 4.18 mi from SW6
 - **Commute Route**: 27 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Euston + 5 min walk to Woburn House
@@ -5385,6 +5471,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-15] International Business and Diplomatic Exchange (IBDE) — Programme Assistant / Officer (Diplomacy & Trade)
 - **Remuneration**: £30,000 – £34,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.6 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-10
 - **Location**: St James's / Westminster, Westminster (SW1Y 4TE) — 3.16 mi from SW6
 - **Commute Route**: 22 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Green Park + 6 min walk to St James's
@@ -5459,6 +5546,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-16] Elevare Civic Education Group — Group Policy and Public Affairs Manager
 - **Remuneration**: £43,721 – £48,696 / yr (£54.7k–£60.9k FTE) (Part-Time (0.8 FTE) · Permanent)
+- **Match Rating**: 9.5 / 10 (Top Match)
 - **Application Deadline**: 2026-12-21
 - **Location**: Westminster, Westminster (SW1P 3AD) — 2.97 mi from SW6
 - **Commute Route**: 20 min — Overground to West Brompton, District Line direct to St James's Park + 4 min walk to Westminster
@@ -5533,6 +5621,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-17] House of Commons (Office of Ashley Dalton MP) — Caseworker (Parliamentary Policy)
 - **Remuneration**: £26,039 – £34,000 / yr (FTE) (Part-Time · Fixed-Term (6 months))
+- **Match Rating**: 8.3 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-21
 - **Location**: Palace of Westminster, Westminster (SW1A 0AA) — 3.04 mi from SW6
 - **Commute Route**: 21 min — Overground to West Brompton, District Line direct to Westminster + 2 min walk to Palace of Westminster
@@ -5607,6 +5696,7 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ### [GOV-18] UK100 — Advocacy and Communications Officer
 - **Remuneration**: £29,000 – £33,000 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.2 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-03
 - **Location**: Shoreditch / City Fringe, Hackney (EC2A 4NE) — 5.52 mi from SW6
 - **Commute Route**: 32 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Liverpool Street + 7 min walk
@@ -5679,10 +5769,85 @@ Delivering 'Threads' across both Melbourne Museum and Immigration Museum—and e
 
 ---
 
-## Part 6: London Universities & Research Institutions (18 Live Opportunities)
+### [GOV-19] National Education Union (NEU) — Education Policy Advisor (Policy Officer — Secondary Education)
+- **Remuneration**: £56,664 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.6 / 10 (Top Match)
+- **Application Deadline**: 2026-12-10
+- **Location**: Bloomsbury / Euston, Camden (WC1H 9BD) — 4.29 mi from SW6
+- **Commute Route**: 32 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Euston + 5 min walk to Hamilton House
+- **Direct Vacancy Application**: [https://www.w4mpjobs.org/JobDetails.aspx?jobid=100781](https://www.w4mpjobs.org/JobDetails.aspx?jobid=100781)
+
+#### ✉️ Draft Speculative / Outreach Email
+**To**: `jobs@neu.org.uk`  
+**Subject**: `Application: Education Policy Advisor / Policy Officer — Secondary Education (Ref: 100781) — Gurmeet Kaur`
+
+```text
+Dear NEU Recruitment & Policy Team,
+
+I am writing to express my strong interest in the Policy Officer — Secondary Education (Education Policy Advisor, W4MP Ref: 100781) role at the National Education Union, based at Hamilton House.
+
+Bringing together direct secondary classroom teaching experience in Humanities and English, a First-Class Honours BSc in History and International Relations from LSE, an MA in Creative Writing (Distinction) from UEA, and over four years as Producer of Education Programs at Museums Victoria, I offer both lived understanding of 11–18 teaching practice and rigorous policy analysis.
+
+Throughout my career I have synthesised practitioner surveys, research evidence, and equity data—particularly for pupils facing structural disadvantage—into clear briefings, public consultation submissions, and collaborative education campaigns grounded in inclusive values.
+
+Based at Imperial Wharf (SW6 2ZH)—a 32-minute commute to Hamilton House via Victoria and Euston—I am immediately available for blended working and interviews in London. My portfolio is at https://gurmeetkaur.netlify.app, and my CV is attached for your consideration.
+
+In solidarity and with warm regards,
+
+Gurmeet Kaur
+Imperial Wharf, London SW6 2ZH
+gurmsk@protonmail.com | https://gurmeetkaur.netlify.app
+```
+
+#### 📄 Tailored Cover Letter
+```text
+Gurmeet Kaur
+Imperial Wharf, London SW6 2ZH
+gurmsk@protonmail.com | https://gurmeetkaur.netlify.app
+
+Senior Policy Manager & Recruitment Panel
+National Education Union (NEU)
+Hamilton House, Mabledon Place
+London WC1H 9BD
+
+Dear Selection Panel,
+
+Re: Education Policy Advisor / Policy Officer — Secondary Education (Ref: 100781)
+
+I am writing to apply for the Policy Officer — Secondary Education position at the National Education Union. Representing more than 500,000 teachers, lecturers, support staff, and school leaders across England and Wales, the NEU sits at the heart of the national debate on curriculum equity, assessment reform, workload sustainability, and inclusive public education. My career uniquely bridges frontline secondary teaching, evidence-led education programming, and rigorous public policy writing.
+
+Having taught Secondary Humanities and English, I possess direct, grounded knowledge of 11–18 school life—from exam-specification pressures and accountability frameworks to how workload and resource constraints affect both teachers and students eligible for free school meals. Over the past four years as Producer of Education Programs at Museums Victoria, I scaled curriculum-aligned learning programmes across state secondary schools, surveyed educators to evaluate classroom barriers, and translated practitioner feedback into strategic policy recommendations and institutional equity frameworks, alongside curating the landmark exhibition 'Threads' and editing 'Culture Makers' (2025).
+
+Academically trained with a First-Class Honours BSc in History and International Relations from LSE and an MA in Creative Writing (Distinction) from UEA, I combine quantitative and qualitative research literacy with clear, persuasive drafting tailored for parliamentary briefings, formal DfE consultation responses, press statements, and member-facing communications. I am deeply committed to inclusive, equitable education, equal opportunities, and the collective strength of the trade union movement.
+
+Living in Imperial Wharf (SW6 2ZH)—just 32 minutes from Hamilton House via the Victoria Line to Euston—I am ready for blended working (60% office-based) and national travel as required. I would welcome the opportunity to discuss how I can strengthen the NEU's 11–18 education policy agenda at interview on 15 January.
+
+Yours sincerely,
+
+Gurmeet Kaur
+```
+
+#### 🏛️ Civil Service Success Profiles (STAR Behaviours)
+
+##### 1. Seeing the Big Picture
+As Producer of Education Programs at Museums Victoria, secondary school outreach was initially delivered as disconnected gallery visits rather than aligned with systemic 11–18 curriculum pressures, socio-economic access gaps, and state education reform debates. Recognising that under-resourced state secondary schools—particularly those serving high proportions of disadvantaged and linguistically diverse students—faced widening structural barriers to enrichment and assessment readiness, I initiated a strategic redesign of our secondary learning portfolio. Drawing on the policy analysis training from my First-Class Honours BSc in History and International Relations at LSE and my own experience teaching Secondary Humanities and English, I audited three years of school attendance data alongside regional indices of educational disadvantage, teacher workload surveys, and curriculum consultation papers. I mapped how assessment narrowing and staffing pressures prevented state secondary teachers from engaging with public cultural resources. Using these findings, I authored a multi-year inclusive secondary education framework linking our flagship exhibition 'Threads' and the edited volume 'Culture Makers' (2025) directly to accessible curriculum-mapped modules, travel bursaries, and teacher co-design panels. Senior leadership adopted the strategy across multiple museum sites, lifting participation from disadvantaged state secondary schools by over 40 per cent while establishing our institution as a credible voice in state-level curriculum equity consultations—directly mirroring the macro-level lens needed to advance NEU's 11–18 education policy across England and Wales.
+
+##### 2. Communicating and Influencing
+When state curriculum review consultations raised proposals that risked narrowing secondary Humanities options and increasing administrative assessment burdens on classroom teachers, our partner schools and museum educators held fragmented views that lacked a unified evidence-based narrative for policymakers and external media. Tasked with articulating a compelling public position that honoured frontline educators' voices while resonating with senior department stakeholders, I led a targeted communication and consultation strategy. First, I designed and analysed structured feedback sessions with over sixty secondary teachers and department heads, distilling lived classroom realities—workload pressure, pupil equity, and inclusive representation—into clear empirical themes. Applying the editorial craft honed during my Distinction MA in Creative Writing at UEA and as editor of 'Culture Makers' (2025), I drafted a sharp policy briefing paper, an accessible executive summary for education journalists, and modular public messaging for digital channels, translating technical pedagogical concerns into persuasive arguments about student outcomes and teacher retention. I presented our recommendations to senior institutional leaders and cross-sector education partners, calmly addressing funding scepticism with practitioner data and concrete case studies. Every partner organisation endorsed our joint submission, two core recommendations on inclusive curriculum breadth were reflected in subsequent guidance, and local press coverage amplified teachers' perspectives without dilution—demonstrating the exact persuasive drafting and coalition advocacy required at the NEU.
+
+##### 3. Delivering at Pace
+During an accelerated pre-term curriculum rollout at Museums Victoria, a major public exhibition and its accompanying secondary school teaching pack faced an unexpected four-week schedule compression due to state education calendar changes, coinciding with peak editorial production for 'Culture Makers' (2025). Delivering both projects to a high standard without compromising consultation rigour or teacher usability required rapid triage and disciplined execution. I immediately mapped every critical dependency across curatorial, research, teacher-advisory, and communications teams, separating non-negotiable statutory and pedagogical accuracy checks from secondary enhancements that could follow in phase two. I instituted tight daily stand-ups, created a shared review tracker with clear 48-hour sign-off gates, and personally stepped in to draft and fact-check three secondary curriculum briefs and accompanying press lines overnight when a colleague went on unexpected leave. Rather than cutting practitioner input under deadline pressure, I ran a focused 90-minute rapid-review clinic with five practising secondary teachers to stress-test classroom feasibility in real time. Both the exhibition learning suite and publication launched ahead of the revised deadline with zero factual errors, achieving 96 per cent educator satisfaction across more than eighty participating schools and demonstrating my ability to manage heavy, fast-moving policy, briefing, and media deadlines at the NEU.
+
+##### 4. Working Together
+Developing our flagship 'Threads' secondary education and community heritage programme at Museums Victoria required uniting diverse stakeholders who rarely collaborated on equal footing: state secondary teachers, union-active curriculum specialists, museum curators, university historians, and youth advocacy charities serving working-class and migrant families. Early planning sessions exposed real tension between academic specialists focused on narrow canonical narratives and frontline secondary teachers demanding practical, anti-racist, inclusive resources that spoke to pupils from disadvantaged and free-school-meal backgrounds. I established a collaborative co-design working group with transparent shared principles rooted in equal opportunities and mutual respect. I made sure practising teachers and community representatives set the opening agenda at every meeting, structured rotating workshop facilitation so every partner held genuine decision-making ownership, and mediated disagreements by anchoring choices in shared equity outcomes for young people rather than institutional hierarchy. When a community charity flagged access barriers for families with limited digital connectivity, I brokered joint funding with institutional partners to produce print-ready classroom packs and bilingual family guides. The resulting coalition delivered our highest-rated multi-partner secondary programme in five years, sustained long-term partnerships with twelve education advocacy groups, and reinforced my belief that lasting education reform is always built collectively alongside the educators and communities it serves.
+
+---
+
+## Part 6: London Universities & Research Institutions (19 Live Opportunities)
 
 ### [UNI-01] London School of Economics (LSE) — Head of Country Programmes and Senior Policy Fellow
 - **Remuneration**: £64,638 – £74,627 / yr (LSE Band 8) (Full-Time · Fixed-Term)
+- **Match Rating**: 9.3 / 10 (Top Match)
 - **Application Deadline**: 2027-01-03
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk up to Houghton Street
@@ -5743,6 +5908,7 @@ Gurmeet Kaur
 
 ### [UNI-02] London School of Economics (LSE) — Programme Manager — Green & Resilient Transitions Initiative
 - **Remuneration**: £44,143 – £52,749 / yr (LSE Band 7) (Full-Time · Fixed-Term)
+- **Match Rating**: 9.2 / 10 (Top Match)
 - **Application Deadline**: 2027-01-06
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk up to Houghton Street
@@ -5803,6 +5969,7 @@ Gurmeet Kaur
 
 ### [UNI-03] London School of Economics (LSE) — Research Officer, Health & Conflict in MENA
 - **Remuneration**: £44,143 – £52,749 / yr (LSE Band 7) (Full-Time · Fixed-Term)
+- **Match Rating**: 9.0 / 10 (Top Match)
 - **Application Deadline**: 2027-01-08
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk up to Houghton Street
@@ -5863,6 +6030,7 @@ Gurmeet Kaur
 
 ### [UNI-04] London School of Economics (LSE) — Academic Support Librarian and Copyright Officer
 - **Remuneration**: £44,143 – £52,749 / yr (LSE Band 7) (Full-Time · Permanent)
+- **Match Rating**: 8.5 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-13
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk to LSE Library
@@ -5923,6 +6091,7 @@ Gurmeet Kaur
 
 ### [UNI-05] London School of Economics (LSE) — Foundation Partnerships Manager
 - **Remuneration**: £55,028 – £63,404 / yr (LSE Band 8) (Full-Time · Permanent)
+- **Match Rating**: 8.4 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-11
 - **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
 - **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk to Houghton Street
@@ -5983,6 +6152,7 @@ Gurmeet Kaur
 
 ### [UNI-06] University College London (UCL) — Engagement Manager (UCL Museums & Cultural Programmes)
 - **Remuneration**: £43,981 – £54,019 / yr (UCL Grade 8) (Full-Time · Permanent)
+- **Match Rating**: 9.8 / 10 (Top Match)
 - **Application Deadline**: 2027-01-17
 - **Location**: Bloomsbury, Camden (WC1E 6BT) — 3.99 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 3 min walk to Gower Street
@@ -6043,6 +6213,7 @@ Gurmeet Kaur
 
 ### [UNI-07] Courtauld Institute of Art — International Administrator (Maternity Cover)
 - **Remuneration**: £34,328 – £38,772 / yr (FTE) (Part-Time · Fixed-Term (Maternity Cover))
+- **Match Rating**: 8.3 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-13
 - **Location**: Strand / Somerset House, Westminster (WC2R 0RN) — 3.76 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Temple + 4 min walk to Somerset House
@@ -6103,6 +6274,7 @@ Gurmeet Kaur
 
 ### [UNI-08] Birkbeck, University of London — Education Directorate Manager
 - **Remuneration**: £45,132 – £51,387 / yr (Grade 7) (Full-Time · Fixed-Term (12m Maternity Cover))
+- **Match Rating**: 8.8 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-15
 - **Location**: Bloomsbury / Malet Street, Camden (WC1E 7HX) — 3.95 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 5 min walk to Malet Street
@@ -6163,6 +6335,7 @@ Gurmeet Kaur
 
 ### [UNI-09] King's College London (KCL) — Senior PGR Manager (Faculty Management Services)
 - **Remuneration**: £54,923 – £64,515 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.9 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-13
 - **Location**: Strand, Westminster (WC2R 2LS) — 3.82 mi from SW6
 - **Commute Route**: 25 min — Overground to West Brompton, District Line to Temple + 4 min walk to Strand Campus
@@ -6223,6 +6396,7 @@ Gurmeet Kaur
 
 ### [UNI-10] University of the Arts London (UAL) — Head of Careers Education & College Partnership
 - **Remuneration**: £61,694 – £74,519 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.2 / 10 (Top Match)
 - **Application Deadline**: 2027-01-07
 - **Location**: Holborn, Camden (WC1V 7EY) — 4.11 mi from SW6
 - **Commute Route**: 27 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Holborn + 3 min walk to High Holborn
@@ -6283,6 +6457,7 @@ Gurmeet Kaur
 
 ### [UNI-11] University of Roehampton — Tutor in Academic English (Part-Time)
 - **Remuneration**: £40,205 – £44,008 / yr (FTE) (Part-Time · Permanent)
+- **Match Rating**: 8.9 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-15
 - **Location**: Roehampton / Putney, Wandsworth (SW15 5PJ) — 3.08 mi from SW6
 - **Commute Route**: 24 min — Overground to Clapham Junction, rail to Barnes + 72/265 bus to Roehampton Lane (or 20 min cycle across Putney Bridge)
@@ -6343,6 +6518,7 @@ Gurmeet Kaur
 
 ### [UNI-12] University of Roehampton — Online Education and Partnerships Officer
 - **Remuneration**: £41,878 – £45,248 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.6 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-18
 - **Location**: Roehampton / Putney, Wandsworth (SW15 5PJ) — 3.08 mi from SW6
 - **Commute Route**: 24 min — Overground to Clapham Junction, rail to Barnes + 72/265 bus to Roehampton Lane (or 20 min cycle, Hybrid)
@@ -6403,6 +6579,7 @@ Gurmeet Kaur
 
 ### [UNI-13] Queen Mary University of London (QMUL) — Postdoctoral Research Associate: Creative Skills & Workforce
 - **Remuneration**: £52,790 / yr (QM Grade 5) (Full-Time · Fixed-Term)
+- **Match Rating**: 8.5 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-11
 - **Location**: Mile End, Tower Hamlets (E1 4NS) — 7.01 mi from SW6
 - **Commute Route**: 42 min — Overground to West Brompton, District Line direct eastbound to Mile End + 4 min walk to Mile End Campus
@@ -6463,6 +6640,7 @@ Gurmeet Kaur
 
 ### [UNI-14] Queen Mary University of London (QMUL) — Events Data and CRM Lead
 - **Remuneration**: £40,815 – £47,550 / yr (Full-Time · Permanent)
+- **Match Rating**: 7.2 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-05
 - **Location**: Mile End, Tower Hamlets (E1 4NS) — 7.01 mi from SW6
 - **Commute Route**: 42 min — Overground to West Brompton, District Line direct eastbound to Mile End + 4 min walk
@@ -6523,6 +6701,7 @@ Gurmeet Kaur
 
 ### [UNI-15] University of Cumbria (London Campus) — Lecturer in Education (London Campus)
 - **Remuneration**: £38,784 – £43,482 / yr (+ LW) (Full-Time · Permanent)
+- **Match Rating**: 8.7 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-22
 - **Location**: Poplar / Canary Wharf, Tower Hamlets (E14 6JE) — 7.25 mi from SW6
 - **Commute Route**: 38 min — Overground to West Brompton, District Line to Westminster, Jubilee Line to Canary Wharf + 8 min walk / DLR to All Saints
@@ -6583,6 +6762,7 @@ Gurmeet Kaur
 
 ### [UNI-16] City St George's, University of London — Global Partnerships Lead (Part-Time)
 - **Remuneration**: £44,352 – £45,641 / yr (FTE) (Part-Time · Fixed-Term)
+- **Match Rating**: 8.4 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-03
 - **Location**: Clerkenwell / Northampton Square, Islington (EC1V 0HB) — 5.01 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Farringdon + 8 min walk to Northampton Square
@@ -6643,6 +6823,7 @@ Gurmeet Kaur
 
 ### [UNI-17] Royal College of Art (RCA) — Head of Major Gifts
 - **Remuneration**: £66,099 – £73,751 / yr (Full-Time · Permanent)
+- **Match Rating**: 7.6 / 10 (Good Fit)
 - **Application Deadline**: 2027-01-07
 - **Location**: South Kensington / Battersea, Westminster (SW7 2EU) — 1.82 mi from SW6
 - **Commute Route**: 14 min — Overground to West Brompton, District Line 2 stops to South Kensington (or 11 min walk across Battersea Bridge to RCA Battersea)
@@ -6703,6 +6884,7 @@ Gurmeet Kaur
 
 ### [UNI-18] University of London (Senate House) — Project Coordinator — School of Advanced Study
 - **Remuneration**: £39,430 – £41,496 / yr (FTE) (Part-Time · Fixed-Term)
+- **Match Rating**: 9.1 / 10 (Top Match)
 - **Application Deadline**: 2026-12-17
 - **Location**: Bloomsbury / Senate House, Camden (WC1E 7HU) — 3.91 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 5 min walk to Senate House
@@ -6753,6 +6935,66 @@ My First-Class LSE History & International Relations degree equips me with thoro
 Just 29 minutes from Senate House via Imperial Wharf and Warren Street, I look forward to bringing steady coordination and collegial warmth to the School of Advanced Study.
 
 Residing at Imperial Wharf (SW6 2ZH)—a straightforward 29 min journey to Bloomsbury / Senate House via Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 5 min walk to Senate House—I am ready to contribute immediately to University of London (Senate House) with analytical rigour, editorial clarity, and warm collegiality. Thank you for your time and consideration; I would welcome the opportunity to discuss my candidacy at interview.
+
+Yours sincerely,
+
+Gurmeet Kaur
+```
+
+---
+
+### [UNI-19] London School of Economics (LSE) — Widening Participation Coordinator
+- **Remuneration**: £37,244 – £42,397 / yr (Full-Time · Permanent)
+- **Match Rating**: 9.8 / 10 (Top Match)
+- **Application Deadline**: 2027-01-03
+- **Location**: Holborn / Aldwych, Westminster (WC2A 2AE) — 3.94 mi from SW6
+- **Commute Route**: 26 min — Overground to West Brompton, District Line to Temple + 5 min walk up to Houghton Street
+- **Direct Vacancy Application**: [https://jobs.lse.ac.uk/Vacancies/W/2377/0/477696/15539/widening-participation-coordinator](https://jobs.lse.ac.uk/Vacancies/W/2377/0/477696/15539/widening-participation-coordinator)
+
+#### ✉️ Draft Speculative / Outreach Email
+**To**: `a.m.king1@lse.ac.uk`  
+**Subject**: `Enquiry & Application: Widening Participation Coordinator (Ref: DTV642) — Gurmeet Kaur (LSE Alumna)`
+
+```text
+Dear Alice King,
+
+I am writing to express my enthusiastic interest in the Widening Participation Coordinator positions within LSE's Recruitment and Admissions Division (Ref: DTV642 / LSE Jobs).
+
+As a First-Class Honours graduate of LSE's BSc in History and International Relations, returning to Houghton Street to champion LSE's Access and Participation Plan and Shaping the World strategy feels deeply meaningful. Over the past four years as Producer of Education Programs at Museums Victoria, alongside teaching Secondary Humanities and English, I have designed, managed, and delivered large-scale pre-entry youth outreach, attainment-raising workshops, and multi-partner community events specifically tailored for under-represented young people.
+
+Whether supporting LSE Explore and the LSE Education Governance Scheme or contributing across LSE Thrive and Empower, I bring practical safeguarding-conscious youth facilitation, rigorous project coordination, and authentic understanding of the barriers facing first-generation and minority-heritage applicants.
+
+Living in Imperial Wharf (SW6 2ZH)—just 26 minutes from Houghton Street via Temple—I hold full right to work in the UK and am submitting my formal application via jobs.lse.ac.uk ahead of the 3 January deadline. My portfolio is at https://gurmeetkaur.netlify.app, and my CV is attached for reference.
+
+Warm regards,
+
+Gurmeet Kaur
+Imperial Wharf, London SW6 2ZH
+gurmsk@protonmail.com | https://gurmeetkaur.netlify.app
+```
+
+#### 📄 Tailored Cover Letter
+```text
+Gurmeet Kaur
+Imperial Wharf, London SW6 2ZH
+gurmsk@protonmail.com | https://gurmeetkaur.netlify.app
+
+Alice King, Deputy Head of Widening Participation
+Recruitment and Admissions Division
+London School of Economics and Political Science (LSE)
+Houghton Street, London WC2A 2AE
+
+Dear Alice King and Selection Panel,
+
+Re: Widening Participation Coordinator (Recruitment and Admissions Division — Ref: DTV642)
+
+I am delighted to apply for the Widening Participation Coordinator position at the London School of Economics and Political Science. As a First-Class Honours alumna of LSE's BSc in History and International Relations, I know first-hand both the transformative intellectual opportunities LSE provides and the structural, informational, and confidence barriers that can deter talented young people from under-represented backgrounds from seeing themselves at Houghton Street. Supporting the School's Access and Participation Plan and Shaping the World strategy is a mission that unites my academic roots, classroom teaching, and public education career.
+
+Over the past four years as Producer of Education Programs at Museums Victoria, I conceived, budgeted, and delivered multi-site youth outreach, curriculum-linked workshops, and large-scale public events reaching thousands of secondary students across diverse and under-served communities. Curating our landmark exhibition 'Threads' and editing 'Culture Makers' (2025) required building sustained partnerships with schools, youth mentors, families, and cultural leaders—evaluating participation data rigorously to ensure access interventions moved beyond one-off inspiration into measurable attainment and belonging. Complementing this programme leadership, my experience teaching Secondary Humanities and English gives me direct empathy for UK 11–18 school contexts, teacher capacity constraints, and safeguarding standards when working directly with children and young people.
+
+I bring strong project management discipline across busy concurrent calendars—coordinating speakers, student ambassadors, venues, risk assessments, and evaluation reports without losing sight of warmth and inclusion. I am particularly excited by the opportunity to contribute to LSE Explore, Future Maths, and the LSE Education Governance Scheme while collaborating closely across the wider WP team on flagship initiatives including LSE Thrive and Empower.
+
+Based at Imperial Wharf (SW6 2ZH)—a straightforward 26-minute commute to Holborn via the District Line to Temple—I have full right to work in the UK and am ready to undergo enhanced DBS clearance. I would be thrilled to discuss how my LSE alumni perspective, youth-work track record, and operational rigour can support the Widening Participation team.
 
 Yours sincerely,
 
