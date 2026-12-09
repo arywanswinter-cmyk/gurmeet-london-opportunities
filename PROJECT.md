@@ -44,7 +44,16 @@ The full run checks each vacancy over HTTP and retries uncertain responses in he
 
 For a link that remains inconclusive after the live checks, the suite can use a manual Chrome observation from `tests/chrome_vacancy_evidence.json`. Each record identifies the listing, exact URL, employer, advertised title, application button, observation time, and advertised closing time. Evidence expires 24 hours after observation or at the advertised closing time, whichever comes first. Use timestamps with a time zone and record the earlier time when the advert shows conflicting deadlines. Current evidence of a closure or missing vacancy takes precedence.
 
-After checking a vacancy in regular Chrome, save the observations in a separate JSON file keyed by listing ID and run this command from the repository root.
+Generate a manual Chrome checklist from a network-enabled suite report. Run these as separate commands from the repository root. The suite still writes a report when links are inconclusive and it exits with code `2`.
+
+```sh
+python3 tests/run_tests.py --regular-chrome --json-report suite-report.json
+python3 -m tests.generate_chrome_observations suite-report.json
+```
+
+The generated `observations.json` includes unresolved links and links that relied on dated manual evidence. It pre-fills the listing ID, URL, employer, and title, and leaves the observation fields blank. A valid report with no links to review produces `{}`. Use `--output` to select another filename if `observations.json` already exists.
+
+Check each vacancy in regular Chrome, complete its observation fields, and set `outcome` to `live` or `inconclusive`. Remove any entries you have yet to check from the file you import.
 
 ```sh
 python3 -m tests.refresh_chrome_evidence observations.json
