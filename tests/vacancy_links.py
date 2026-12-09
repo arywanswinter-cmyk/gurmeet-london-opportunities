@@ -141,20 +141,27 @@ def find_chrome():
     return None
 
 
-def probe_browser(urls):
+def probe_browser(urls, *, regular_chrome=False):
     """Render fallback requests in a temporary Chrome profile, with no sign-in."""
     node = shutil.which('node')
     chrome = find_chrome()
     if not node or not chrome:
         return {}, 'browser fallback needs Node.js 22+ and Chrome or Chromium (set CHROME_BIN if needed)'
     script = Path(__file__).with_name('chrome_vacancy_probe.mjs')
+    command = [node, str(script), chrome]
+    worker_budget = 14
+    if regular_chrome:
+        command.append('regular')
+        worker_budget = 32
     try:
         with subprocess.Popen(
-            [node, str(script), chrome], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+            command, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
             stderr=subprocess.PIPE, text=True,
         ) as process:
             try:
-                stdout, stderr = process.communicate(json.dumps(urls), timeout=math.ceil(len(urls) / 4) * 14 + 20)
+                stdout, stderr = process.communicate(
+                    json.dumps(urls), timeout=math.ceil(len(urls) / 4) * worker_budget + 20,
+                )
             except subprocess.TimeoutExpired:
                 process.terminate()
                 try:
@@ -171,7 +178,30 @@ def probe_browser(urls):
     return pages, None
 
 
-def audit_vacancy_links(jobs):
+def retry_in_regular_chrome(jobs, rows):
+    unresolved = [row for row in rows if row['outcome'] == 'unverified']
+    summary = dict(attempted=len(unresolved), browser_open=0, broken=0, unverified=0)
+    if not unresolved:
+        return summary
+
+    by_id = {job['id']: job for job in jobs}
+    urls = list(dict.fromkeys(row['url'] for row in unresolved))
+    pages, error = probe_browser(urls, regular_chrome=True)
+    for row in unresolved:
+        page = pages.get(row['url'])
+        if page:
+            outcome, detail = classify_browser(by_id[row['id']], page)
+            row['regular_browser'] = {'status': page['status'], 'url': page['url'], 'detail': detail}
+        else:
+            outcome = 'unverified'
+            detail = error or 'regular Chrome produced no result'
+            row['regular_browser'] = {'detail': detail}
+        row.update(outcome=outcome, detail=detail)
+        summary[outcome] += 1
+    return summary
+
+
+def audit_vacancy_links(jobs, *, regular_chrome=False):
     urls = list(dict.fromkeys(job['apply_url'] for job in jobs if job.get('apply_url')))
     http = check_urls_concurrently(urls, inspect_html=html_hint)
     observations = {}
@@ -181,7 +211,6 @@ def audit_vacancy_links(jobs):
     fallback = [url for url, (status, _, detail) in observations.items() if status != 200 or detail]
     pages, driver_error = probe_browser(fallback) if fallback else ({}, None)
     attempted = set(fallback)
-    counts = dict.fromkeys(('http_open', 'browser_open', 'broken', 'unverified'), 0)
     rows = []
 
     for job in jobs:
@@ -199,7 +228,6 @@ def audit_vacancy_links(jobs):
         else:
             outcome = 'unverified'
             detail = driver_error or 'browser fallback produced no result'
-        counts[outcome] += 1
         row = {
             'id': job['id'], 'url': url, 'outcome': outcome, 'detail': detail,
             'http_status': status, 'http_url': final_url, 'http_detail': http_detail,
@@ -207,4 +235,12 @@ def audit_vacancy_links(jobs):
         if page:
             row.update(browser_status=page['status'], browser_url=page['url'])
         rows.append(row)
-    return {'summary': counts, 'links': rows}
+
+    audit = {'links': rows}
+    if regular_chrome:
+        audit['regular_chrome'] = retry_in_regular_chrome(jobs, rows)
+    counts = dict.fromkeys(('http_open', 'browser_open', 'broken', 'unverified'), 0)
+    for row in rows:
+        counts[row['outcome']] += 1
+    audit['summary'] = counts
+    return audit

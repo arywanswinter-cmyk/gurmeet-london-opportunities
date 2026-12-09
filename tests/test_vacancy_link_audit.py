@@ -1,5 +1,5 @@
 import unittest
-from unittest.mock import patch
+from unittest.mock import call, patch
 
 from tests.vacancy_links import audit_vacancy_links, classify_browser, html_hint
 
@@ -68,3 +68,34 @@ class TestVacancyLinkAudit(unittest.TestCase):
             audit = audit_vacancy_links([self.job])
         browser.assert_not_called()
         self.assertEqual(audit['summary']['http_open'], 1)
+
+    def test_regular_chrome_retries_only_inconclusive_links(self):
+        url = self.job['apply_url']
+        other = dict(self.job, id='test-02', apply_url='https://employer.example/vacancy/42')
+        broken = dict(self.job, id='test-03', apply_url='https://employer.example/vacancy/43')
+        urls = [url, other['apply_url'], broken['apply_url']]
+        first_browser = {u: self.page(403, url=u) for u in urls}
+        first_browser[broken['apply_url']] = self.page(410, url=broken['apply_url'])
+        second_browser = {url: self.page(), other['apply_url']: self.page(403, url=other['apply_url'])}
+
+        with patch('tests.vacancy_links.check_urls_concurrently',
+                   return_value={u: (403, u, 'Forbidden') for u in urls}), \
+             patch('tests.vacancy_links.probe_browser',
+                   side_effect=[(first_browser, None), (second_browser, None)]) as browser:
+            audit = audit_vacancy_links([self.job, other, broken], regular_chrome=True)
+
+        self.assertEqual(browser.call_args_list, [call(urls), call(urls[:2], regular_chrome=True)])
+        self.assertEqual(audit['summary'], {'http_open': 0, 'browser_open': 1, 'broken': 1, 'unverified': 1})
+        self.assertEqual(audit['regular_chrome'], {'attempted': 2, 'browser_open': 1, 'broken': 0, 'unverified': 1})
+        self.assertEqual(audit['links'][0]['browser_status'], 403)
+        self.assertEqual(audit['links'][0]['regular_browser']['status'], 200)
+        self.assertNotIn('regular_browser', audit['links'][2])
+
+    def test_unavailable_regular_chrome_preserves_inconclusive_status(self):
+        url = self.job['apply_url']
+        with patch('tests.vacancy_links.check_urls_concurrently', return_value={url: (403, url, 'Forbidden')}), \
+             patch('tests.vacancy_links.probe_browser',
+                   side_effect=[({url: self.page(403)}, None), ({}, 'Chrome failed to start')]):
+            audit = audit_vacancy_links([self.job], regular_chrome=True)
+        self.assertEqual(audit['summary']['unverified'], 1)
+        self.assertEqual(audit['links'][0]['regular_browser']['detail'], 'Chrome failed to start')

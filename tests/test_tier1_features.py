@@ -27,6 +27,8 @@ from tests.vacancy_links import audit_vacancy_links
 
 
 class TestTier1Features(unittest.TestCase):
+    regular_chrome = False
+
     @classmethod
     def setUpClass(cls):
         cls.jobs = load_jobs_from_index()
@@ -93,7 +95,7 @@ class TestTier1Features(unittest.TestCase):
         if self.skip_network:
             self.skipTest("Network test skipped via SKIP_NETWORK environment variable.")
 
-        self.vacancy_link_audit = audit_vacancy_links(self.jobs)
+        self.vacancy_link_audit = audit_vacancy_links(self.jobs, regular_chrome=self.regular_chrome)
         failures = [
             f"[{link['id']}] {link['url']} — {link['detail']}"
             for link in self.vacancy_link_audit['links'] if link['outcome'] == 'broken'

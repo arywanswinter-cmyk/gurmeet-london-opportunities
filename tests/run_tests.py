@@ -9,6 +9,7 @@ Usage:
 Options:
   --tier <1|2|3|4>        Run only tests in the specified tier
   --skip-network          Skip external live HTTP checks (faster offline execution)
+  --regular-chrome        Retry inconclusive links in a visible Chrome window
   --json-report <path>    Output structured test execution results to JSON file
   -v, --verbose           Detailed output per test
   -h, --help              Show this help message
@@ -101,6 +102,13 @@ def print_vacancy_audit(audit):
         f"{counts['browser_open']} verified in the browser, "
         f"{counts['broken']} broken, {counts['unverified']} unverified"
     )
+    if 'regular_chrome' in audit:
+        regular = audit['regular_chrome']
+        print(
+            f"  Regular Chrome retried {regular['attempted']} links, with "
+            f"{regular['browser_open']} verified, {regular['broken']} broken, "
+            f"{regular['unverified']} unverified"
+        )
     for link in audit["links"]:
         if link["outcome"] in {"broken", "unverified"}:
             print(f"  {link['outcome'].upper()} [{link['id']}] {link['url']}")
@@ -119,12 +127,14 @@ def main():
     parser = argparse.ArgumentParser(description="Gurmeet London E2E Test Suite Runner")
     parser.add_argument("--tier", type=int, choices=[1, 2, 3, 4], help="Run only specified tier (1-4)")
     parser.add_argument("--skip-network", action="store_true", help="Skip live HTTP network checks")
+    parser.add_argument("--regular-chrome", action="store_true", help="Retry inconclusive vacancy links in a visible Chrome window")
     parser.add_argument("--json-report", type=str, help="Path to write JSON test report")
     parser.add_argument("-v", "--verbose", action="store_true", default=True, help="Verbose test output")
     args = parser.parse_args()
 
     if args.skip_network:
         os.environ["SKIP_NETWORK"] = "1"
+    TestTier1Features.regular_chrome = args.regular_chrome
 
     tiers_to_run = [args.tier] if args.tier else [1, 2, 3, 4]
 

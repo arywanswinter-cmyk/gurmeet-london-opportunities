@@ -6,6 +6,7 @@ import { setTimeout as sleep } from 'node:timers/promises';
 
 const WORKERS = 4;
 const PAGE_TIMEOUT = 12_000;
+const REGULAR_PAGE_TIMEOUT = 30_000;
 const COMMAND_TIMEOUT = 3_000;
 const STARTUP_TIMEOUT = 10_000;
 const SETTLE_TIME = 1_800;
@@ -84,9 +85,9 @@ async function connect(socket) {
   return { send, events };
 }
 
-async function probe(browser, url) {
+async function probe(browser, url, pageTimeout) {
   const result = { status: 0, url, title: '', text: '', content_type: '', error: null };
-  const deadline = performance.now() + PAGE_TIMEOUT;
+  const deadline = performance.now() + pageTimeout;
   let targetId;
   let sessionId;
   let topFrameId;
@@ -160,13 +161,13 @@ async function probe(browser, url) {
   return result;
 }
 
-async function checkAll(browser, urls) {
+async function checkAll(browser, urls, pageTimeout) {
   const results = new Map();
   let next = 0;
   async function worker() {
     while (next < urls.length) {
       const url = urls[next++];
-      results.set(url, await probe(browser, url));
+      results.set(url, await probe(browser, url, pageTimeout));
     }
   }
   await Promise.all(Array.from({ length: Math.min(WORKERS, urls.length) }, worker));
@@ -174,9 +175,11 @@ async function checkAll(browser, urls) {
 }
 
 async function main() {
-  const [chromeExecutable] = process.argv.slice(2);
+  const [chromeExecutable, mode = 'headless'] = process.argv.slice(2);
   if (!chromeExecutable) throw new Error('Pass the Chrome or Chromium executable path');
+  if (mode !== 'headless' && mode !== 'regular') throw new Error('Expected Chrome mode headless or regular');
   if (typeof WebSocket !== 'function') throw new Error('The browser probe requires Node.js 22 or newer');
+  const regular = mode === 'regular';
   let input = '';
   for await (const chunk of process.stdin.setEncoding('utf8')) input += chunk;
   const urls = JSON.parse(input);
@@ -202,9 +205,10 @@ async function main() {
 
   try {
     chrome = spawn(chromeExecutable, [
-      '--headless', '--disable-gpu', '--no-first-run', '--no-default-browser-check',
+      ...(regular ? [] : ['--headless', '--disable-gpu']),
+      '--no-first-run', '--no-default-browser-check',
       '--remote-debugging-port=0', `--user-data-dir=${profile}`, 'about:blank',
-    ], { stdio: 'ignore', windowsHide: true });
+    ], { stdio: 'ignore', windowsHide: !regular });
     exit = new Promise((resolve) => {
       function stopped(message) {
         failure ||= message;
@@ -216,7 +220,7 @@ async function main() {
     });
     socket = new WebSocket(await browserEndpoint(profile, () => failure));
     browser = await connect(socket);
-    const results = await checkAll(browser, [...new Set(urls)]);
+    const results = await checkAll(browser, [...new Set(urls)], regular ? REGULAR_PAGE_TIMEOUT : PAGE_TIMEOUT);
     if (failure === 'Chrome probe interrupted') throw new Error(failure);
     return results;
   } finally {
