@@ -5786,7 +5786,8 @@
       sub = sub.replace('pro rata · ', '');
     }
     if (noteParts.length && !/Permanent/i.test(cShort) && !sub.toLowerCase().includes(cShort.toLowerCase()) && sub.length <= 12) {
-      sub = `${sub} · ${cShort.replace('Fixed · ', '')}`;
+      const compactContract = cShort.replace('Fixed · ', '').replace('Fixed-Term', 'Fixed').replace('Part-Time', 'PT');
+      sub = `${sub} · ${compactContract}`;
     }
 
     return { mainHtml, mainPlain, sub };
