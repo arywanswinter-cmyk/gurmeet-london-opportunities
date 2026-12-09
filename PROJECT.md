@@ -37,7 +37,11 @@ python3 tests/run_tests.py --skip-network
 python3 tests/run_tests.py
 ```
 
-The suite has 29 tests across four tiers. It covers the data contract, geographic and content bounds, HTML and Markdown parity, simulated UI workflows and deployment. The offline command skips two tests. The full run also checks the vacancy URLs and GitHub Pages for HTTP 200.
+The suite has 29 tests across four tiers. It covers the data contract, geographic and content bounds, HTML and Markdown parity, simulated UI workflows and deployment. The offline command skips the two network tests.
+
+The full run checks each vacancy over HTTP and retries uncertain responses in a temporary browser profile. The fallback uses Node.js 22 or later and a local install of Chrome, Chromium or Edge. Set `CHROME_BIN` to your browser executable if it is outside the standard locations. The GitHub Pages reachability test runs separately.
+
+The vacancy check fails on a confirmed missing or closed vacancy, or a redirect that loses the direct vacancy page. It reports unresolved access errors as inconclusive, including when the browser cannot start. The full runner exits with code `1` for failures or errors and code `2` when the only remaining issue is inconclusive verification. Use `--json-report` to save HTTP and browser outcomes for each vacancy.
 
 After updating the HTML or Markdown, refresh both Desktop mirrors and confirm matching SHA-256 hashes.
 

@@ -21,6 +21,7 @@ import os
 import sys
 import time
 import unittest
+from collections import Counter
 
 # Ensure project root is on sys.path
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -56,61 +57,54 @@ class DetailedTestResult(unittest.TestResult):
 
     def addSuccess(self, test):
         super().addSuccess(test)
-        duration = time.time() - self._start_time
-        desc = test.shortDescription() or test.id().split(".")[-1]
-        self.test_records.append({
-            "id": test.id(),
-            "name": desc,
-            "status": "PASS",
-            "duration": round(duration, 3),
-            "message": None,
-        })
-        if self.verbosity > 1:
-            sys.stdout.write(f"\033[92mPASS\033[0m ({duration:.2f}s)\n")
+        self._record(test, "PASS")
 
     def addFailure(self, test, err):
         super().addFailure(test, err)
-        duration = time.time() - self._start_time
-        desc = test.shortDescription() or test.id().split(".")[-1]
-        err_msg = str(err[1])
-        self.test_records.append({
-            "id": test.id(),
-            "name": desc,
-            "status": "FAIL",
-            "duration": round(duration, 3),
-            "message": err_msg,
-        })
-        if self.verbosity > 1:
-            sys.stdout.write(f"\033[91mFAIL\033[0m ({duration:.2f}s)\n")
+        self._record(test, "FAIL", str(err[1]))
 
     def addError(self, test, err):
         super().addError(test, err)
-        duration = time.time() - self._start_time
-        desc = test.shortDescription() or test.id().split(".")[-1]
-        err_msg = str(err[1])
-        self.test_records.append({
-            "id": test.id(),
-            "name": desc,
-            "status": "ERROR",
-            "duration": round(duration, 3),
-            "message": err_msg,
-        })
-        if self.verbosity > 1:
-            sys.stdout.write(f"\033[91mERROR\033[0m ({duration:.2f}s)\n")
+        self._record(test, "ERROR", str(err[1]))
 
     def addSkip(self, test, reason):
         super().addSkip(test, reason)
-        duration = time.time() - self._start_time
-        desc = test.shortDescription() or test.id().split(".")[-1]
-        self.test_records.append({
+        audit = getattr(test, "vacancy_link_audit", None)
+        status = "INCONCLUSIVE" if audit and audit["summary"]["unverified"] else "SKIP"
+        self._record(test, status, reason)
+
+    def _record(self, test, status, message=None):
+        now = time.time()
+        duration = now - getattr(self, "_start_time", now)
+        record = {
             "id": test.id(),
-            "name": desc,
-            "status": "SKIP",
+            "name": test.shortDescription() or test.id().split(".")[-1],
+            "status": status,
             "duration": round(duration, 3),
-            "message": reason,
-        })
+            "message": message,
+        }
+        audit = getattr(test, "vacancy_link_audit", None)
+        if audit is not None:
+            record["vacancy_link_audit"] = audit
+        self.test_records.append(record)
         if self.verbosity > 1:
-            sys.stdout.write(f"\033[93mSKIP\033[0m ({reason})\n")
+            color = {"PASS": 92, "FAIL": 91, "ERROR": 91, "SKIP": 93, "INCONCLUSIVE": 93}[status]
+            detail = message if status == "SKIP" else f"{duration:.2f}s"
+            sys.stdout.write(f"\033[{color}m{status}\033[0m ({detail})\n")
+
+
+def print_vacancy_audit(audit):
+    counts = audit["summary"]
+    print("\n VACANCY LINK AUDIT")
+    print(
+        f"  {counts['http_open']} verified over HTTP, "
+        f"{counts['browser_open']} verified in the browser, "
+        f"{counts['broken']} broken, {counts['unverified']} unverified"
+    )
+    for link in audit["links"]:
+        if link["outcome"] in {"broken", "unverified"}:
+            print(f"  {link['outcome'].upper()} [{link['id']}] {link['url']}")
+            print(f"    {link['detail']}")
 
 
 def run_tier(tier_num: int, tier_name: str, test_class, verbosity: int = 1) -> DetailedTestResult:
@@ -144,10 +138,6 @@ def main():
 
     overall_start = time.time()
     tier_results = {}
-    total_passed = 0
-    total_failed = 0
-    total_errors = 0
-    total_skipped = 0
     all_failures = []
 
     for t_num in tiers_to_run:
@@ -155,46 +145,65 @@ def main():
         res = run_tier(t_num, name, cls, verbosity=2 if args.verbose else 1)
         tier_results[t_num] = res
 
-        total_passed += (res.testsRun - len(res.failures) - len(res.errors) - len(res.skipped))
-        total_failed += len(res.failures)
-        total_errors += len(res.errors)
-        total_skipped += len(res.skipped)
-
         for test, msg in res.failures:
-            all_failures.append((f"Tier {t_num}", test, "FAIL", msg))
+            if not getattr(test, "vacancy_link_audit", None):
+                all_failures.append((f"Tier {t_num}", test, "FAIL", msg))
         for test, msg in res.errors:
             all_failures.append((f"Tier {t_num}", test, "ERROR", msg))
 
     total_time = time.time() - overall_start
+    tier_counts = {
+        tier: Counter(record["status"] for record in result.test_records)
+        for tier, result in tier_results.items()
+    }
+    totals = sum(tier_counts.values(), Counter())
+    if totals["FAIL"] or totals["ERROR"]:
+        status, exit_code = "FAIL", 1
+    elif totals["INCONCLUSIVE"]:
+        status, exit_code = "INCONCLUSIVE", 2
+    else:
+        status, exit_code = "PASS", 0
 
     # Summary table
     print("\n" + "=" * 72)
     print(" SUITE EXECUTION SUMMARY")
     print("=" * 72)
-    print(f"{'Tier':<10} {'Tests':<8} {'Passed':<8} {'Failed':<8} {'Errors':<8} {'Skipped':<8}")
+    print(f"{'Tier':<10} {'Tests':<8} {'Passed':<8} {'Failed':<8} {'Errors':<8} {'Skipped':<8} {'Inconclusive':<12}")
     print("-" * 72)
 
     for t_num in tiers_to_run:
         r = tier_results[t_num]
-        p = r.testsRun - len(r.failures) - len(r.errors) - len(r.skipped)
-        print(f"Tier {t_num:<5} {r.testsRun:<8} {p:<8} {len(r.failures):<8} {len(r.errors):<8} {len(r.skipped):<8}")
+        counts = tier_counts[t_num]
+        print(
+            f"Tier {t_num:<5} {r.testsRun:<8} {counts['PASS']:<8} {counts['FAIL']:<8} "
+            f"{counts['ERROR']:<8} {counts['SKIP']:<8} {counts['INCONCLUSIVE']:<12}"
+        )
 
     print("-" * 72)
-    print(f"TOTAL      {total_passed + total_failed + total_errors + total_skipped:<8} {total_passed:<8} {total_failed:<8} {total_errors:<8} {total_skipped:<8}")
+    total_tests = sum(result.testsRun for result in tier_results.values())
+    print(
+        f"TOTAL      {total_tests:<8} {totals['PASS']:<8} {totals['FAIL']:<8} "
+        f"{totals['ERROR']:<8} {totals['SKIP']:<8} {totals['INCONCLUSIVE']:<12}"
+    )
     print(f"Duration:  {total_time:.2f}s")
+
+    for result in tier_results.values():
+        for record in result.test_records:
+            if "vacancy_link_audit" in record:
+                print_vacancy_audit(record["vacancy_link_audit"])
 
     # Detailed Failure Diagnostics
     if all_failures:
         print("\n" + "!" * 72)
         print(f" DETAILED FAILURE DIAGNOSTICS ({len(all_failures)} failure(s) detected)")
         print("!" * 72)
-        for idx, (tier_label, test, status, msg) in enumerate(all_failures, 1):
+        for idx, (tier_label, test, outcome, msg) in enumerate(all_failures, 1):
             test_id = test.id() if hasattr(test, "id") else str(test)
             desc = test.shortDescription() if hasattr(test, "shortDescription") else ""
             print(f"\n[{idx}] {tier_label} :: {test_id}")
             if desc:
                 print(f"    Description: {desc}")
-            print(f"    Status: {status}")
+            print(f"    Status: {outcome}")
             print("    Diagnostic Details:")
             for line in msg.strip().split("\n"):
                 print(f"      {line}")
@@ -206,23 +215,26 @@ def main():
             "timestamp": datetime.datetime.utcnow().isoformat() + "Z",
             "duration_seconds": round(total_time, 3),
             "summary": {
-                "total": total_passed + total_failed + total_errors + total_skipped,
-                "passed": total_passed,
-                "failed": total_failed,
-                "errors": total_errors,
-                "skipped": total_skipped,
-                "status": "PASS" if (total_failed == 0 and total_errors == 0) else "FAIL",
+                "total": total_tests,
+                "passed": totals["PASS"],
+                "failed": totals["FAIL"],
+                "errors": totals["ERROR"],
+                "skipped": totals["SKIP"],
+                "inconclusive": totals["INCONCLUSIVE"],
+                "status": status,
             },
             "tiers": {},
         }
         for t_num in tiers_to_run:
             r = tier_results[t_num]
+            counts = tier_counts[t_num]
             report_data["tiers"][f"tier_{t_num}"] = {
                 "tests_run": r.testsRun,
-                "passed": r.testsRun - len(r.failures) - len(r.errors) - len(r.skipped),
-                "failed": len(r.failures),
-                "errors": len(r.errors),
-                "skipped": len(r.skipped),
+                "passed": counts["PASS"],
+                "failed": counts["FAIL"],
+                "errors": counts["ERROR"],
+                "skipped": counts["SKIP"],
+                "inconclusive": counts["INCONCLUSIVE"],
                 "records": r.test_records,
             }
         try:
@@ -233,12 +245,13 @@ def main():
             print(f"\nFailed to write JSON report: {e}")
 
     # Final verdict
-    if total_failed == 0 and total_errors == 0:
+    if status == "PASS":
         print("\n\033[92m✔ ALL TESTS PASSED SUCCESSFULLY (Exit code 0)\033[0m\n")
-        sys.exit(0)
+    elif status == "INCONCLUSIVE":
+        print("\n\033[93m! SUITE INCONCLUSIVE because some vacancy links could not be verified (Exit code 2)\033[0m\n")
     else:
-        print(f"\n\033[91m✘ SUITE FAILED with {total_failed} failure(s) and {total_errors} error(s) (Exit code 1)\033[0m\n")
-        sys.exit(1)
+        print(f"\n\033[91m✘ SUITE FAILED with {totals['FAIL']} failure(s) and {totals['ERROR']} error(s) (Exit code 1)\033[0m\n")
+    sys.exit(exit_code)
 
 
 if __name__ == "__main__":

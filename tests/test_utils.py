@@ -10,7 +10,7 @@ import ssl
 import urllib.request
 import urllib.error
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from typing import Dict, List, Any, Optional, Tuple
+from typing import Callable, Dict, List, Any, Optional, Tuple
 from bs4 import BeautifulSoup
 
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -207,10 +207,13 @@ def is_generic_careers_url(url: str) -> bool:
     return False
 
 
-def check_url_http(url: str, timeout: int = 12) -> Tuple[int, str, Optional[str]]:
+def check_url_http(
+    url: str, timeout: int = 12,
+    inspect_html: Optional[Callable[[bytes], Optional[str]]] = None,
+) -> Tuple[int, str, Optional[str]]:
     """
     Performs HTTP GET on a URL with browser User-Agent and redirect following.
-    Returns (status_code, final_url, error_message).
+    Returns (status_code, final_url, diagnostic_message).
     """
     # Create unverified SSL context to avoid false failures on legacy root certs
     ctx = ssl.create_default_context()
@@ -228,23 +231,29 @@ def check_url_http(url: str, timeout: int = 12) -> Tuple[int, str, Optional[str]
 
     try:
         with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
-            return (resp.status, resp.geturl(), None)
+            hint = None
+            if inspect_html and resp.headers.get_content_type() == 'text/html':
+                hint = inspect_html(resp.read(256 * 1024))
+            return (resp.status, resp.geturl(), hint)
     except urllib.error.HTTPError as e:
-        return (e.code, url, str(e))
+        return (e.code, e.geturl(), str(e))
     except urllib.error.URLError as e:
         return (0, url, str(e.reason))
     except Exception as e:
         return (0, url, str(e))
 
 
-def check_urls_concurrently(urls: List[str], max_workers: int = 8, timeout: int = 12) -> Dict[str, Tuple[int, str, Optional[str]]]:
+def check_urls_concurrently(
+    urls: List[str], max_workers: int = 8, timeout: int = 12,
+    inspect_html: Optional[Callable[[bytes], Optional[str]]] = None,
+) -> Dict[str, Tuple[int, str, Optional[str]]]:
     """
     Checks multiple URLs concurrently using a thread pool.
     Returns dict: url -> (status_code, final_url, error_message)
     """
     results = {}
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
-        future_to_url = {executor.submit(check_url_http, u, timeout): u for u in urls}
+        future_to_url = {executor.submit(check_url_http, u, timeout, inspect_html): u for u in urls}
         for future in as_completed(future_to_url):
             u = future_to_url[future]
             try:
