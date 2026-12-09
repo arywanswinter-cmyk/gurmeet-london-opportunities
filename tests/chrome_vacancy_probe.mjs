@@ -15,6 +15,7 @@ const FRAME_SNAPSHOT = `(() => ({
   url: location.href,
   title: document.title,
   ready: document.readyState,
+  emptyMain: document.querySelector('main, [role="main"]')?.innerText?.trim() === '',
   text: (document.body?.innerText || '').trim().slice(0, 24_000),
 }))()`;
 
@@ -85,8 +86,9 @@ async function connect(socket) {
   return { send, events };
 }
 
-async function probe(browser, url, pageTimeout) {
+async function probe(browser, url, regular) {
   const result = { status: 0, url, title: '', text: '', content_type: '', error: null };
+  const pageTimeout = regular ? REGULAR_PAGE_TIMEOUT : PAGE_TIMEOUT;
   const deadline = performance.now() + pageTimeout;
   let targetId;
   let sessionId;
@@ -139,8 +141,11 @@ async function probe(browser, url, pageTimeout) {
         result.text = page.text;
         if (result.status && /^https?:\/\//i.test(page.url)) result.url = page.url;
         const fileLoaded = result.status && /^(?:application\/pdf|application\/(?:msword|vnd\.)|image\/)/i.test(result.content_type);
-        const loadingMessage = /^(?:loading|please wait)[\s.…]*$/i.test(page.text);
-        const rendered = page.ready !== 'loading' && page.text && !loadingMessage && previousText === page.text;
+        const lines = regular ? page.text.split('\n') : [page.text];
+        const loadingMessage = lines.some((line) => /^(?:loading|please wait)[\s.…]*$/i.test(line.trim()));
+        const emptyMain = regular && result.status >= 200 && result.status < 300 && page.emptyMain;
+        const rendered = page.ready !== 'loading' && page.text && !loadingMessage && !emptyMain
+          && previousText === page.text;
         const settled = receivedAt && performance.now() - receivedAt >= SETTLE_TIME;
         if (result.error || fileLoaded || (rendered && settled)) {
           ready = true;
@@ -161,13 +166,13 @@ async function probe(browser, url, pageTimeout) {
   return result;
 }
 
-async function checkAll(browser, urls, pageTimeout) {
+async function checkAll(browser, urls, regular) {
   const results = new Map();
   let next = 0;
   async function worker() {
     while (next < urls.length) {
       const url = urls[next++];
-      results.set(url, await probe(browser, url, pageTimeout));
+      results.set(url, await probe(browser, url, regular));
     }
   }
   await Promise.all(Array.from({ length: Math.min(WORKERS, urls.length) }, worker));
@@ -220,7 +225,7 @@ async function main() {
     });
     socket = new WebSocket(await browserEndpoint(profile, () => failure));
     browser = await connect(socket);
-    const results = await checkAll(browser, [...new Set(urls)], regular ? REGULAR_PAGE_TIMEOUT : PAGE_TIMEOUT);
+    const results = await checkAll(browser, [...new Set(urls)], regular);
     if (failure === 'Chrome probe interrupted') throw new Error(failure);
     return results;
   } finally {
