@@ -55,10 +55,12 @@ def write_records(path, records):
             temporary_path.unlink(missing_ok=True)
 
 
-def refresh_evidence(source: Path, evidence_path: Path) -> int:
+def refresh_evidence(source: Path, evidence_path: Path, *, allow_empty: bool = False) -> int:
     """Merge a validated batch and return the number of changed observations."""
     incoming = read_records(source)
     if not incoming:
+        if allow_empty:
+            return 0
         raise ValueError('The source contains no Chrome observations')
     jobs = {job['id']: job for job in load_jobs_from_index()}
     now = datetime.now(timezone.utc)

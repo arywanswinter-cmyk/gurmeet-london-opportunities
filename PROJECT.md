@@ -61,6 +61,14 @@ python3 -m tests.refresh_chrome_evidence observations.json
 
 For a live vacancy, supply `url`, `observed_at`, `closes_at`, `employer`, `title`, and `application_button`, using the fields in `tests/chrome_vacancy_evidence.json` as an example. Use the times shown or recorded during the check. The button must read `Apply Now` or `How to apply`. For an unresolved check, supply the exact `url` and `observed_at` with `"outcome": "inconclusive"`. This replaces any earlier live observation for that vacancy. The command only updates listing IDs in the input file, rejects older or conflicting observations, and validates the entire batch before writing.
 
+To import completed observations, rerun all four tiers with regular Chrome, and generate the next checklist in one step, run this from the repository root.
+
+```sh
+python3 -m tests.run_chrome_review observations.json
+```
+
+The command writes `suite-report.json` and `next-observations.json` in a new directory. Use `--output-dir` to name the new directory. It still creates the checklist when the suite reports inconclusive links and returns exit code `2` for that outcome. An empty checklist lets the workflow run without updating the evidence. An invalid import stops the workflow before the tests run.
+
 The vacancy check fails on a confirmed missing or closed vacancy, or a redirect that loses the direct vacancy page. It reports unresolved access errors as inconclusive, including when the browser cannot start and there is no usable dated evidence. The full runner exits with code `1` for failures or errors and code `2` when the only remaining issue is inconclusive verification. Use `--json-report` to save live and manual verification details for each vacancy.
 
 After updating the HTML or Markdown, refresh both Desktop mirrors and confirm matching SHA-256 hashes.
