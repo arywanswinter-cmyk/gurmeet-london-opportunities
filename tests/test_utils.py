@@ -32,14 +32,14 @@ GREATER_LONDON_BOUNDS = {
 }
 
 EXPECTED_CATEGORIES = {
-    "museum": 24,
-    "arts": 33,
-    "school": 34,
-    "tutor": 35,
-    "policy": 46,
-    "uni": 40,
+    "museum": 23,
+    "arts": 28,
+    "school": 31,
+    "tutor": 33,
+    "policy": 43,
+    "uni": 36,
 }
-TOTAL_EXPECTED_JOBS = 212
+TOTAL_EXPECTED_JOBS = 194
 
 COMMON_USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "

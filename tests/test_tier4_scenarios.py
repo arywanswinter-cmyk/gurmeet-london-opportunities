@@ -41,6 +41,7 @@ class TestTier4Scenarios(unittest.TestCase):
             "distanceFilter",        # Commute distance filter slider
             "sortSelect",            # Sort dropdown
             "thRating",              # Sortable Match Rating column header
+            "count-urgent",          # Closing Soon urgency filter badge
             "ledgerBody",            # Job listings ledger
             "tableWrapper",          # Table container
             "appModalBackdrop",      # Application modal overlay

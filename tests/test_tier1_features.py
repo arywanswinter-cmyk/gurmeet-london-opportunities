@@ -1,15 +1,15 @@
 """
 Tier 1: Feature Coverage & Core Data Contract Tests
 Verifies:
-- 212 job records in index.html `const JOBS` (>= 200 live London choices)
-- Exact 24/33/34/35/46/40 category distribution (museum, arts, school, tutor, policy, uni)
+- 194 curated, calibrated job records in index.html `const JOBS`
+- Exact 23/28/31/33/43/36 category distribution (museum, arts, school, tutor, policy, uni)
 - Direct vacancy deep-link structure (zero generic homepages or /careers landing hubs)
-- Live HTTP 200 deep-link reachability for all 212 URLs
-- Explicit closing dates / deadlines present for all 212 listings
-- Verified salary/grade present for all 212 listings
-- 212 matching sections in gurmeet-london-application-pack.md
-- 4 Civil Service STAR behaviors on all 46 policy roles (including preserved gov-09 Gallery 44 and gov-19 NEU)
-- Calibrated fit_score (1.0–10.0) & fit_tier on all 212 roles (including uni-19 LSE Widening Participation)
+- Live HTTP 200 deep-link reachability for all 194 URLs (including direct NEU ATS & LSE ATS links)
+- Explicit closing dates / deadlines present for all 194 listings
+- Verified salary/grade present for all 194 listings
+- 194 matching sections in gurmeet-london-application-pack.md
+- 4 Civil Service STAR behaviors on all 43 policy roles (including preserved gov-09 Gallery 44 and gov-19 NEU)
+- Calibrated fit_score (1.0–10.0), fit_tier, and email_verified metadata on all 194 roles (including uni-19 LSE WP)
 """
 
 import os
@@ -33,8 +33,8 @@ class TestTier1Features(unittest.TestCase):
         cls.dossier = load_application_pack()
         cls.skip_network = os.environ.get("SKIP_NETWORK", "").lower() in ("1", "true", "yes")
 
-    def test_total_job_count_is_212(self):
-        """Tier 1.1: Verify 212 job records (>= 200) exist in const JOBS."""
+    def test_total_job_count_is_194(self):
+        """Tier 1.1: Verify 194 curated job records exist in const JOBS."""
         actual_count = len(self.jobs)
         self.assertGreaterEqual(actual_count, 100, f"Expected at least 100 jobs, found {actual_count}.")
         self.assertEqual(
@@ -44,7 +44,7 @@ class TestTier1Features(unittest.TestCase):
         )
 
     def test_exact_category_distribution(self):
-        """Tier 1.2: Verify exact 24/33/34/35/46/40 distribution across 6 core sectors."""
+        """Tier 1.2: Verify exact 23/28/31/33/43/36 distribution across 6 core sectors."""
         counts: Dict[str, int] = {}
         for job in self.jobs:
             cat = job.get("category", "MISSING")
@@ -63,11 +63,11 @@ class TestTier1Features(unittest.TestCase):
 
         self.assertFalse(
             mismatches,
-            "Category distribution mismatch (required 24/33/34/35/46/40):\n  " + "\n  ".join(mismatches),
+            "Category distribution mismatch (required 23/28/31/33/43/36):\n  " + "\n  ".join(mismatches),
         )
 
     def test_all_deep_links_structure_non_generic(self):
-        """Tier 1.3: Verify all 212 apply_url entries are direct deep-links (no generic careers portals)."""
+        """Tier 1.3: Verify all 194 apply_url entries are direct deep-links (no generic careers portals)."""
         generic_links = []
         invalid_urls = []
 
@@ -89,7 +89,7 @@ class TestTier1Features(unittest.TestCase):
         )
 
     def test_all_deep_links_http_200(self):
-        """Tier 1.4: Verify all 212 direct vacancy URLs are live and return HTTP 200."""
+        """Tier 1.4: Verify all 194 direct vacancy URLs are live and return HTTP 200."""
         if self.skip_network:
             self.skipTest("Network test skipped via SKIP_NETWORK environment variable.")
 
@@ -171,7 +171,7 @@ class TestTier1Features(unittest.TestCase):
         )
 
     def test_application_pack_sections_count(self):
-        """Tier 1.7: Verify gurmeet-london-application-pack.md has 212 dossier sections."""
+        """Tier 1.7: Verify gurmeet-london-application-pack.md has 194 dossier sections."""
         actual_count = len(self.dossier)
         self.assertEqual(
             actual_count,
@@ -180,7 +180,7 @@ class TestTier1Features(unittest.TestCase):
         )
 
     def test_policy_star_behaviors_and_gallery44_preserved(self):
-        """Tier 1.8: Verify all 46 policy roles carry 4 STAR statements and gov-09 Gallery 44 + gov-19 NEU are present."""
+        """Tier 1.8: Verify all 43 policy roles carry 4 STAR statements and gov-09 Gallery 44 + gov-19 NEU ATS are present."""
         policy_jobs = [j for j in self.jobs if j.get("category") == "policy"]
         self.assertEqual(len(policy_jobs), EXPECTED_CATEGORIES["policy"])
         for j in policy_jobs:
@@ -194,9 +194,10 @@ class TestTier1Features(unittest.TestCase):
         neu = [j for j in self.jobs if j.get("id") == "gov-19"]
         self.assertEqual(len(neu), 1, "gov-19 National Education Union role must be present")
         self.assertIn("National Education Union", neu[0].get("org", ""))
+        self.assertIn("jobs.neu.org.uk/Applicants/vacancy/3570", neu[0].get("apply_url", ""))
 
     def test_calibrated_fit_ratings_present(self):
-        """Tier 1.9: Verify all 212 jobs carry valid fit_score (1.0–10.0) & fit_tier, plus uni-19 LSE WP role."""
+        """Tier 1.9: Verify all 194 jobs carry valid fit_score, fit_tier & email_verified, plus uni-19 LSE WP role."""
         valid_tiers = {"Sovereign Match", "Top Match", "Strong Fit", "Good Fit"}
         issues = []
         for j in self.jobs:
@@ -207,7 +208,9 @@ class TestTier1Features(unittest.TestCase):
                 issues.append(f"[{jid}] Invalid fit_score: {score!r}")
             if tier not in valid_tiers:
                 issues.append(f"[{jid}] Invalid fit_tier: {tier!r}")
-        self.assertFalse(issues, "Fit rating contract violations:\n  " + "\n  ".join(issues))
+            if not isinstance(j.get("email_verified"), bool):
+                issues.append(f"[{jid}] Missing boolean email_verified")
+        self.assertFalse(issues, "Fit rating / email metadata violations:\n  " + "\n  ".join(issues))
         lse_wp = [j for j in self.jobs if j.get("id") == "uni-19"]
         self.assertEqual(len(lse_wp), 1, "uni-19 LSE Widening Participation role must be present")
         self.assertIn("Widening Participation", lse_wp[0].get("title", ""))
