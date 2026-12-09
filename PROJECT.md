@@ -4,7 +4,7 @@
 The application is a zero-dependency, ultra-responsive single-page recruitment intelligence platform and interactive GIS directory hosted on GitHub Pages, accompanied by an exhaustive Markdown application dossier and a comprehensive 4-tier automated test suite.
 
 ### Data Flow
-1. **Data Source**: Embedded in `index.html` as `const JOBS` (JavaScript Array of 50 job objects, each conforming to an invariant schema, with `star_behaviors` arrays for `gov-01` through `gov-09`).
+1. **Data Source**: Embedded in `index.html` as `const JOBS` (JavaScript Array of 108 live-scraped London job objects across 6 sectors — 18 per sector — each conforming to an invariant schema, with `star_behaviors` arrays for all 18 Civil Service & Policy roles `gov-01` through `gov-18`, preserving the `gov-09` Gallery 44 Primrose Hill inside joke).
 2. **Interactive UI**:
    - Filter toolbar with 6 category sectors (`museum`, `arts`, `tutor`, `school`, `policy`, `uni`) + `saved` shortlist, styled as a mobile horizontally scrollable chip bar (<110px total header height).
    - Reactive search input matching across title, org, summary, area, and `why_fit`, with map viewport preservation to eliminate zoom jitter.
@@ -12,10 +12,10 @@ The application is a zero-dependency, ultra-responsive single-page recruitment i
    - Interactive Leaflet.js map with Esri World Light Gray Canvas basemap, bottom-left legal attribution, radial offset dispersion for co-located markers (Bloomsbury, Whitehall, Waterloo), and dashed transit polylines.
    - Fixed-layout data table (`table-layout: fixed; width: 100%;`) eliminating the 1,548px blowout, with mixed-case typography and multi-line readable job titles.
    - Interactive mobile slide-over bottom sheet on vacancy row tap, rendering full transit breakdown, fit rationale, and actions.
-   - Focus modal rendering tailored cover letters, speculative outreach emails with clean mailto launchers, role details, and a dedicated 🏛️ Success Profiles (STAR) tab rendering 36 full-length behavioral statements.
-3. **Application Dossier**: `gurmeet-london-application-pack.md` (50 verified opportunities, including 36 Civil Service STAR statements).
-4. **Offline Mirror**: `/Users/arimurad/Desktop/gurmeet-london-jobs.html` maintained with 100% SHA-256 byte-for-byte fidelity.
-5. **Testing Harness**: Modular Python `unittest` suite (`tests/run_tests.py`, Tiers 1–4, 27 tests) verifying structural schemas, network availability (HTTP 200), geodetic bounds, transit realism, markdown-DOM parity, UI DOM IDs, and production deployment.
+   - Focus modal rendering tailored cover letters, speculative outreach emails with clean mailto launchers, role details, and a dedicated 🏛️ Success Profiles (STAR) tab rendering 72 full-length behavioral statements across all 18 Civil Service & Policy roles.
+3. **Application Dossier**: `gurmeet-london-application-pack.md` (108 verified opportunities, including 72 Civil Service STAR statements).
+4. **Offline Mirrors**: `/Users/arimurad/Desktop/gurmeet-london-jobs.html` and `/Users/arimurad/Desktop/gurmeet-london-application-pack.md` maintained with 100% SHA-256 byte-for-byte fidelity.
+5. **Testing Harness**: Modular Python `unittest` suite (`tests/run_tests.py`, Tiers 1–4, 28 tests) verifying structural schemas, live HTTP 200 reachability for all 108 URLs, geodetic bounds, transit realism, markdown-DOM parity, UI DOM IDs, and production deployment.
 
 ## Feature Inventory
 | # | Feature | Description | Milestone | Source |
@@ -53,6 +53,6 @@ The application is a zero-dependency, ultra-responsive single-page recruitment i
 
 ## Code Layout
 - `index.html`: Main interactive web application, UI styling, Leaflet map logic, modal controllers, and `const JOBS` data array.
-- `gurmeet-london-application-pack.md`: Markdown recruitment dossier with tailored letters, emails, and Civil Service Success Profiles for all 50 roles.
+- `gurmeet-london-application-pack.md`: Markdown recruitment dossier with tailored letters, emails, and Civil Service Success Profiles for all 108 roles.
 - `/Users/arimurad/Desktop/gurmeet-london-jobs.html`: Offline desktop mirror of `index.html`.
 - `tests/`: Modular test suite (`run_tests.py`, Tiers 1–4).

@@ -3,8 +3,8 @@ Tier 3: Cross-Feature Combinations & State Consistency Tests
 Verifies:
 - Haversine distance parity between calculated distance from Imperial Wharf (51.4752, -0.1831) and distance_miles
 - Modal tab content parity: index.html cover_letter and email_body match gurmeet-london-application-pack.md
-- Category counter badges in index.html match actual dataset counts (8/8/8/8 and 32 total)
-- Job ID schema consistency (mus-01..08, art-01..08, sch-01..08, tut-01..08) and uniqueness
+- Category counter badges in index.html match actual dataset counts (18/18/18/18/18/18 and 108 total)
+- Job ID schema consistency (mus-01..18, art-01..18, sch-01..18, tut-01..18, gov-01..18, uni-01..18) and uniqueness
 """
 
 import re
@@ -161,7 +161,7 @@ class TestTier3CrossFeatures(unittest.TestCase):
         )
 
     def test_job_id_schema_and_uniqueness(self):
-        """Tier 3.5: Verify 50 unique job IDs following strict schema prefix format."""
+        """Tier 3.5: Verify 108 unique job IDs following strict schema prefix format."""
         ids = [j.get("id") for j in self.jobs]
         self.assertEqual(len(ids), len(set(ids)), f"Duplicate job IDs detected: {ids}")
 
@@ -170,7 +170,7 @@ class TestTier3CrossFeatures(unittest.TestCase):
 
         self.assertFalse(
             invalid_ids,
-            f"Job IDs not matching schema (mus-01..08, art-01..08, sch-01..08, tut-01..08, gov-01..09, uni-01..09): {invalid_ids}",
+            f"Job IDs not matching schema (mus-01..18, art-01..18, sch-01..18, tut-01..18, gov-01..18, uni-01..18): {invalid_ids}",
         )
 
 
