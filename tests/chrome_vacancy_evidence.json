@@ -1,74 +1,83 @@
 {
   "tut-07": {
     "url": "https://www.charityjob.co.uk/jobs/mark-evison-foundation-/schools-project-officer/1092773",
-    "observed_at": "2026-12-09T11:45:17Z",
-    "closes_at": "2026-12-31T17:00:00Z",
     "employer": "Mark Evison Foundation",
     "title": "Schools Project Officer",
-    "application_button": "Apply Now"
+    "observed_at": "2026-12-09T11:55:49.667Z",
+    "closes_at": "2026-12-31T17:00:00Z",
+    "application_button": "Apply Now",
+    "outcome": "live"
   },
   "tut-10": {
     "url": "https://www.charityjob.co.uk/jobs/making-the-leap/marketing-communications-manager/1093251",
-    "observed_at": "2026-12-09T11:45:18Z",
-    "closes_at": "2027-01-07T19:00:00Z",
     "employer": "Making The Leap",
     "title": "Marketing & Communications Manager",
-    "application_button": "Apply Now"
+    "observed_at": "2026-12-09T11:55:50.475Z",
+    "closes_at": "2027-01-07T19:00:00Z",
+    "application_button": "Apply Now",
+    "outcome": "live"
   },
   "tut-15": {
     "url": "https://www.charityjob.co.uk/jobs/devas-club/youth-programme-manager/1092415",
-    "observed_at": "2026-12-09T11:45:18Z",
-    "closes_at": "2026-12-14T12:00:00Z",
     "employer": "Devas Club",
     "title": "Youth Programme Manager",
-    "application_button": "Apply Now"
+    "observed_at": "2026-12-09T11:55:51.407Z",
+    "closes_at": "2026-12-14T12:00:00Z",
+    "application_button": "Apply Now",
+    "outcome": "live"
   },
   "tut-19": {
     "url": "https://www.charityjob.co.uk/jobs/west-london-mind/project-coordinator-advice-services/1093261",
-    "observed_at": "2026-12-09T11:45:19Z",
-    "closes_at": "2027-01-04T23:30:00Z",
     "employer": "West London Mind",
     "title": "Project Coordinator Advice Services",
-    "application_button": "Apply Now"
+    "observed_at": "2026-12-09T11:55:52.105Z",
+    "closes_at": "2027-01-04T23:30:00Z",
+    "application_button": "Apply Now",
+    "outcome": "live"
   },
   "tut-24": {
     "url": "https://www.charityjob.co.uk/jobs/brent-centre-for-young-people/youth-engagement-advocacy-progression-manager/1092179",
-    "observed_at": "2026-12-09T11:45:20Z",
-    "closes_at": "2026-12-26T23:30:00Z",
     "employer": "Brent Centre for Young People",
     "title": "Youth Engagement, Advocacy & Progression Manager",
-    "application_button": "How to apply"
+    "observed_at": "2026-12-09T11:55:52.823Z",
+    "closes_at": "2026-12-26T23:30:00Z",
+    "application_button": "How to apply",
+    "outcome": "live"
   },
   "tut-29": {
     "url": "https://www.charityjob.co.uk/jobs/anne-frank-trust-uk/operations-and-engagement-assistant/1092163",
-    "observed_at": "2026-12-09T11:45:26Z",
-    "closes_at": "2026-12-09T17:00:00Z",
     "employer": "Anne Frank Trust UK",
     "title": "Operations and Engagement Assistant",
-    "application_button": "Apply Now"
+    "observed_at": "2026-12-09T11:55:59.264Z",
+    "closes_at": "2026-12-09T17:00:00Z",
+    "application_button": "Apply Now",
+    "outcome": "live"
   },
   "tut-30": {
     "url": "https://www.charityjob.co.uk/jobs/caxton-youth-organisation/senior-youth-worker/1091297",
-    "observed_at": "2026-12-09T11:45:27Z",
-    "closes_at": "2026-12-17T23:30:00Z",
     "employer": "Caxton Youth Organisation",
     "title": "Senior Youth Worker",
-    "application_button": "Apply Now"
+    "observed_at": "2026-12-09T11:56:00.084Z",
+    "closes_at": "2026-12-17T23:30:00Z",
+    "application_button": "Apply Now",
+    "outcome": "live"
   },
   "tut-31": {
     "url": "https://www.charityjob.co.uk/jobs/echo/youth-worker/1092855",
-    "observed_at": "2026-12-09T11:45:28Z",
-    "closes_at": "2027-01-05T16:00:00Z",
     "employer": "ECHO",
     "title": "Youth Worker",
-    "application_button": "Apply Now"
+    "observed_at": "2026-12-09T11:56:01.530Z",
+    "closes_at": "2027-01-05T16:00:00Z",
+    "application_button": "Apply Now",
+    "outcome": "live"
   },
   "tut-32": {
     "url": "https://www.charityjob.co.uk/jobs/everyone-s-invited/impact-insight-manager/1092725",
-    "observed_at": "2026-12-09T11:45:28Z",
-    "closes_at": "2026-12-31T09:00:00Z",
-    "employer": "Everyone’s Invited",
+    "employer": "Everyone's Invited",
     "title": "Impact & Insight Manager",
-    "application_button": "How to apply"
+    "observed_at": "2026-12-09T11:56:02.341Z",
+    "closes_at": "2026-12-31T09:00:00Z",
+    "application_button": "How to apply",
+    "outcome": "live"
   }
 }
