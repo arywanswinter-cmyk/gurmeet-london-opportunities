@@ -100,6 +100,7 @@ def print_vacancy_audit(audit):
     print(
         f"  {counts['http_open']} verified over HTTP, "
         f"{counts['browser_open']} verified in the browser, "
+        f"{counts['manual_open']} verified from dated Chrome evidence, "
         f"{counts['broken']} broken, {counts['unverified']} unverified"
     )
     if 'regular_chrome' in audit:
@@ -109,10 +110,14 @@ def print_vacancy_audit(audit):
             f"{regular['browser_open']} verified, {regular['broken']} broken, "
             f"{regular['unverified']} unverified"
         )
+    if 'manual_chrome_error' in audit:
+        print(f"  {audit['manual_chrome_error']}")
     for link in audit["links"]:
         if link["outcome"] in {"broken", "unverified"}:
             print(f"  {link['outcome'].upper()} [{link['id']}] {link['url']}")
             print(f"    {link['detail']}")
+            if 'manual_chrome' in link:
+                print(f"    Dated Chrome evidence: {link['manual_chrome']['detail']}")
 
 
 def run_tier(tier_num: int, tier_name: str, test_class, verbosity: int = 1) -> DetailedTestResult:

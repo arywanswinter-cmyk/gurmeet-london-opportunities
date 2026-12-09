@@ -6,6 +6,7 @@ import os
 import re
 import shutil
 import subprocess
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -15,6 +16,9 @@ from tests.test_utils import check_urls_concurrently, is_generic_careers_url
 
 
 MISSING_STATUS = {404, 410}
+MANUAL_CHROME_EVIDENCE_PATH = Path(__file__).with_name('chrome_vacancy_evidence.json')
+MANUAL_CHROME_MAX_AGE = timedelta(hours=24)
+APPLICATION_BUTTONS = ('Apply Now', 'How to apply')
 UNAVAILABLE_PATH = re.compile(r"/(?:not-available|(?:job|vacancy|page)-not-found|404|410)(?:[/.]|$)", re.I)
 SIGN_IN_PATH = re.compile(r"/(?:log-?in|sign-?in|signon|oauth2?|sso)(?:[/.]|$)", re.I)
 UNAVAILABLE_NOTICE = re.compile(
@@ -201,6 +205,66 @@ def retry_in_regular_chrome(jobs, rows):
     return summary
 
 
+def manual_chrome_rejection(job, row, record, now):
+    current_statuses = (row['http_status'], row.get('browser_status'), row.get('regular_browser', {}).get('status'))
+    if (MISSING_STATUS.intersection(current_statuses)
+            or destination_problem(row['url'], row['http_url'] or row['url'])
+            or unavailable_notice('', row['http_detail'] or '')):
+        return 'the current check indicates the vacancy may be unavailable'
+
+    try:
+        observed = datetime.fromisoformat(record['observed_at'].replace('Z', '+00:00'))
+        closes = datetime.fromisoformat(record['closes_at'].replace('Z', '+00:00'))
+        title = normalized_words(record['title'])
+        employer = normalized_words(record['employer'])
+        button = record['application_button']
+        url = record['url']
+    except (AttributeError, KeyError, TypeError, ValueError):
+        return 'the dated Chrome record is incomplete or malformed'
+    if observed.tzinfo is None or closes.tzinfo is None:
+        return 'observation and closing timestamps need time zones'
+    if url != row['url']:
+        return 'the vacancy URL differs from the dated Chrome record'
+    titles = (job['title'], re.sub(r'\([^)]*\)', '', job['title']))
+    if (not title or not employer or employer != normalized_words(job.get('org') or '')
+            or title not in map(normalized_words, titles) or button not in APPLICATION_BUTTONS):
+        return 'the dated Chrome record does not confirm this vacancy and its application button'
+    if observed > now:
+        return 'the Chrome observation is dated in the future'
+    if now >= closes:
+        return 'the advertised closing time has passed'
+    if now - observed >= MANUAL_CHROME_MAX_AGE:
+        return 'the Chrome observation is 24 hours old or older'
+    return None
+
+
+def apply_manual_chrome_evidence(jobs, rows):
+    unresolved = [row for row in rows if row['outcome'] == 'unverified']
+    if not unresolved:
+        return None
+    try:
+        records = json.loads(MANUAL_CHROME_EVIDENCE_PATH.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return 'dated Chrome evidence could not be read'
+    if not isinstance(records, dict):
+        return 'dated Chrome evidence must be keyed by listing ID'
+
+    now = datetime.now(timezone.utc)
+    by_id = {job['id']: job for job in jobs}
+    for row in unresolved:
+        job_id = row['id']
+        if job_id not in records:
+            continue
+        record = records[job_id]
+        rejection = manual_chrome_rejection(by_id[job_id], row, record, now)
+        if rejection:
+            row['manual_chrome'] = {'status': 'rejected', 'detail': rejection}
+        else:
+            row['manual_chrome'] = {**record, 'status': 'accepted', 'live_detail': row['detail']}
+            row.update(outcome='manual_open', detail=f"regular Chrome observation at {record['observed_at']}")
+    return None
+
+
 def audit_vacancy_links(jobs, *, regular_chrome=False):
     urls = list(dict.fromkeys(job['apply_url'] for job in jobs if job.get('apply_url')))
     http = check_urls_concurrently(urls, inspect_html=html_hint)
@@ -239,7 +303,10 @@ def audit_vacancy_links(jobs, *, regular_chrome=False):
     audit = {'links': rows}
     if regular_chrome:
         audit['regular_chrome'] = retry_in_regular_chrome(jobs, rows)
-    counts = dict.fromkeys(('http_open', 'browser_open', 'broken', 'unverified'), 0)
+    evidence_error = apply_manual_chrome_evidence(jobs, rows)
+    if evidence_error:
+        audit['manual_chrome_error'] = evidence_error
+    counts = dict.fromkeys(('http_open', 'browser_open', 'manual_open', 'broken', 'unverified'), 0)
     for row in rows:
         counts[row['outcome']] += 1
     audit['summary'] = counts
