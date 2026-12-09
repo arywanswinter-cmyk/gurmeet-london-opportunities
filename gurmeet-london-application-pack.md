@@ -929,12 +929,12 @@ Gurmeet Kaur
 ---
 
 ### [MUS-16] London Museum — Project Coordinator (Collections Move Logistics)
-- **Remuneration**: £34,361 / yr (Full-Time · Fixed-Term)
+- **Remuneration**: £34,631 / yr (Full-Time · Fixed-Term)
 - **Match Rating**: 8.2 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-17
 - **Location**: West Smithfield / Barbican, City of London (EC1A 9PQ) — 4.69 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line 3 stops to Farringdon + 4 min walk
-- **Direct Vacancy Application**: [https://www.nationalmuseums.org.uk/jobs/job/23118/](https://www.nationalmuseums.org.uk/jobs/job/23118/)
+- **Direct Vacancy Application**: [https://jobs.londonmuseum.org.uk/jobs/vacancy/project-coordinator-logistics-2223-london/2249/description/](https://jobs.londonmuseum.org.uk/jobs/vacancy/project-coordinator-logistics-2223-london/2249/description/)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@londonmuseum.org.uk`  
@@ -1112,63 +1112,6 @@ Gurmeet Kaur
 
 ---
 
-### [MUS-19] The Art Fund — Programmes Coordinator, Gifts and Bequests
-- **Remuneration**: £32,292 / yr (Full-Time · Permanent)
-- **Match Rating**: 9.4 / 10 (Top Match)
-- **Application Deadline**: 2027-01-05
-- **Location**: King's Cross, Camden (N1C 4AG) — 4.74 mi from SW6
-- **Commute Route**: 33 min — Overground to West Brompton, Piccadilly Line from Earl's Court directly to King's Cross St Pancras + 6 min walk
-- **Direct Vacancy Application**: [https://artfund.pinpointhq.com/postings/b11e46bc-fd3b-45c1-9986-3d83d465f723](https://artfund.pinpointhq.com/postings/b11e46bc-fd3b-45c1-9986-3d83d465f723)
-
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@artfund.org`  
-**Subject**: `Application: Programmes Coordinator, Gifts and Bequests — Gurmeet Kaur`
-
-```text
-Dear The Art Fund Selection Panel,
-
-I am writing to express my strong interest in the Programmes Coordinator, Gifts and Bequests opportunity at The Art Fund.
-
-Over four years as Producer of Education Programs at Museums Victoria—where I produced the 'Threads' animation (shown at Melbourne Museum and Immigration Museum) and edited 'Culture Makers' (2025)—I managed collections projects, institutional partnerships, and public-facing cultural delivery directly relevant to Programmes Coordinator, Gifts and Bequests.
-
-Holding a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and an MA in Poetry (Birch Family Scholar) from UEA, I combine curatorial precision with clear, engaging communication.
-
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is at https://gurmeet-kaur.com, and my CV is attached for your consideration.
-
-Warm regards,
-
-Gurmeet Kaur
-Melbourne, Australia
-Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
-```
-
-#### 📄 Tailored Cover Letter
-```text
-Gurmeet Kaur
-Melbourne, Australia
-Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
-
-Selection Panel
-The Art Fund
-King's Cross, London N1C 4AG
-
-Dear Selection Panel,
-
-Re: Programmes Coordinator, Gifts and Bequests
-
-I am writing with genuine enthusiasm to apply for the Programmes Coordinator, Gifts and Bequests role at The Art Fund. The opportunity to contribute directly to coordinating national gifts, bequests, and museum acquisition programmes at Art Fund to expand public access across UK collections aligns seamlessly with my four years as Producer of Education Programs and exhibition curator at Museums Victoria.
-
-At Museums Victoria, I produced the 'Threads' stop-motion animation for Melbourne Museum and Immigration Museum and edited 'Culture Makers' (2025)—managing collections liaison, interpretive storytelling, project logistics, and cross-departmental deadlines. Paired with a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and an MA in Poetry (Birch Family Scholar) from UEA, I combine curatorial precision with clear, engaging communication for public and specialist audiences alike.
-
-I am relocating from Melbourne to London in February 2027. I would welcome the opportunity to discuss how I can contribute to The Art Fund.
-
-Yours sincerely,
-
-Gurmeet Kaur
-```
-
----
-
 ### [MUS-20] Royal Institute of British Architects — Education Projects Coordinator
 - **Remuneration**: £34,000 – £38,000 / yr (Full-Time · Fixed-Term)
 - **Match Rating**: 9.3 / 10 (Top Match)
@@ -1226,31 +1169,26 @@ Gurmeet Kaur
 
 ---
 
-### [MUS-21] Film London — LSA Membership and Licensing Coordinator
-- **Remuneration**: £30,000 – £40,000 / yr (Full-Time · Fixed-Term)
-- **Match Rating**: 8.8 / 10 (Strong Fit)
-- **Application Deadline**: 2027-01-04
-- **Location**: Soho / West End, Westminster (W1F 9EL) — 3.2 mi from SW6
-- **Commute Route**: 28 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Oxford Circus + 5 min walk
-- **Direct Vacancy Application**: [https://www.artsjobs.org.uk/jobs/search/88451](https://www.artsjobs.org.uk/jobs/search/88451)
+### [MUS-25] Historic Royal Palaces — Schools Content Producer: Secondary
+- **Remuneration**: £29,782 / yr (£49,637 FTE) (Part-Time (21 hrs/wk) · 3-Year Fixed-Term)
+- **Match Rating**: 9.7 / 10 (Top Match)
+- **Application Deadline**: 2026-12-14
+- **Location**: Kensington Palace, Kensington and Chelsea (W8 4PX) — 2.14 mi from SW6
+- **Commute Route**: 27 min — Overground to West Brompton, District Line via Earl’s Court to High Street Kensington + 10 min walk (estimate)
+- **Direct Vacancy Application**: [https://hrp.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-3/candidate/so/pm/1/pl/4/opp/1671-Schools-Content-Producer-Secondary/en-GB](https://hrp.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-3/candidate/so/pm/1/pl/4/opp/1671-Schools-Content-Producer-Secondary/en-GB)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@filmlondon.org.uk`  
-**Subject**: `Application: LSA Membership and Licensing Coordinator — Gurmeet Kaur`
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `recruitment@hrp.org.uk`\
+**Subject**: `Schools Content Producer: Secondary (1671) — Gurmeet Kaur`
 
 ```text
-Dear Film London Selection Panel,
+Dear Historic Royal Palaces Recruitment Team,
 
-I am writing to express my strong interest in the LSA Membership and Licensing Coordinator opportunity at Film London.
+I’m interested in the Schools Content Producer: Secondary vacancy at Kensington Palace. At Museums Victoria I developed learning resources and professional development for teachers. My secondary classroom experience helps me turn collections and historical interpretation into activities that teachers can use and pupils can engage with.
 
-Over four years as Producer of Education Programs at Museums Victoria—where I produced the 'Threads' animation (shown at Melbourne Museum and Immigration Museum) and edited 'Culture Makers' (2025)—I managed collections projects, institutional partnerships, and public-facing cultural delivery directly relevant to LSA Membership and Licensing Coordinator.
+I would welcome the chance to work with schools through the Kensington Enrichment Project and help develop resources that carry the learning beyond a palace visit. I am relocating from Melbourne to London in February 2027 and would be glad to discuss arrangements for the January interviews.
 
-Holding a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and an MA in Poetry (Birch Family Scholar) from UEA, I combine curatorial precision with clear, engaging communication.
-
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is at https://gurmeet-kaur.com, and my CV is attached for your consideration.
-
-Warm regards,
-
+Best wishes,
 Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
@@ -1262,108 +1200,96 @@ Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
-Selection Panel
-Film London
-Soho / West End, London W1F 9EL
+Historic Royal Palaces Recruitment Team
+Kensington Palace
+Kensington Gardens, London W8 4PX
 
-Dear Selection Panel,
+Dear Recruitment Team,
 
-Re: LSA Membership and Licensing Coordinator
+I am applying for Schools Content Producer: Secondary at Kensington Palace. My work in secondary classrooms and museum learning has taught me to build historical enquiries around the questions that young people bring to a place or an object. I would bring that experience to the Kensington Enrichment Project and to secondary programmes across Historic Royal Palaces.
 
-I am writing with genuine enthusiasm to apply for the LSA Membership and Licensing Coordinator role at Film London. The opportunity to contribute directly to supporting London's Screen Archives (LSA) membership, regional archive partners, and heritage licensing at Film London aligns seamlessly with my four years as Producer of Education Programs and exhibition curator at Museums Victoria.
+At Museums Victoria I developed curriculum-linked resources and supported teacher professional learning. On the Culture Makers programme I worked across education and other museum teams to turn collections, research and artists’ perspectives into material that could work across galleries and classrooms. My BSc in International Relations and History from LSE and PGCE in Secondary English help me develop teaching materials that connect evidence, interpretation and clear writing.
 
-At Museums Victoria, I produced the 'Threads' stop-motion animation for Melbourne Museum and Immigration Museum and edited 'Culture Makers' (2025)—managing collections liaison, interpretive storytelling, project logistics, and cross-departmental deadlines. Paired with a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and an MA in Poetry (Birch Family Scholar) from UEA, I combine curatorial precision with clear, engaging communication for public and specialist audiences alike.
+I would start by listening to teachers and pupils at the partner schools. Together we could plan enquiries that use Kensington Palace’s spaces and collections, test them with classes and revise them in response to feedback. I would also look at how pre- and post-visit resources could support schools that face barriers to repeat visits.
 
-I am relocating from Melbourne to London in February 2027. I would welcome the opportunity to discuss how I can contribute to Film London.
+I am relocating from Melbourne to London in February 2027. If shortlisted, I would welcome a conversation about arrangements for the January interviews.
 
 Yours sincerely,
-
 Gurmeet Kaur
 ```
 
 ---
 
-### [MUS-22] The Royal Academy of Music — Digital Collections Manager
-- **Remuneration**: £38,663 – £42,840 / yr (Full-Time · Fixed-Term)
-- **Match Rating**: 9.5 / 10 (Top Match)
-- **Application Deadline**: 2026-12-22
-- **Location**: Marylebone / Regent's Park, Westminster (NW1 5HT) — 3.6 mi from SW6
-- **Commute Route**: 31 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Euston / Warren Street + 6 min walk
-- **Direct Vacancy Application**: [https://www.artsjobs.org.uk/jobs/search/88449](https://www.artsjobs.org.uk/jobs/search/88449)
-
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `hr@ram.ac.uk`  
-**Subject**: `Application: Digital Collections Manager — Gurmeet Kaur`
-
-```text
-Dear The Royal Academy of Music Selection Panel,
-
-I am writing to express my strong interest in the Digital Collections Manager opportunity at The Royal Academy of Music.
-
-Over four years as Producer of Education Programs at Museums Victoria—where I produced the 'Threads' animation (shown at Melbourne Museum and Immigration Museum) and edited 'Culture Makers' (2025)—I managed collections projects, institutional partnerships, and public-facing cultural delivery directly relevant to Digital Collections Manager.
-
-Holding a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and an MA in Poetry (Birch Family Scholar) from UEA, I combine curatorial precision with clear, engaging communication.
-
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is at https://gurmeet-kaur.com, and my CV is attached for your consideration.
-
-Warm regards,
-
-Gurmeet Kaur
-Melbourne, Australia
-Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
-```
-
-#### 📄 Tailored Cover Letter
-```text
-Gurmeet Kaur
-Melbourne, Australia
-Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
-
-Selection Panel
-The Royal Academy of Music
-Marylebone / Regent's Park, London NW1 5HT
-
-Dear Selection Panel,
-
-Re: Digital Collections Manager
-
-I am writing with genuine enthusiasm to apply for the Digital Collections Manager role at The Royal Academy of Music. The opportunity to contribute directly to leading digital collections stewardship and cataloguing during The Royal Academy of Music's museum redevelopment project aligns seamlessly with my four years as Producer of Education Programs and exhibition curator at Museums Victoria.
-
-At Museums Victoria, I produced the 'Threads' stop-motion animation for Melbourne Museum and Immigration Museum and edited 'Culture Makers' (2025)—managing collections liaison, interpretive storytelling, project logistics, and cross-departmental deadlines. Paired with a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and an MA in Poetry (Birch Family Scholar) from UEA, I combine curatorial precision with clear, engaging communication for public and specialist audiences alike.
-
-I am relocating from Melbourne to London in February 2027. I would welcome the opportunity to discuss how I can contribute to The Royal Academy of Music.
-
-Yours sincerely,
-
-Gurmeet Kaur
-```
-
----
-
-### [MUS-23] London Museum — Project Coordinator (Logistics)
-- **Remuneration**: £30,000 – £40,000 / yr (Full-Time · Fixed-Term)
-- **Match Rating**: 9.1 / 10 (Top Match)
+### [MUS-26] The Photographers’ Gallery — Visitor Experience Coordinator
+- **Remuneration**: £25,596 / yr (Part-Time (32 hrs/week) · Permanent)
+- **Match Rating**: 8.1 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-17
-- **Location**: Barbican / Smithfield, City of London (EC2Y 5HN) — 4.76 mi from SW6
-- **Commute Route**: 33 min — Overground to West Brompton, District Line to Blackfriars + 9 min walk to Barbican
-- **Direct Vacancy Application**: [https://www.artsjobs.org.uk/jobs/search/88346](https://www.artsjobs.org.uk/jobs/search/88346)
+- **Location**: Soho / Oxford Circus, Westminster (W1F 7LW) — 3.34 mi from SW6
+- **Commute Route**: 27 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Oxford Circus + 3 min walk to Ramillies Street
+- **Direct Vacancy Application**: [https://thephotographersgallery.org.uk/about-us/job-vacancies-tpg](https://thephotographersgallery.org.uk/about-us/job-vacancies-tpg)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@londonmuseum.org.uk`  
-**Subject**: `Application: Project Coordinator (Logistics) — Gurmeet Kaur`
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `vacancies@tpg.org.uk`\
+**Subject**: `Visitor Experience Coordinator`
 
 ```text
-Dear London Museum Selection Panel,
+Dear Photographers’ Gallery Recruitment Team,
 
-I am writing to express my strong interest in the Project Coordinator (Logistics) opportunity at London Museum.
+I am interested in the Visitor Experience Coordinator role. My museum education work at Museums Victoria involved welcoming different audiences, working with programme colleagues and helping visitors make connections with exhibitions and collections. I would welcome the chance to bring that experience to the gallery.
 
-Over four years as Producer of Education Programs at Museums Victoria—where I produced the 'Threads' animation (shown at Melbourne Museum and Immigration Museum) and edited 'Culture Makers' (2025)—I managed collections projects, institutional partnerships, and public-facing cultural delivery directly relevant to Project Coordinator (Logistics).
+I am relocating from Melbourne to London in February 2027 and would be glad to discuss the recruitment timetable. I will use the gallery’s application form as requested.
 
-Holding a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and an MA in Poetry (Birch Family Scholar) from UEA, I combine curatorial precision with clear, engaging communication.
+Kind regards,
+Gurmeet Kaur
+Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
+```
 
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is at https://gurmeet-kaur.com, and my CV is attached for your consideration.
+#### 📄 Tailored Cover Letter
+```text
+Gurmeet Kaur
+Melbourne, Australia
+Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
-Warm regards,
+The Photographers’ Gallery Selection Panel
+16–18 Ramillies Street
+London W1F 7LW
+
+Dear Members of the Selection Panel,
+
+I am applying for the Visitor Experience Coordinator role. I am interested in how the first conversation a visitor has at a gallery can make an exhibition feel welcoming and possible to explore. I would bring experience of public-facing museum education and clear communication across different audiences to that work.
+
+As Producer of Education Programs at Museums Victoria, I developed and delivered activities with museum colleagues, artists and community partners. For Threads, I helped bring the stories of two Melbourne artists into the museum through a stop-motion animation. My secondary teaching experience also taught me to provide clear instructions, listen to what people need and adapt quickly when circumstances change.
+
+I would put those skills to work answering visitor enquiries, helping groups prepare for their visits and working with colleagues to keep information and bookings dependable. I understand that the role also includes ticketing and duty-management responsibilities, and I would learn the gallery’s own procedures so I could support those consistently.
+
+I am relocating from Melbourne to London in February 2027 and would be glad to discuss interview and start-date arrangements. Thank you for considering my application.
+
+Yours sincerely,
+Gurmeet Kaur
+```
+
+---
+
+### [MUS-27] Imperial War Museums — CRM & Loyalty Manager
+- **Remuneration**: £48,000 – £52,000 / yr (Full-Time · Permanent (36 hrs/week))
+- **Match Rating**: 7.1 / 10 (Good Fit)
+- **Application Deadline**: 2026-12-21
+- **Location**: Lambeth Road / Southwark, Southwark (SE1 6HZ) — 3.52 mi from SW6
+- **Commute Route**: 33 min — Overground to Clapham Junction, South Western Railway to Waterloo + 13 min walk to IWM London (estimate)
+- **Direct Vacancy Application**: [https://imperialwarmuseums.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/spa-1/candidate/so/pm/1/pl/3/opp/723-CRM-Loyalty-Manager/en-GB](https://imperialwarmuseums.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/spa-1/candidate/so/pm/1/pl/3/opp/723-CRM-Loyalty-Manager/en-GB)
+
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `careers@iwm.org.uk`\
+**Subject**: `CRM & Loyalty Manager (723) — Gurmeet Kaur`
+
+```text
+Dear Imperial War Museums Recruitment Team,
+
+I am interested in the CRM & Loyalty Manager vacancy. At Museums Victoria I developed marketing briefs, evaluated education programmes and partnered with digital, marketing and curatorial teams to reach school audiences. I would be interested in how that museum audience experience might contribute to IWM's work on visitor engagement and retention.
+
+Could you clarify how much prior ownership of marketing automation the team expects on appointment? My experience is in cultural programme production and evaluation. I am relocating from Melbourne to London in February 2027 and would be happy to discuss interview arrangements.
+
+Kind regards,
 
 Gurmeet Kaur
 Melbourne, Australia
@@ -1376,23 +1302,69 @@ Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
-Selection Panel
-London Museum
-Barbican / Smithfield, London EC2Y 5HN
+Integrated Marketing Recruitment Panel
+Imperial War Museums
+Lambeth Road
+London SE1 6HZ
 
-Dear Selection Panel,
+Application for CRM & Loyalty Manager (723)
 
-Re: Project Coordinator (Logistics)
+Dear Members of the Selection Panel,
 
-I am writing with genuine enthusiasm to apply for the Project Coordinator (Logistics) role at London Museum. The opportunity to contribute directly to coordinating collections logistics and exhibition readiness for London Museum's historic move to West Smithfield aligns seamlessly with my four years as Producer of Education Programs and exhibition curator at Museums Victoria.
+I am interested in the CRM & Loyalty Manager role because it combines the challenge of engaging museum audiences with the work of improving how teams use evidence. My background is in cultural programme production, education and evaluation. My strongest relevant experience is in understanding audiences and coordinating delivery across museum teams.
 
-At Museums Victoria, I produced the 'Threads' stop-motion animation for Melbourne Museum and Immigration Museum and edited 'Culture Makers' (2025)—managing collections liaison, interpretive storytelling, project logistics, and cross-departmental deadlines. Paired with a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and an MA in Poetry (Birch Family Scholar) from UEA, I combine curatorial precision with clear, engaging communication for public and specialist audiences alike.
+At Museums Victoria I produced onsite and digital education programmes for school audiences. I prepared marketing briefs, worked with ticketing and evaluated programmes, and drew on relationships with educators and teacher associations to understand what would help schools engage with the collection. My role brought me into regular collaboration with digital, marketing and curatorial colleagues, whose contributions had to fit together if teachers and students were to have a coherent experience.
 
-I am relocating from Melbourne to London in February 2027. I would welcome the opportunity to discuss how I can contribute to London Museum.
+I also led the production of Culture Makers, a philanthropic programme with culturally diverse artists and young people. Working with the creative advisory panel and internal teams taught me how to turn feedback from different groups into decisions that a delivery team could act on. I would bring that discipline to conversations about which audiences IWM wants to reach, what evidence it needs and how to judge the effect of a campaign over time.
+
+I am relocating from Melbourne to London in February 2027 and would welcome a conversation about the role and interview arrangements. Thank you for considering my application.
 
 Yours sincerely,
 
 Gurmeet Kaur
+```
+
+---
+
+### [MUS-28] The British Museum — Development Team Administrator
+- **Remuneration**: £31,675 / yr (Full-Time · Permanent)
+- **Match Rating**: 8.3 / 10 (Strong Fit)
+- **Application Deadline**: 2026-12-10
+- **Location**: Bloomsbury, Camden (WC1B 3DG) — 3.9 mi from SW6
+- **Commute Route**: 26 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Russell Square + 5 min walk
+- **Direct Vacancy Application**: [https://bmrecruit.ciphr-irecruit.com/Applicants/vacancy/9246/Development-Team-Administrator](https://bmrecruit.ciphr-irecruit.com/Applicants/vacancy/9246/Development-Team-Administrator)
+
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `bmrecruit@britishmuseum.org`\
+**Subject**: `Development Team Administrator (9246) — Gurmeet Kaur`
+
+```text
+Dear British Museum Recruitment Team,
+
+I’m interested in the Development Team Administrator vacancy (9246). As an education producer at Museums Victoria, I coordinated programmes involving museum colleagues, artists, schools and community partners. That work, and editing Culture Makers, taught me to prepare clear materials, keep track of commitments and follow up consistently when plans change. I would welcome the opportunity to bring that experience to your Development team.
+
+I plan to relocate to London in February 2027. If an online interview on 17 December is possible, I would be grateful to discuss it.
+
+Kind regards,
+Gurmeet Kaur
+Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
+```
+
+#### 📄 Tailored Cover Letter
+```text
+Dear British Museum Development Team,
+
+I would like to apply for the Development Team Administrator position (9246). I am drawn to the practical work behind a successful museum capital campaign: helping colleagues prepare for decisions, keeping commitments visible and supporting the day-to-day routines that let a Development team work well.
+
+At Museums Victoria I coordinated education programmes with colleagues across the museum and with artists, schools and community partners. During the Culture Makers programme, and in editing the subsequent publication, I learned to bring different contributors into a shared timetable, communicate decisions clearly and work carefully through successive drafts. My teaching experience reinforced the same habits of preparation, discretion and follow-through in a setting where priorities can change quickly.
+
+I would bring that approach to preparing meeting papers, keeping action notes and supporting colleagues with correspondence, scheduling and records. I would learn the team’s purchase-order and fundraising database procedures so that colleagues can rely on the information I maintain.
+
+I plan to relocate to London in February 2027 and would appreciate the opportunity to interview online on 17 December if that can be arranged. Thank you for considering my application.
+
+Yours sincerely,
+Gurmeet Kaur
+Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 ```
 
 ---
@@ -1527,7 +1499,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-05
 - **Location**: King's Cross / Clerkenwell, Camden (WC1X 9NG) — 4.7 mi from SW6
 - **Commute Route**: 27 min — Overground to West Brompton, District Line to Victoria, Victoria Line to King's Cross + 6 min walk to Granary / Pentonville
-- **Direct Vacancy Application**: [https://www.artsjobs.org.uk/jobs/88412](https://www.artsjobs.org.uk/jobs/88412)
+- **Direct Vacancy Application**: [https://artfund.pinpointhq.com/postings/b11e46bc-fd3b-45c1-9986-3d83d465f723](https://artfund.pinpointhq.com/postings/b11e46bc-fd3b-45c1-9986-3d83d465f723)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@artfund.org`  
