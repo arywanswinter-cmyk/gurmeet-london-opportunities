@@ -205,36 +205,46 @@ def retry_in_regular_chrome(jobs, rows):
     return summary
 
 
-def manual_chrome_rejection(job, row, record, now):
-    current_statuses = (row['http_status'], row.get('browser_status'), row.get('regular_browser', {}).get('status'))
-    if (MISSING_STATUS.intersection(current_statuses)
-            or destination_problem(row['url'], row['http_url'] or row['url'])
-            or unavailable_notice('', row['http_detail'] or '')):
-        return 'the current check indicates the vacancy may be unavailable'
+def evidence_timestamp(value):
+    if not isinstance(value, str):
+        raise ValueError('evidence timestamps must be ISO 8601 strings')
+    timestamp = datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if timestamp.tzinfo is None:
+        raise ValueError('evidence timestamps need time zones')
+    return timestamp
 
+
+def manual_chrome_record_rejection(job, record, now):
+    if not isinstance(record, dict):
+        return 'the dated Chrome record is incomplete or malformed'
+    if not job.get('apply_url') or record.get('url') != job['apply_url']:
+        return 'the vacancy URL differs from the dated Chrome record'
     try:
-        observed = datetime.fromisoformat(record['observed_at'].replace('Z', '+00:00'))
-        closes = datetime.fromisoformat(record['closes_at'].replace('Z', '+00:00'))
+        observed = evidence_timestamp(record.get('observed_at'))
+    except ValueError:
+        return 'the observation timestamp needs a valid ISO 8601 date, time, and time zone'
+    if observed > now:
+        return 'the Chrome observation is dated in the future'
+    if now - observed >= MANUAL_CHROME_MAX_AGE:
+        return 'the Chrome observation is 24 hours old or older'
+    outcome = record.get('outcome', 'live')
+    if outcome == 'inconclusive':
+        return None
+    if outcome != 'live':
+        return 'the Chrome observation outcome must be live or inconclusive'
+    try:
+        closes = evidence_timestamp(record['closes_at'])
         title = normalized_words(record['title'])
         employer = normalized_words(record['employer'])
         button = record['application_button']
-        url = record['url']
     except (AttributeError, KeyError, TypeError, ValueError):
         return 'the dated Chrome record is incomplete or malformed'
-    if observed.tzinfo is None or closes.tzinfo is None:
-        return 'observation and closing timestamps need time zones'
-    if url != row['url']:
-        return 'the vacancy URL differs from the dated Chrome record'
     titles = (job['title'], re.sub(r'\([^)]*\)', '', job['title']))
     if (not title or not employer or employer != normalized_words(job.get('org') or '')
             or title not in map(normalized_words, titles) or button not in APPLICATION_BUTTONS):
         return 'the dated Chrome record does not confirm this vacancy and its application button'
-    if observed > now:
-        return 'the Chrome observation is dated in the future'
     if now >= closes:
         return 'the advertised closing time has passed'
-    if now - observed >= MANUAL_CHROME_MAX_AGE:
-        return 'the Chrome observation is 24 hours old or older'
     return None
 
 
@@ -262,6 +272,21 @@ def apply_manual_chrome_evidence(jobs, rows):
         else:
             row['manual_chrome'] = {**record, 'status': 'accepted', 'live_detail': row['detail']}
             row.update(outcome='manual_open', detail=f"regular Chrome observation at {record['observed_at']}")
+    return None
+
+
+def manual_chrome_rejection(job, row, record, now):
+    current_statuses = (row['http_status'], row.get('browser_status'), row.get('regular_browser', {}).get('status'))
+    if (MISSING_STATUS.intersection(current_statuses)
+            or destination_problem(row['url'], row['http_url'] or row['url'])
+            or unavailable_notice('', row['http_detail'] or '')):
+        return 'the current check indicates the vacancy may be unavailable'
+
+    rejection = manual_chrome_record_rejection(job, record, now)
+    if rejection:
+        return rejection
+    if record.get('outcome') == 'inconclusive':
+        return 'the latest manual Chrome observation was inconclusive'
     return None
 
 

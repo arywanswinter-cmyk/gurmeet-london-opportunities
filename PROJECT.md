@@ -44,6 +44,14 @@ The full run checks each vacancy over HTTP and retries uncertain responses in he
 
 For a link that remains inconclusive after the live checks, the suite can use a manual Chrome observation from `tests/chrome_vacancy_evidence.json`. Each record identifies the listing, exact URL, employer, advertised title, application button, observation time, and advertised closing time. Evidence expires 24 hours after observation or at the advertised closing time, whichever comes first. Use timestamps with a time zone and record the earlier time when the advert shows conflicting deadlines. Current evidence of a closure or missing vacancy takes precedence.
 
+After checking a vacancy in regular Chrome, save the observations in a separate JSON file keyed by listing ID and run this command from the repository root.
+
+```sh
+python3 -m tests.refresh_chrome_evidence observations.json
+```
+
+For a live vacancy, supply `url`, `observed_at`, `closes_at`, `employer`, `title`, and `application_button`, using the fields in `tests/chrome_vacancy_evidence.json` as an example. Use the times shown or recorded during the check. The button must read `Apply Now` or `How to apply`. For an unresolved check, supply the exact `url` and `observed_at` with `"outcome": "inconclusive"`. This replaces any earlier live observation for that vacancy. The command only updates listing IDs in the input file, rejects older or conflicting observations, and validates the entire batch before writing.
+
 The vacancy check fails on a confirmed missing or closed vacancy, or a redirect that loses the direct vacancy page. It reports unresolved access errors as inconclusive, including when the browser cannot start and there is no usable dated evidence. The full runner exits with code `1` for failures or errors and code `2` when the only remaining issue is inconclusive verification. Use `--json-report` to save live and manual verification details for each vacancy.
 
 After updating the HTML or Markdown, refresh both Desktop mirrors and confirm matching SHA-256 hashes.
