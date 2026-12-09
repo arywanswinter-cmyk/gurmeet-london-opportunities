@@ -1054,19 +1054,19 @@ Gurmeet Kaur
 ### [MUS-18] Gunnersbury Park & Museum — Development & Partnerships Lead
 - **Remuneration**: £40,000 / yr (Full-Time · Permanent)
 - **Match Rating**: 8.3 / 10 (Strong Fit)
-- **Application Deadline**: 2027-01-06
+- **Application Deadline**: 2027-01-15
 - **Location**: Acton / Gunnersbury, Hounslow (W3 8LQ) — 4.77 mi from SW6
 - **Commute Route**: 24 min — Overground to West Brompton, District Line westbound to Acton Town + 10 min walk into Gunnersbury Park
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/gunnersbury-park-museum/development-partnerships-lead/1092984](https://www.charityjob.co.uk/jobs/gunnersbury-park-museum/development-partnerships-lead/1092984)
+- **Direct Vacancy Application**: [https://visitgunnersbury.org/about-us/work-with-us/development-partnerships-lead](https://visitgunnersbury.org/about-us/work-with-us/development-partnerships-lead)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `info@visitgunnersbury.org`  
-**Subject**: `Application: Development & Partnerships Lead (Ref: 1092984) — Gurmeet Kaur`
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `recruitment@visitgunnersbury.org`\
+**Subject**: `Development & Partnerships Lead Application`
 
 ```text
 Dear Gunnersbury Park & Museum Selection Panel,
 
-I am writing to submit my application for the Development & Partnerships Lead (CharityJob 1092984) position at Gunnersbury Park & Museum.
+I am writing to submit my application for the Development & Partnerships Lead position at Gunnersbury Park & Museum.
 
 With over four years developing grant-funded museum exhibitions and community programmes at Museums Victoria alongside Upper Second Class Honours (2:1) from LSE and a UEA MA in Poetry (Birch Family Scholar), I am thrilled to apply for Development & Partnerships Lead at Gunnersbury Park & Museum.
 
@@ -1091,7 +1091,7 @@ Museum Leadership & Selection Panel
 Gunnersbury Park & Museum
 Popes Lane, London W3 8LQ
 
-RE: Application for Development & Partnerships Lead (CharityJob 1092984)
+RE: Application for Development & Partnerships Lead
 
 Dear Members of the Selection Panel,
 
@@ -1118,7 +1118,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-05
 - **Location**: King's Cross, Camden (N1C 4AG) — 4.74 mi from SW6
 - **Commute Route**: 33 min — Overground to West Brompton, Piccadilly Line from Earl's Court directly to King's Cross St Pancras + 6 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/the-art-fund/programmes-coordinator-gifts-and-bequests/1093072](https://www.charityjob.co.uk/jobs/the-art-fund/programmes-coordinator-gifts-and-bequests/1093072)
+- **Direct Vacancy Application**: [https://artfund.pinpointhq.com/postings/b11e46bc-fd3b-45c1-9986-3d83d465f723](https://artfund.pinpointhq.com/postings/b11e46bc-fd3b-45c1-9986-3d83d465f723)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@artfund.org`  
@@ -2197,16 +2197,16 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-11
 - **Location**: Bloomsbury (Remote / Hybrid), Camden (WC1B 3DG) — 3.9 mi from SW6
 - **Commute Route**: 26 min — Remote / London hybrid (26 min from SW6 to Central London meetings via Overground & Piccadilly Line)
-- **Direct Vacancy Application**: [https://www.artsprofessional.co.uk/job/executive-officer-to-the-ceo](https://www.artsprofessional.co.uk/job/executive-officer-to-the-ceo)
+- **Direct Vacancy Application**: [https://www.hayfestival.com/Uploads/Media/PDFs/Executive%20Officer%20to%20the%20CEO.pdf?cmsotmediahandler=fe108496-9f90-4f2a-8ae4-25b87588c3c6](https://www.hayfestival.com/Uploads/Media/PDFs/Executive%20Officer%20to%20the%20CEO.pdf?cmsotmediahandler=fe108496-9f90-4f2a-8ae4-25b87588c3c6)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@hayfestival.org`  
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `hr@hayfestival.org`\
 **Subject**: `Application: Executive Officer to the CEO — Hay Festival — Gurmeet Kaur`
 
 ```text
 Dear Hay Festival Selection Panel,
 
-I am writing to submit my application for the Executive Officer to the CEO (Remote / London) (ArtsProfessional Hay Festival) position at Hay Festival.
+I am writing to submit my application for the Executive Officer to the CEO (Remote / London) position at Hay Festival.
 
 As a writer with an MA in Poetry (Birch Family Scholar) from UEA, published literary critic in Sydney Review of Books, and LSE graduate with a BSc in International Relations and History (Upper Second Class Honours, 2:1), supporting the CEO of Hay Festival is a truly inspiring opportunity.
 
@@ -2231,7 +2231,7 @@ Office of the Chief Executive
 Hay Festival Global
 London / Remote (WC1B 3DG)
 
-RE: Application for Executive Officer to the CEO (Remote / London) (ArtsProfessional Hay Festival)
+RE: Application for Executive Officer to the CEO (Remote / London)
 
 Dear Members of the Selection Panel,
 
@@ -2319,16 +2319,16 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-31
 - **Location**: Holborn / Clerkenwell, Camden (WC1X 8SH) — 4.27 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to South Kensington, Piccadilly Line to Holborn + 7 min walk to Theobalds Road
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/royal-college-of-paediatrics-and-child-health/editorial-and-content-manager/1093255](https://www.charityjob.co.uk/jobs/royal-college-of-paediatrics-and-child-health/editorial-and-content-manager/1093255)
+- **Direct Vacancy Application**: [https://jobs.rcpch.ac.uk/vacancy/editorial-and-content-manager-624543.html](https://jobs.rcpch.ac.uk/vacancy/editorial-and-content-manager-624543.html)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `jobs@rcpch.ac.uk`  
-**Subject**: `Application: Editorial and Content Manager (Ref: 1093255) — Gurmeet Kaur`
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `recruitment@rcpch.ac.uk`\
+**Subject**: `Application: Editorial and Content Manager — Gurmeet Kaur`
 
 ```text
 Dear Royal College of Paediatrics and Child Health Selection Panel,
 
-I am writing to submit my application for the Editorial and Content Manager (CharityJob 1093255) position at Royal College of Paediatrics and Child Health.
+I am writing to submit my application for the Editorial and Content Manager position at Royal College of Paediatrics and Child Health.
 
 As editor of 'Culture Makers' (2025), published essayist in Sydney Review of Books and Kill Your Darlings, and holder of an MA in Poetry (Birch Family Scholar) from UEA, I specialise in translating complex expert knowledge into clear, authoritative public content.
 
@@ -2353,7 +2353,7 @@ Communications & Editorial Selection Panel
 Royal College of Paediatrics and Child Health
 5–11 Theobalds Road, London WC1X 8SH
 
-RE: Application for Editorial and Content Manager (CharityJob 1093255)
+RE: Application for Editorial and Content Manager
 
 Dear Members of the Selection Panel,
 
@@ -2377,7 +2377,7 @@ Gurmeet Kaur
 ### [ART-17] IMIX — Media and Communications Lead (Migration Storytelling)
 - **Remuneration**: £36,363 – £38,220 / yr (Full-Time / Flexible · Permanent)
 - **Match Rating**: 9.4 / 10 (Top Match)
-- **Application Deadline**: 2026-12-31
+- **Application Deadline**: 2027-01-08
 - **Location**: Clerkenwell / Farringdon, Camden (EC1R 5DF) — 4.53 mi from SW6
 - **Commute Route**: 28 min — Remote / London hybrid (28 min from SW6 to Farringdon via Overground, District & Elizabeth Line)
 - **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/imix/media-and-communications-lead/1092622](https://www.charityjob.co.uk/jobs/imix/media-and-communications-lead/1092622)
@@ -2497,12 +2497,12 @@ Gurmeet Kaur
 ---
 
 ### [ART-19] National Housing Federation — Conference Producer
-- **Remuneration**: £37,525 – £39,900 / yr (Full-Time · Permanent)
+- **Remuneration**: £39,900 / yr (London) (Full-Time · Permanent)
 - **Match Rating**: 8.6 / 10 (Strong Fit)
-- **Application Deadline**: 2027-01-07
+- **Application Deadline**: 2027-01-10
 - **Location**: Holborn / Bloomsbury, Camden (WC1V 6EE) — 4.11 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, Piccadilly Line from Earl's Court directly to Holborn + 4 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/national-housing-federation/conference-producer/1093256](https://www.charityjob.co.uk/jobs/national-housing-federation/conference-producer/1093256)
+- **Direct Vacancy Application**: [https://www.jobtrain.co.uk/nhf/Job/JobDetail?JobId=427](https://www.jobtrain.co.uk/nhf/Job/JobDetail?JobId=427)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@housing.org.uk`  
@@ -2730,7 +2730,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-09
 - **Location**: Richmond, Richmond upon Thames (TW9 2SA) — 5.17 mi from SW6
 - **Commute Route**: 26 min — Overground to Clapham Junction, South Western Railway directly to Richmond + 3 min walk
-- **Direct Vacancy Application**: [https://www.artsprofessional.co.uk/job/marketing-manager-7](https://www.artsprofessional.co.uk/job/marketing-manager-7)
+- **Direct Vacancy Application**: [https://orangetreetheatre.co.uk/wp-content/uploads/2026/11/Marketing-Manager-Recruitment-Pack-2026-1.pdf#page=12](https://orangetreetheatre.co.uk/wp-content/uploads/2026/11/Marketing-Manager-Recruitment-Pack-2026-1.pdf#page=12)
 
 #### ✉️ Draft Speculative / Outreach Email (Verified Desk)
 **To**: `jobs@orangetreetheatre.co.uk`  
@@ -2844,7 +2844,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-04
 - **Location**: London Bridge / Southwark, Southwark (SE1 3ER) — 4.57 mi from SW6
 - **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/carers-trust/digital-content-officer/1093128](https://www.charityjob.co.uk/jobs/carers-trust/digital-content-officer/1093128)
+- **Direct Vacancy Application**: [https://jobs.carers.org/jobs/vacancy/digital-content-officer-london/193/description/](https://jobs.carers.org/jobs/vacancy/digital-content-officer-london/193/description/)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@carers.org`  
@@ -2896,15 +2896,15 @@ Gurmeet Kaur
 ---
 
 ### [ART-26] Centre for Young Lives — Events Officer
-- **Remuneration**: £30,867 / yr (Part-Time · Permanent)
+- **Remuneration**: £18,520 / yr (£30,867 FTE) (Part-Time · Permanent)
 - **Match Rating**: 8.7 / 10 (Strong Fit)
-- **Application Deadline**: 2027-01-01
+- **Application Deadline**: 2027-01-03
 - **Location**: Blackfriars / City, City of London (EC4V 4EG) — 4.23 mi from SW6
 - **Commute Route**: 28 min — Overground to West Brompton, District Line to Blackfriars + 4 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/centre-for-young-lives/events-officer/1092673](https://www.charityjob.co.uk/jobs/centre-for-young-lives/events-officer/1092673)
+- **Direct Vacancy Application**: [https://www.w4mpjobs.org/JobDetails.aspx?jobid=100884](https://www.w4mpjobs.org/JobDetails.aspx?jobid=100884)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `info@centreforyounglives.org.uk`  
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `recruitment@centreforyounglives.org.uk`\
 **Subject**: `Application: Events Officer — Gurmeet Kaur`
 
 ```text
@@ -4972,7 +4972,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-05
 - **Location**: Victoria / Pimlico, Westminster (SW1V 1PX) — 2.11 mi from SW6
 - **Commute Route**: 17 min — Overground to West Brompton, District Line direct to Victoria + 5 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/the-brilliant-club/pedagogy-and-projects-officer-maternity-cover-/1092762](https://www.charityjob.co.uk/jobs/the-brilliant-club/pedagogy-and-projects-officer-maternity-cover-/1092762)
+- **Direct Vacancy Application**: [https://the-brilliant-club.jobs.personio.com/job/2919857](https://the-brilliant-club.jobs.personio.com/job/2919857)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@thebrilliantclub.org`  
@@ -4981,7 +4981,7 @@ Gurmeet Kaur
 ```text
 Dear The Brilliant Club Selection Panel,
 
-I am writing to submit my application for the Pedagogy and Projects Officer (CharityJob 1092762) position at The Brilliant Club.
+I am writing to submit my application for the Pedagogy and Projects Officer position at The Brilliant Club.
 
 With Qualified Teacher Status (QTS) in secondary English and Humanities, four years designing curriculum-aligned school programmes at Museums Victoria, and Upper Second Class Honours (2:1) from LSE, I am thrilled to apply for Pedagogy and Projects Officer at The Brilliant Club.
 
@@ -5006,7 +5006,7 @@ Teaching & Learning Selection Panel
 The Brilliant Club
 Victoria, London SW1V 1PX
 
-RE: Application for Pedagogy and Projects Officer (CharityJob 1092762)
+RE: Application for Pedagogy and Projects Officer
 
 Dear Members of the Selection Panel,
 
@@ -5033,7 +5033,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-07
 - **Location**: Bermondsey / London Bridge, Southwark (SE1 4YB) — 4.3 mi from SW6
 - **Commute Route**: 30 min — Overground to West Brompton, District Line to Westminster, Jubilee Line to London Bridge + 7 min walk (Remote/Hybrid)
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/action-tutoring/head-of-impact-and-quality-maternity-cover-/1093250](https://www.charityjob.co.uk/jobs/action-tutoring/head-of-impact-and-quality-maternity-cover-/1093250)
+- **Direct Vacancy Application**: [https://hr.breathehr.com/recruitment/vacancies/49925?identifier=actiontutoring](https://hr.breathehr.com/recruitment/vacancies/49925?identifier=actiontutoring)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `jobs@actiontutoring.org.uk`  
@@ -5042,7 +5042,7 @@ Gurmeet Kaur
 ```text
 Dear Action Tutoring Selection Panel,
 
-I am writing to submit my application for the Head of Impact and Quality (CharityJob 1093250) position at Action Tutoring.
+I am writing to submit my application for the Head of Impact and Quality position at Action Tutoring.
 
 Combining Qualified Teacher Status (QTS) in English and Humanities, four years leading large-scale education programme quality and evaluation at Museums Victoria, and Upper Second Class Honours (2:1) from LSE, I am enthusiastic about applying for Head of Impact and Quality at Action Tutoring.
 
@@ -5067,7 +5067,7 @@ Executive Leadership Selection Panel
 Action Tutoring
 Bermondsey, London SE1 4YB
 
-RE: Application for Head of Impact and Quality (CharityJob 1093250)
+RE: Application for Head of Impact and Quality
 
 Dear Members of the Selection Panel,
 
@@ -5091,10 +5091,10 @@ Gurmeet Kaur
 ### [TUT-04] The Literacy Pirates — Trusts and Foundation Manager
 - **Remuneration**: £44,000 / yr (Full-Time · Permanent)
 - **Match Rating**: 8.2 / 10 (Strong Fit)
-- **Application Deadline**: 2026-12-23
+- **Application Deadline**: 2027-01-02
 - **Location**: Hackney Central / Dalston, Hackney (E8 1EJ) — 7.36 mi from SW6
 - **Commute Route**: 38 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Highbury & Islington, Overground to Hackney Central
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/the-literacy-pirates/trusts-and-foundation-manager/1091813](https://www.charityjob.co.uk/jobs/the-literacy-pirates/trusts-and-foundation-manager/1091813)
+- **Direct Vacancy Application**: [https://literacypirates.org/news/job-vacancy-trusts-and-foundations-manager](https://literacypirates.org/news/job-vacancy-trusts-and-foundations-manager)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@literacypirates.org`  
@@ -5103,7 +5103,7 @@ Gurmeet Kaur
 ```text
 Dear The Literacy Pirates Selection Panel,
 
-I am writing to submit my application for the Trusts and Foundation Manager (CharityJob 1091813) position at The Literacy Pirates.
+I am writing to submit my application for the Trusts and Foundation Manager position at The Literacy Pirates.
 
 As a creative writer (UEA MA in Poetry (Birch Family Scholar)), qualified English teacher (QTS), and former Producer of Education Programs at Museums Victoria, I have long admired The Literacy Pirates' imaginative work building children's reading confidence and published authorship.
 
@@ -5128,7 +5128,7 @@ Development & CEO Selection Panel
 The Literacy Pirates
 138 Kingsland High Street, Dalston / Hackney E8 1EJ
 
-RE: Application for Trusts and Foundation Manager (CharityJob 1091813)
+RE: Application for Trusts and Foundation Manager
 
 Dear Members of the Selection Panel,
 
@@ -5211,21 +5211,21 @@ Gurmeet Kaur
 ---
 
 ### [TUT-06] The Sutton Trust — Corporate Partnerships Manager (Social Mobility)
-- **Remuneration**: £43,000 – £44,000 / yr (Full-Time · Permanent)
+- **Remuneration**: £43,300 – £49,000 / yr (Full-Time · Permanent)
 - **Match Rating**: 8.1 / 10 (Strong Fit)
 - **Application Deadline**: 2027-01-06
-- **Location**: Victoria / Belgravia, Westminster (SW1W 0PP) — 2.36 mi from SW6
-- **Commute Route**: 16 min — Overground to West Brompton, District Line direct to Victoria + 4 min walk to Grosvenor Gardens
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/the-sutton-trust/corporate-partnerships-manager/1092699](https://www.charityjob.co.uk/jobs/the-sutton-trust/corporate-partnerships-manager/1092699)
+- **Location**: Westminster / Millbank, Westminster (SW1P 4QP) — 2.72 mi from SW6
+- **Commute Route**: 29 min — Overground to West Brompton, District Line to Westminster + 11 min walk to Millbank Tower (estimate)
+- **Direct Vacancy Application**: [https://recruitment.suttontrust.com/jobs/8788376-corporate-partnerships-manager](https://recruitment.suttontrust.com/jobs/8788376-corporate-partnerships-manager)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@suttontrust.com`  
-**Subject**: `Application: Corporate Partnerships Manager (Ref: 1092699) — Gurmeet Kaur`
+**Subject**: `Application: Corporate Partnerships Manager — Gurmeet Kaur`
 
 ```text
 Dear The Sutton Trust Selection Panel,
 
-I am writing to submit my application for the Corporate Partnerships Manager (Social Mobility) (CharityJob 1092699) position at The Sutton Trust.
+I am writing to submit my application for the Corporate Partnerships Manager (Social Mobility) position at The Sutton Trust.
 
 With a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE, Qualified Teacher Status (QTS) in London schools, and over four years building institutional partnerships for major public education programmes at Museums Victoria, I am thrilled to apply for Corporate Partnerships Manager at The Sutton Trust.
 
@@ -5248,9 +5248,9 @@ Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
 Development & Partnerships Selection Panel
 The Sutton Trust
-9th Floor, Millbank / Victoria SW1W 0PP
+9th Floor, Millbank Tower, 21–24 Millbank, London SW1P 4QP
 
-RE: Application for Corporate Partnerships Manager (Social Mobility) (CharityJob 1092699)
+RE: Application for Corporate Partnerships Manager (Social Mobility)
 
 Dear Members of the Selection Panel,
 
@@ -5338,7 +5338,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2027-01-03
 - **Location**: Shoreditch / Spitalfields, Tower Hamlets (E1 6PX) — 5.62 mi from SW6
 - **Commute Route**: 32 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Liverpool Street + 7 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/into-film/careers-coordinator-careers-programme-/1093000](https://www.charityjob.co.uk/jobs/into-film/careers-coordinator-careers-programme-/1093000)
+- **Direct Vacancy Application**: [https://app.beapplied.com/apply/fedap65dac](https://app.beapplied.com/apply/fedap65dac)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `jobs@intofilm.org`  
@@ -5347,7 +5347,7 @@ Gurmeet Kaur
 ```text
 Dear Into Film Selection Panel,
 
-I am writing to submit my application for the Careers Coordinator (Film & Education Programme) (CharityJob 1093000) position at Into Film.
+I am writing to submit my application for the Careers Coordinator (Film & Education Programme) position at Into Film.
 
 Combining over four years as Producer of Education Programs at Museums Victoria with Qualified Teacher Status (QTS) in secondary schools and an MA in Poetry (Birch Family Scholar) from UEA, I am excited to apply for Careers Coordinator at Into Film.
 
@@ -5372,7 +5372,7 @@ Education & Careers Selection Panel
 Into Film
 London E1 6PX
 
-RE: Application for Careers Coordinator (Film & Education Programme) (CharityJob 1093000)
+RE: Application for Careers Coordinator (Film & Education Programme)
 
 Dear Members of the Selection Panel,
 
@@ -5399,7 +5399,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-14
 - **Location**: Old Street / Clerkenwell, Islington (EC1V 9BP) — 5.28 mi from SW6
 - **Commute Route**: 30 min — Overground to West Brompton, District Line to Bank, Northern Line 2 stops to Old Street (Remote/Hybrid)
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/voice-21/business-development-officer-maternity-cover/1092582](https://www.charityjob.co.uk/jobs/voice-21/business-development-officer-maternity-cover/1092582)
+- **Direct Vacancy Application**: [https://v21test.applytojob.com/apply/AsdoOKiq9n/Business-Development-Officer-Maternity-Cover](https://v21test.applytojob.com/apply/AsdoOKiq9n/Business-Development-Officer-Maternity-Cover)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@voice21.org`  
@@ -5408,7 +5408,7 @@ Gurmeet Kaur
 ```text
 Dear Voice 21 Selection Panel,
 
-I am writing to submit my application for the Business Development Officer (National Oracy Charity) (CharityJob 1092582) position at Voice 21.
+I am writing to submit my application for the Business Development Officer (National Oracy Charity) position at Voice 21.
 
 As a qualified English and Humanities teacher (QTS) who coached school debating with Debate Mate UK and spent four years scaling school partnerships across Museums Victoria, I am thrilled to apply for Business Development Officer at Voice 21.
 
@@ -5433,7 +5433,7 @@ Partnerships Selection Panel
 Voice 21
 Old Street, London EC1V 9BP
 
-RE: Application for Business Development Officer (National Oracy Charity) (CharityJob 1092582)
+RE: Application for Business Development Officer (National Oracy Charity)
 
 Dear Members of the Selection Panel,
 
@@ -5827,7 +5827,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-16
 - **Location**: City of London / Cannon Street, City of London (EC4N 6NP) — 4.65 mi from SW6
 - **Commute Route**: 27 min — Overground to West Brompton, District Line direct to Cannon Street + 3 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/young-enterprise/impact-and-insights-officer/1091117](https://www.charityjob.co.uk/jobs/young-enterprise/impact-and-insights-officer/1091117)
+- **Direct Vacancy Application**: [https://www.young-enterprise.org.uk/jobs/impact-and-insights-officer-0](https://www.young-enterprise.org.uk/jobs/impact-and-insights-officer-0)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@y-e.org.uk`  
@@ -6067,7 +6067,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-09
 - **Location**: Southwark / Waterloo, Lambeth (SE1 7TP) — 2.7 mi from SW6
 - **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/wildlife-and-countryside-link/equality-diversity-and-inclusion-officer-maternity-cover-/1092052](https://www.charityjob.co.uk/jobs/wildlife-and-countryside-link/equality-diversity-and-inclusion-officer-maternity-cover-/1092052)
+- **Direct Vacancy Application**: [https://www.wcl.org.uk/assets/uploads/0/WCL_EDI_Officer_JD_November_2026_2.pdf](https://www.wcl.org.uk/assets/uploads/0/WCL_EDI_Officer_JD_November_2026_2.pdf)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@wcl.org.uk`  
@@ -6232,31 +6232,28 @@ Gurmeet Kaur
 
 ---
 
-### [TUT-23] The Sutton Trust — Alumni Programmes Officer
-- **Remuneration**: £33,700 / yr (Full-Time · Permanent)
-- **Match Rating**: 9.4 / 10 (Top Match)
-- **Application Deadline**: 2026-12-09
-- **Location**: Westminster / Millbank, Westminster (SW1P 3AE) — 2.95 mi from SW6
-- **Commute Route**: 24 min — Overground to West Brompton, District Line to St James's Park / Westminster + 6 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/the-sutton-trust/alumni-programmes-officer/1092098](https://www.charityjob.co.uk/jobs/the-sutton-trust/alumni-programmes-officer/1092098)
+### [TUT-36] The Brilliant Club — Communities Manager (Maternity Cover)
+- **Remuneration**: £40,211 / yr (Full-Time · 12-Month Fixed-Term (Maternity Cover))
+- **Match Rating**: 9.1 / 10 (Top Match)
+- **Application Deadline**: 2026-12-13
+- **Location**: Victoria / Belgravia (London office), Westminster (SW1W 0DH) — 2.17 mi from SW6
+- **Commute Route**: 19 min — Overground to West Brompton, District Line to Victoria + 4 min walk to Fivefields (London office estimate)
+- **Direct Vacancy Application**: [https://the-brilliant-club.jobs.personio.com/job/2905473](https://the-brilliant-club.jobs.personio.com/job/2905473)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@suttontrust.com`  
-**Subject**: `Application: Alumni Programmes Officer — Gurmeet Kaur`
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `recruitment@thebrilliantclub.org`\
+**Subject**: `Communities Manager (Maternity Cover) — Gurmeet Kaur`
 
 ```text
-Dear The Sutton Trust Selection Panel,
+Dear The Brilliant Club recruitment team,
 
-I am writing to express my strong interest in the Alumni Programmes Officer opportunity at The Sutton Trust.
+I am interested in the Communities Manager maternity cover and plan to apply through your recruitment portal. I am drawn to Parent Power because it gives parents and carers a direct role in widening access to higher education.
 
-With four years as Producer of Education Programs at Museums Victoria, classroom experience teaching Secondary Humanities and English, a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE, and an MA in Poetry (Birch Family Scholar) from UEA, I am passionate about widening educational opportunity and youth engagement.
+As Head of Projects at Future First, I led widening-access projects with school communities and partners across the East of England. At Museums Victoria I managed and trained educators, coordinated partnerships, and evaluated learning programmes. I would welcome the chance to bring that experience to local chapters and the national parent network.
 
-I bring hands-on programme coordination, inclusive facilitation, and strong impact evaluation directly relevant to Alumni Programmes Officer at The Sutton Trust.
+I am relocating from Melbourne to London in February 2027 and would be glad to discuss the March start and interview arrangements.
 
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is at https://gurmeet-kaur.com, and my CV is attached for your consideration.
-
-Warm regards,
-
+Kind regards,
 Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
@@ -6268,22 +6265,19 @@ Gurmeet Kaur
 Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
-Selection Panel
-The Sutton Trust
-Westminster / Millbank, London SW1P 3AE
+Dear The Brilliant Club recruitment team,
 
-Dear Selection Panel,
+I am applying for the Communities Manager maternity cover. Parent Power's work to help parents and carers organise around barriers to higher education connects directly with my experience in widening access, partnership development and education programme delivery.
 
-Re: Alumni Programmes Officer
+As Head of Projects at Future First, I led projects that widened access to careers and university education in lower-income areas across the East of England. I worked with schools, funders and other charities, trained staff, and adapted programmes as the national careers curriculum changed. That experience would help me support Parent Power chapters as they respond to their local communities while working toward shared objectives.
 
-I am writing to apply for Alumni Programmes Officer at The Sutton Trust. Widening educational access and empowering young people sits at the core of my work, and I am eager to bring my classroom and public-programming experience to leading alumni mentoring networks and social-mobility progression programmes at The Sutton Trust.
+At Museums Victoria I led education programmes across on-site and digital settings. I managed budgets and agreements, trained and line-managed educators, and evaluated programmes. On Culture Makers I helped lead an independent creative advisory panel and developed workshops for teenagers with culturally diverse artists. I would bring the same care to how Parent Power listens to families, supports its organisers and uses feedback to improve delivery.
 
-Over four years as Producer of Education Programs at Museums Victoria—alongside teaching Secondary Humanities and English—I designed and evaluated large-scale youth outreach, curriculum enrichment, and community-access initiatives for under-represented cohorts. Supported by my BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and UEA MA in Poetry (Birch Family Scholar), I balance safeguarding-conscious facilitation with meticulous project coordination and measurable impact evaluation.
+My experience as a secondary teacher in London and Melbourne and as an advocacy and campaigns intern at Citizens UK has shaped how I work with school communities. I would welcome the opportunity to support the Parent Power team and strengthen the links between its local chapters and national network. I am relocating from Melbourne to London in February 2027, ahead of the advertised March start.
 
-I am relocating from Melbourne to London in February 2027. I would welcome the opportunity to discuss how I can contribute to The Sutton Trust.
+Thank you for considering my application.
 
 Yours sincerely,
-
 Gurmeet Kaur
 ```
 
@@ -8145,16 +8139,16 @@ Coordinating a multi-partner public symposium on migration, civic belonging, and
 - **Application Deadline**: 2027-01-03
 - **Location**: Shoreditch / City Fringe, Hackney (EC2A 4NE) — 5.52 mi from SW6
 - **Commute Route**: 32 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Liverpool Street + 7 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/uk100/advocacy-and-communications-officer/1092645](https://www.charityjob.co.uk/jobs/uk100/advocacy-and-communications-officer/1092645)
+- **Direct Vacancy Application**: [https://cdn.prod.website-files.com/695fd77a8911373012667194/6b10451ea3932abff8761e61_UK100%20Advocacy%20and%20Comms%20Officer%20Recruitment%20Pack%202026%20%282%29_compressed.pdf](https://cdn.prod.website-files.com/695fd77a8911373012667194/6b10451ea3932abff8761e61_UK100%20Advocacy%20and%20Comms%20Officer%20Recruitment%20Pack%202026%20%282%29_compressed.pdf)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@uk100.org`  
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `jobs@uk100.org`\
 **Subject**: `Application: Advocacy and Communications Officer (Ref: 1092645) — Gurmeet Kaur`
 
 ```text
 Dear UK100 Selection Panel,
 
-I am writing to submit my application for the Advocacy and Communications Officer (CharityJob 1092645) position at UK100.
+I am writing to submit my application for the Advocacy and Communications Officer position at UK100.
 
 Combining Upper Second Class Honours (2:1) in International Relations and History from LSE, an MA in Poetry (Birch Family Scholar) from UEA, and four years directing multi-stakeholder public campaigns at Museums Victoria, I am excited to apply for Advocacy and Communications Officer (Ref: 1092645) at UK100.
 
@@ -8179,7 +8173,7 @@ Director of Policy & Communications Panel
 UK100, Shoreditch / City Fringe
 London EC2A 4NE
 
-RE: Application for Advocacy and Communications Officer (CharityJob 1092645)
+RE: Application for Advocacy and Communications Officer
 
 Dear Members of the Selection Panel,
 
@@ -8291,10 +8285,10 @@ As creative producer for 'Threads' at Museums Victoria, I needed to bring togeth
 ### [GOV-20] Advice Services Alliance — Development and Policy Manager
 - **Remuneration**: £36,000 / yr (Full-Time · Fixed-Term)
 - **Match Rating**: 8.3 / 10 (Strong Fit)
-- **Application Deadline**: 2027-01-03
+- **Application Deadline**: 2027-01-11
 - **Location**: St Paul's / City, City of London (EC4M 7RF) — 4.47 mi from SW6
 - **Commute Route**: 30 min — Overground to West Brompton, District Line to Mansion House + 4 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/advice-services-alliance/development-and-policy-manager/1092845](https://www.charityjob.co.uk/jobs/advice-services-alliance/development-and-policy-manager/1092845)
+- **Direct Vacancy Application**: [https://asauk.org.uk/wp-content/uploads/2026/12/Fixing-the-Fence-Development-and-Policy-Manager-recruitment-pack.pdf](https://asauk.org.uk/wp-content/uploads/2026/12/Fixing-the-Fence-Development-and-Policy-Manager-recruitment-pack.pdf)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `info@asauk.org.uk`  
@@ -8365,7 +8359,7 @@ Designing an inclusive cross-borough literacy and history transition programme f
 - **Application Deadline**: 2027-01-04
 - **Location**: St James's, Westminster (SW1P 3RF) — 2.76 mi from SW6
 - **Commute Route**: 24 min — Overground to West Brompton, District Line to St James's Park / Westminster + 6 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/care-christian-action-research-education-/senior-policy-adviser/1092812](https://www.charityjob.co.uk/jobs/care-christian-action-research-education-/senior-policy-adviser/1092812)
+- **Direct Vacancy Application**: [https://care.org.uk/uploads/blocks/Policy-Advisor-1.pdf](https://care.org.uk/uploads/blocks/Policy-Advisor-1.pdf)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@carechristianactionr.org.uk`  
@@ -8431,12 +8425,12 @@ Producing 'Culture Makers' (2025) required seamless teamwork across an unusual c
 ---
 
 ### [GOV-22] International Transport Workers Federation (ITF) — Policy and Strategy Advisor
-- **Remuneration**: £67,884 / yr (Full-Time · Permanent)
+- **Remuneration**: £87,239 / yr (Full-Time · Permanent)
 - **Match Rating**: 8.3 / 10 (Strong Fit)
-- **Application Deadline**: 2026-12-18
+- **Application Deadline**: 2027-01-06
 - **Location**: Borough / Southwark, Southwark (SE1 1DR) — 3.98 mi from SW6
 - **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/international-transport-workers-federation-itf-/policy-and-strategy-advisor/1091322](https://www.charityjob.co.uk/jobs/international-transport-workers-federation-itf-/policy-and-strategy-advisor/1091322)
+- **Direct Vacancy Application**: [https://itfglobal.current-vacancies.com/Jobs/Advert/4380094?cid=3237&t=Policy-and-Strategy-Advisor](https://itfglobal.current-vacancies.com/Jobs/Advert/4380094?cid=3237&t=Policy-and-Strategy-Advisor)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@itf.org.uk`  
@@ -8507,7 +8501,7 @@ Coordinating a multi-partner public symposium on migration, civic belonging, and
 - **Application Deadline**: 2026-12-14
 - **Location**: Southwark / Waterloo, Lambeth (SE1 7TP) — 2.7 mi from SW6
 - **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/cpre-the-countryside-charity-/policy-and-advocacy-officer/1092170](https://www.charityjob.co.uk/jobs/cpre-the-countryside-charity-/policy-and-advocacy-officer/1092170)
+- **Direct Vacancy Application**: [https://www.cpre.org.uk/about-us/jobs/policy-and-advocacy-officer/](https://www.cpre.org.uk/about-us/jobs/policy-and-advocacy-officer/)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@cpre.org.uk`  
@@ -8573,14 +8567,14 @@ At Museums Victoria, I was creative producer for 'Threads', a stop-motion animat
 ---
 
 ### [GOV-24] Carers UK — Policy and Public Affairs Officer
-- **Remuneration**: £30,000 – £40,000 / yr (Full-Time · Permanent)
+- **Remuneration**: £33,668 / yr (Full-Time · Permanent)
 - **Match Rating**: 8.7 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-10
 - **Location**: London Bridge / Southwark, Southwark (SE1 3ER) — 4.57 mi from SW6
 - **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/carers-uk/policy-and-public-affairs-officer/1091333](https://www.charityjob.co.uk/jobs/carers-uk/policy-and-public-affairs-officer/1091333)
+- **Direct Vacancy Application**: [https://www.carersuk.org/about-us/working-for-carers-uk/vacancies/ppa-officer-1/](https://www.carersuk.org/about-us/working-for-carers-uk/vacancies/ppa-officer-1/)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
 **To**: `recruitment@carersuk.org`  
 **Subject**: `Application: Policy and Public Affairs Officer — Gurmeet Kaur`
 
@@ -8649,10 +8643,10 @@ Designing an inclusive cross-borough literacy and history transition programme f
 - **Application Deadline**: 2026-12-18
 - **Location**: Bethnal Green / Hackney Road, Tower Hamlets (E2 9PL) — 6.7 mi from SW6
 - **Commute Route**: 40 min — Overground to West Brompton, District Line to Whitechapel + 8 min walk to Bethnal Green
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/wen-women-s-environmental-network/feminist-toxic-free-future-policy-campaigner/1092528](https://www.charityjob.co.uk/jobs/wen-women-s-environmental-network/feminist-toxic-free-future-policy-campaigner/1092528)
+- **Direct Vacancy Application**: [https://docs.google.com/document/d/1VRTWsrVkzC7wU5tcheWm-dGJnxmO-E3B/edit?usp=sharing](https://docs.google.com/document/d/1VRTWsrVkzC7wU5tcheWm-dGJnxmO-E3B/edit?usp=sharing)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@wen.org.uk`  
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `jobs@wen.org.uk`\
 **Subject**: `Application: Feminist Toxic Free Future Policy Campaigner — Gurmeet Kaur`
 
 ```text
@@ -8720,7 +8714,7 @@ Producing 'Culture Makers' (2025) required seamless teamwork across an unusual c
 - **Application Deadline**: 2026-12-21
 - **Location**: Shoreditch / Old Street, Hackney (EC2A 4LT) — 5.44 mi from SW6
 - **Commute Route**: 35 min — Overground to West Brompton, District Line to Paddington, Elizabeth Line to Liverpool Street + 7 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/people-s-health-trust/public-affairs-manager/1092503](https://www.charityjob.co.uk/jobs/people-s-health-trust/public-affairs-manager/1092503)
+- **Direct Vacancy Application**: [https://www.peopleshealthtrust.org.uk/jobs/vacancies/public-affairs-manager-28-hours-per-week](https://www.peopleshealthtrust.org.uk/jobs/vacancies/public-affairs-manager-28-hours-per-week)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@peopleshealthtrust.org.uk`  
@@ -9359,10 +9353,10 @@ Coordinating a multi-partner public symposium on migration, civic belonging, and
 - **Application Deadline**: 2026-12-09
 - **Location**: Whitehall / Westminster, Westminster (SW1A 2DY) — 3.22 mi from SW6
 - **Commute Route**: 24 min — Overground to West Brompton, District Line to Westminster + 5 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/centre-for-long-term-resilience/strategic-communications-operations-associate/1092705](https://www.charityjob.co.uk/jobs/centre-for-long-term-resilience/strategic-communications-operations-associate/1092705)
+- **Direct Vacancy Application**: [https://www.escapethecity.org/opportunity/62830-strategic-communications-operations-associate-at-centre-for-long-term-resilience](https://www.escapethecity.org/opportunity/62830-strategic-communications-operations-associate-at-centre-for-long-term-resilience)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@longtermresilience.org`  
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `hiring@longtermresilience.org`\
 **Subject**: `Application: Strategic Communications Operations Associate — Gurmeet Kaur`
 
 ```text
@@ -9430,10 +9424,10 @@ At Museums Victoria, I was creative producer for 'Threads', a stop-motion animat
 - **Application Deadline**: 2026-12-11
 - **Location**: Southwark / Borough, Southwark (SE1 1LB) — 4.33 mi from SW6
 - **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/electoral-reform-society/digital-campaigns-and-membership-officer/1090738](https://www.charityjob.co.uk/jobs/electoral-reform-society/digital-campaigns-and-membership-officer/1090738)
+- **Direct Vacancy Application**: [https://electoral-reform.org.uk/who-we-are/jobs/digital-campaigns-and-membership-officer/](https://electoral-reform.org.uk/who-we-are/jobs/digital-campaigns-and-membership-officer/)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@electoral-reform.org.uk`  
+#### ✉️ Draft Speculative / Outreach Email (Named Contact)
+**To**: `kate.west@electoral-reform.org.uk`\
 **Subject**: `Application: Digital Campaigns and Membership Officer — Gurmeet Kaur`
 
 ```text
@@ -9498,10 +9492,10 @@ Designing an inclusive cross-borough literacy and history transition programme f
 ### [GOV-37] Energy & Climate Intelligence Unit — Communications and Engagement Officer (Rapid Response)
 - **Remuneration**: £40,000 – £50,000 / yr (Full-Time · Permanent)
 - **Match Rating**: 8.6 / 10 (Strong Fit)
-- **Application Deadline**: 2027-01-03
+- **Application Deadline**: 2027-01-10
 - **Location**: Southwark / Bermondsey, Southwark (SE1 2QG) — 4.74 mi from SW6
 - **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/energy-climate-intelligence-unit-/communications-and-engagement-officer-rapid-response-/1092872](https://www.charityjob.co.uk/jobs/energy-climate-intelligence-unit-/communications-and-engagement-officer-rapid-response-/1092872)
+- **Direct Vacancy Application**: [https://eciu.net/about/vacancies/comms-engagement-response](https://eciu.net/about/vacancies/comms-engagement-response)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `jobs@eciu.net`  
@@ -9567,12 +9561,12 @@ Producing 'Culture Makers' (2025) required seamless teamwork across an unusual c
 ---
 
 ### [GOV-38] National Housing Federation — Research Lead (fixed-term)
-- **Remuneration**: £47,025 – £49,875 / yr (Full-Time · Fixed-Term)
+- **Remuneration**: £49,875 / yr (London) (Full-Time · Fixed-Term)
 - **Match Rating**: 8.2 / 10 (Strong Fit)
-- **Application Deadline**: 2026-12-30
+- **Application Deadline**: 2026-12-31
 - **Location**: Holborn / Bloomsbury, Camden (WC1V 6EE) — 4.11 mi from SW6
 - **Commute Route**: 29 min — Overground to West Brompton, Piccadilly Line from Earl's Court directly to Holborn + 4 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/national-housing-federation/research-lead-fixed-term-/1092370](https://www.charityjob.co.uk/jobs/national-housing-federation/research-lead-fixed-term-/1092370)
+- **Direct Vacancy Application**: [https://www.jobtrain.co.uk/nhf/Job/JobDetail?JobId=425](https://www.jobtrain.co.uk/nhf/Job/JobDetail?JobId=425)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@housing.org.uk`  
@@ -10973,19 +10967,19 @@ Gurmeet Kaur
 ### [UNI-17] Royal College of Art (RCA) — Head of Major Gifts
 - **Remuneration**: £66,099 – £73,751 / yr (Full-Time · Permanent)
 - **Match Rating**: 7.6 / 10 (Good Fit)
-- **Application Deadline**: 2027-01-07
+- **Application Deadline**: 2027-01-15
 - **Location**: South Kensington / Battersea, Westminster (SW7 2EU) — 1.82 mi from SW6
 - **Commute Route**: 14 min — Overground to West Brompton, District Line 2 stops to South Kensington (or 11 min walk across Battersea Bridge to RCA Battersea)
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/royal-college-of-art/head-of-major-gifts/1093226](https://www.charityjob.co.uk/jobs/royal-college-of-art/head-of-major-gifts/1093226)
+- **Direct Vacancy Application**: [https://richmond-associates.com/job/rca-head-of-major-gifts/](https://richmond-associates.com/job/rca-head-of-major-gifts/)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `recruitment@rca.ac.uk`  
-**Subject**: `Application: Head of Major Gifts — Royal College of Art (Ref: 1093226) — Gurmeet Kaur`
+**Subject**: `Application: Head of Major Gifts — Royal College of Art — Gurmeet Kaur`
 
 ```text
 Dear Royal College of Art (RCA) Selection Panel,
 
-I am writing to submit my application for the Head of Major Gifts (CharityJob 1093226) position at Royal College of Art (RCA).
+I am writing to submit my application for the Head of Major Gifts position at Royal College of Art (RCA).
 
 Living minutes from both the RCA's Battersea and South Kensington campuses—and combining over four years leading flagship exhibitions and cultural partnerships at Museums Victoria with Upper Second Class Honours (2:1) from LSE and a UEA MA in Poetry (Birch Family Scholar)—I am thrilled to apply for Head of Major Gifts (Ref: 1093226).
 
@@ -11010,7 +11004,7 @@ Development & Alumni Relations Selection Panel
 Royal College of Art, Kensington Gore
 London SW7 2EU
 
-RE: Application for Head of Major Gifts (CharityJob 1093226)
+RE: Application for Head of Major Gifts
 
 Dear Members of the Selection Panel,
 
@@ -12070,7 +12064,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-12-16
 - **Location**: Southwark / Guy's Campus, Southwark (SE1 1UL) — 4.44 mi from SW6
 - **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/king-s-global-health-partnerships/communications-and-engagement-manager/1092714](https://www.charityjob.co.uk/jobs/king-s-global-health-partnerships/communications-and-engagement-manager/1092714)
+- **Direct Vacancy Application**: [https://www.kcl.ac.uk/jobs/164826-communications-and-engagement-manager](https://www.kcl.ac.uk/jobs/164826-communications-and-engagement-manager)
 
 #### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
 **To**: `kghp@kcl.ac.uk`  
