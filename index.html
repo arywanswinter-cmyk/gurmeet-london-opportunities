@@ -6,64 +6,79 @@
 <title>Gurmeet Kaur — London Opportunities &amp; Application Dossier (SW6)</title>
 <meta name="description" content="Clean, minimal London recruitment index &amp; application dossier for Gurmeet Kaur — Tailored cover letters, outreach emails, salaries, and commute metrics from Imperial Wharf (SW6).">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23ffffff'/><text x='30' y='46' font-family='Georgia, serif' font-style='italic' font-size='42' text-anchor='middle' fill='%23000000'>g</text><circle cx='50' cy='44' r='4' fill='%23000000'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23faf9f6'/><text x='30' y='46' font-family='Georgia, serif' font-style='italic' font-size='42' text-anchor='middle' fill='%23161614'>g</text><circle cx='50' cy='44' r='4' fill='%238b2627'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <style>
   /* ------------------------------------------------------------------
-     GURMEET KAUR — 10/10 EXECUTIVE RECRUITMENT & COMMUTE DIRECTORY
-     High-contrast WCAG 2.1 AA · Zero Clipping · Responsive Mobile Views
-     Integrated Cover Letters & Outreach Email Dossier
+     GURMEET KAUR — LONDON CURATORIAL & OPPORTUNITIES ATLAS
+     Editorial Minimalist Design System · WCAG 2.1 AA · Zero Clipping
      ------------------------------------------------------------------ */
   :root {
+    --bg-canvas: #f8f7f4;
     --paper: #ffffff;
-    --paper-subtle: #fbfaf8;
-    --paper-warm: #f6f4f0;
-    --paper-active: #f1ede4;
-    --paper-hover: #f7f5f0;
-    --ink: #141413;
-    --ink-secondary: #3c3a36;
-    --mute: #54514a;             /* 5.5:1 contrast against white */
-    --star-unsaved: #5e5b54;     /* 4.8:1 contrast against white */
-    --star-saved: #92400e;       /* 5.2:1 contrast against white */
-    --hairline: rgba(0, 0, 0, 0.12);
-    --hairline-strong: rgba(0, 0, 0, 0.28);
-    --salary-ink: #0f4423;       /* 7.8:1 contrast against badge */
-    --salary-bg: #edf5f0;
-    --salary-border: #b3d6bd;
-    --accent-home: #8b2223;
+    --paper-subtle: #faf9f6;
+    --paper-warm: #f5f1e9;
+    --paper-hover: #f9f7f2;
+    --paper-active: #f2ede3;
+
+    --ink: #161614;
+    --ink-secondary: #45433d;
+    --mute: #6b6860;             /* >5.3:1 contrast against white */
+    --mute-light: #8d8980;
+
+    --hairline: rgba(22, 22, 20, 0.08);
+    --hairline-med: rgba(22, 22, 20, 0.14);
+    --hairline-strong: rgba(22, 22, 20, 0.24);
+
+    --salary-ink: #114b29;       /* >8.8:1 contrast against --salary-bg */
+    --salary-bg: #eef7f1;
+    --salary-border: #c5e3cf;
+
+    --accent-home: #8b2627;      /* Imperial Wharf oxblood */
+    --accent-soft: #faf2f2;
+    --star-unsaved: #c2beb4;
+    --star-saved: #b45309;
+
+    --sector-museum: #7c4d2b;
+    --sector-arts: #822b44;
+    --sector-tutor: #266349;
+    --sector-school: #2f5487;
+    --sector-policy: #1c3659;
+    --sector-uni: #4b3d6b;
+    --sector-g44: #4e1c52;
+
     --serif: "Cormorant Garamond", "Adobe Caslon Pro", Georgia, serif;
     --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    --btn-radius: 2px;
-    --btn-transition: all 0.14s cubic-bezier(0.16, 1, 0.3, 1);
+
+    --radius-sm: 5px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --shadow-xs: 0 1px 2px rgba(22, 22, 20, 0.04);
+    --shadow-sm: 0 2px 8px rgba(22, 22, 20, 0.07), 0 1px 2px rgba(22, 22, 20, 0.04);
+    --shadow-md: 0 10px 30px rgba(22, 22, 20, 0.10), 0 2px 6px rgba(22, 22, 20, 0.05);
+    --shadow-lg: 0 28px 80px rgba(15, 15, 14, 0.30), 0 4px 18px rgba(15, 15, 14, 0.12);
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  /* Subtle editorial scrollbars */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(22, 22, 20, 0.16); border-radius: 99px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(22, 22, 20, 0.28); }
 
   /* Universal WCAG 2.4.7 Focus-Visible Indicator */
   :focus-visible {
     outline: 2px solid var(--ink) !important;
     outline-offset: 2px !important;
   }
-
-  a:focus-visible,
-  button:focus-visible,
-  input:focus-visible,
-  select:focus-visible,
-  textarea:focus-visible,
-  [role="button"]:focus-visible,
-  [role="tab"]:focus-visible,
-  [tabindex]:focus-visible {
-    outline: 2px solid var(--ink) !important;
-    outline-offset: 2px !important;
-  }
-
-  /* High contrast focus on dark buttons */
-  .cat-btn.active:focus-visible,
   .btn-primary:focus-visible,
-  .btn-export.accent:focus-visible {
+  .head-dossier-btn:focus-visible,
+  .btn-modal-action.primary:focus-visible {
     outline: 2px solid var(--ink) !important;
     outline-offset: 3px !important;
     box-shadow: 0 0 0 1px #ffffff !important;
@@ -79,9 +94,10 @@
     height: 100vh;
     width: 100vw;
     overflow: hidden;
-    background: var(--paper);
+    background: var(--bg-canvas);
     color: var(--ink);
     font-family: var(--sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
     font-size: 0.84rem;
     line-height: 1.45;
     -webkit-font-smoothing: antialiased;
@@ -102,6 +118,7 @@
     display: flex;
     flex-direction: column;
     overflow: hidden;
+    background: var(--paper);
   }
 
   @media (max-width: 1023px) {
@@ -113,377 +130,599 @@
   }
 
   /* ------------------------------------------------------------------
-     1. MASTHEAD
+     1. EDITORIAL MASTHEAD
      ------------------------------------------------------------------ */
   .site-head {
-    border-bottom: 1px solid var(--hairline-strong);
-    padding: 10px 24px;
+    height: 54px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--hairline);
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 16px;
     background: var(--paper);
     flex-shrink: 0;
+    position: relative;
+    z-index: 1200;
   }
 
   .brand-group {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     gap: 12px;
-    flex-wrap: wrap;
+    min-width: 0;
   }
 
   .wordmark {
     font-family: var(--serif);
-    font-size: 1.45rem;
+    font-size: 1.52rem;
     font-weight: 600;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.015em;
     color: var(--ink);
     text-decoration: none;
+    line-height: 1;
+    white-space: nowrap;
+    transition: color 0.16s var(--ease);
   }
-  .wordmark:hover {
-    color: var(--accent-home);
+  .wordmark:hover { color: var(--accent-home); }
+
+  .brand-divider {
+    width: 1px;
+    height: 16px;
+    background: var(--hairline-med);
+    flex-shrink: 0;
   }
 
   .head-caption {
-    font-size: 0.73rem;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.76rem;
+    font-weight: 450;
     color: var(--mute);
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .head-right {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 6px;
+    flex-shrink: 0;
   }
 
-  .boards-strip {
-    display: flex;
+  .head-util-btn {
+    display: inline-flex;
     align-items: center;
-    gap: 10px;
-    font-size: 0.73rem;
-    color: var(--mute);
-  }
-  .boards-strip a {
-    color: var(--ink);
+    gap: 5px;
+    height: 30px;
+    padding: 0 10px;
+    font-family: inherit;
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: var(--ink-secondary);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
     text-decoration: none;
-    border-bottom: 1px solid var(--hairline);
-    padding-bottom: 1px;
-    transition: all 0.15s ease;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s var(--ease);
   }
-  .boards-strip a:hover {
-    border-color: var(--ink);
-    color: var(--accent-home);
+  .head-util-btn:hover {
+    background: var(--paper-hover);
+    color: var(--ink);
+    border-color: var(--hairline);
+  }
+  .head-util-btn svg {
+    width: 13px;
+    height: 13px;
+    opacity: 0.75;
+    flex-shrink: 0;
   }
 
-  @media (max-width: 860px) {
-    .boards-strip { display: none; }
+  .head-dossier-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 30px;
+    padding: 0 12px;
+    margin-left: 4px;
+    font-family: inherit;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: var(--ink);
+    border: 1px solid var(--ink);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s var(--ease);
+  }
+  .head-dossier-btn:hover {
+    background: #2c2b28;
+    border-color: #2c2b28;
+  }
+  .head-pill-num {
+    font-size: 0.67rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    background: rgba(255, 255, 255, 0.16);
+    padding: 1px 6px;
+    border-radius: 99px;
   }
 
-  /* ------------------------------------------------------------------
-     2. FILTER & SORT TOOLBAR
-     ------------------------------------------------------------------ */
-  .toolbar {
-    border-bottom: 1px solid var(--hairline);
-    background: var(--paper-subtle);
-    padding: 8px 24px;
+  /* Live Boards Dropdown */
+  .feeds-dropdown {
+    position: relative;
+  }
+  .feeds-dropdown summary {
+    list-style: none;
+  }
+  .feeds-dropdown summary::-webkit-details-marker {
+    display: none;
+  }
+  .feeds-dropdown[open] .head-util-btn {
+    background: var(--paper-hover);
+    border-color: var(--hairline-med);
+    color: var(--ink);
+  }
+  .feeds-dropdown[open] .chevron-icon {
+    transform: rotate(180deg);
+  }
+  .chevron-icon {
+    transition: transform 0.16s var(--ease);
+  }
+
+  .feeds-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    width: 248px;
+    background: var(--paper);
+    border: 1px solid var(--hairline-med);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    padding: 6px;
+    z-index: 1300;
+  }
+  .feeds-menu-label {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--mute);
+    padding: 6px 10px 5px;
+  }
+  .feeds-menu a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 12px;
+    padding: 7px 10px;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    color: var(--ink);
+    transition: background 0.12s ease;
+  }
+  .feeds-menu a:hover {
+    background: var(--paper-hover);
+  }
+  .feeds-item-main {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+  .feeds-item-title {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .feeds-item-sub {
+    font-size: 0.67rem;
+    color: var(--mute);
+  }
+  .feeds-menu a svg {
+    width: 13px;
+    height: 13px;
+    color: var(--mute);
     flex-shrink: 0;
-    flex-wrap: wrap;
+  }
+  .feeds-menu a:hover svg {
+    color: var(--ink);
+  }
+
+  .mob-filter-btn {
+    display: none;
+  }
+
+  /* ------------------------------------------------------------------
+     2. SECTOR TABS & FILTER STRIP
+     ------------------------------------------------------------------ */
+  .toolbar {
+    background: var(--paper);
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    z-index: 30;
   }
 
   .cat-tabs {
     display: flex;
-    align-items: center;
-    gap: 4px;
-    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 2px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--hairline);
+    background: var(--paper);
+    overflow-x: auto;
+    scrollbar-width: none;
   }
+  .cat-tabs::-webkit-scrollbar { display: none; }
 
   .cat-btn {
+    position: relative;
     background: transparent;
-    border: 1px solid transparent;
-    padding: 5px 11px;
-    font-size: 0.73rem;
+    border: none;
+    padding: 10px 11px;
+    font-family: inherit;
+    font-size: 0.76rem;
     font-weight: 500;
-    letter-spacing: 0.02em;
     color: var(--mute);
     cursor: pointer;
-    border-radius: 2px;
     display: inline-flex;
     align-items: center;
-    gap: 5px;
-    transition: all 0.14s ease;
+    gap: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: color 0.14s ease;
   }
   .cat-btn:hover {
     color: var(--ink);
-    background: var(--paper-hover);
   }
   .cat-btn.active {
     color: var(--ink);
     font-weight: 600;
-    background: var(--paper);
-    border-color: var(--hairline-strong);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  }
+  .cat-btn.active::after {
+    content: "";
+    position: absolute;
+    left: 11px;
+    right: 11px;
+    bottom: 0;
+    height: 2px;
+    background: var(--ink);
+    border-radius: 2px 2px 0 0;
+  }
+
+  .cat-btn.shortlist-tab {
+    margin-left: auto;
+    padding-left: 14px;
+  }
+  .cat-btn.shortlist-tab .star-glyph {
+    color: var(--star-saved);
+    font-size: 0.8rem;
   }
 
   .cat-count {
     font-size: 0.67rem;
-    color: var(--mute);
+    font-weight: 600;
     font-variant-numeric: tabular-nums;
+    color: var(--mute);
+    background: var(--paper-subtle);
+    border: 1px solid var(--hairline);
+    padding: 1px 6px;
+    border-radius: 99px;
+    line-height: 1.35;
+    transition: all 0.14s ease;
   }
   .cat-btn.active .cat-count {
-    color: var(--ink);
-  }
-
-  .badge-civil-service {
-    background: #1d2d44;
+    background: var(--ink);
+    border-color: var(--ink);
     color: #ffffff;
-    border: 1px solid #2d4263;
-    font-size: 0.65rem;
-    text-transform: uppercase;
-    font-weight: 700;
-    padding: 1px 6px;
-    border-radius: 2px;
-    display: inline-block;
-    vertical-align: middle;
-  }
-  .badge-university {
-    background: #0f385c;
-    color: #ffffff;
-    border: 1px solid #1a5282;
-    font-size: 0.65rem;
-    text-transform: uppercase;
-    font-weight: 700;
-    padding: 1px 6px;
-    border-radius: 2px;
-    display: inline-block;
-    vertical-align: middle;
-  }
-  .cat-badge.uni {
-    background: #0f385c;
-    color: #f7f5f0;
-    border: 1px solid #1a5282;
-  }
-  .badge-gallery44 {
-    background: #4a154b;
-    color: #f5e6a3;
-    border: 1px solid #d4af37;
-    font-size: 0.65rem;
-    text-transform: uppercase;
-    font-weight: 700;
-    padding: 1px 6px;
-    border-radius: 2px;
-    display: inline-block;
-    vertical-align: middle;
-    box-shadow: 0 0 6px rgba(212, 175, 55, 0.4);
-  }
-  .cat-badge.policy {
-    background: #1d2d44;
-    color: #f7f5f0;
-    border: 1px solid #142030;
-  }
-  .cat-badge.easter-egg {
-    background: #4a2e4b;
-    color: #ffeedb;
-    border: 1px solid #c29b38;
-    box-shadow: 0 0 6px rgba(194, 155, 56, 0.4);
   }
 
   .toolbar-controls {
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 24px;
+    background: var(--paper-subtle);
+    border-bottom: 1px solid var(--hairline);
+  }
+
+  .controls-left {
+    display: flex;
+    align-items: center;
     gap: 10px;
-    flex-wrap: wrap;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .controls-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
   }
 
   .search-box {
     position: relative;
     display: flex;
     align-items: center;
+    width: 280px;
+    max-width: 100%;
+    transition: width 0.18s var(--ease);
+  }
+  .search-box:focus-within {
+    width: 330px;
+  }
+  .search-icon {
+    position: absolute;
+    left: 10px;
+    width: 14px;
+    height: 14px;
+    color: var(--mute-light);
+    pointer-events: none;
   }
   .search-input {
+    width: 100%;
+    height: 32px;
     background: var(--paper);
-    border: 1px solid var(--hairline-strong);
-    padding: 5px 24px 5px 9px;
-    font-size: 0.75rem;
+    border: 1px solid var(--hairline-med);
+    border-radius: var(--radius-sm);
+    padding: 0 28px 0 32px;
+    font-size: 0.77rem;
     font-family: inherit;
     color: var(--ink);
-    border-radius: 2px;
-    width: 175px;
-    transition: border-color 0.14s ease, width 0.15s ease;
+    box-shadow: var(--shadow-xs);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .search-input::placeholder {
+    color: var(--mute-light);
   }
   .search-input:focus {
     outline: none;
     border-color: var(--ink);
-    width: 210px;
+    box-shadow: 0 0 0 3px rgba(22, 22, 20, 0.06);
+  }
+  .search-kbd {
+    position: absolute;
+    right: 8px;
+    font-size: 0.64rem;
+    font-weight: 600;
+    color: var(--mute-light);
+    border: 1px solid var(--hairline-med);
+    border-radius: 3px;
+    padding: 1px 5px;
+    line-height: 1.3;
+    pointer-events: none;
+    background: var(--paper-subtle);
+  }
+  .search-box:focus-within .search-kbd {
+    display: none;
   }
   .search-clear {
     position: absolute;
     right: 6px;
-    background: transparent;
+    width: 20px;
+    height: 20px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: var(--paper-subtle);
     border: none;
-    font-size: 0.8rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    line-height: 1;
     color: var(--mute);
     cursor: pointer;
-    display: none;
+  }
+  .search-clear:hover {
+    background: var(--paper-active);
+    color: var(--ink);
+  }
+
+  .select-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+  }
+  .select-wrap::after {
+    content: "";
+    position: absolute;
+    right: 10px;
+    width: 10px;
+    height: 10px;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%236b6860' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: contain;
   }
 
   .control-select {
+    appearance: none;
+    -webkit-appearance: none;
+    height: 32px;
     background: var(--paper);
-    border: 1px solid var(--hairline-strong);
-    padding: 5px 8px;
-    font-size: 0.73rem;
+    border: 1px solid var(--hairline-med);
+    border-radius: var(--radius-sm);
+    padding: 0 28px 0 10px;
+    font-size: 0.74rem;
+    font-weight: 500;
     font-family: inherit;
     color: var(--ink);
-    border-radius: 2px;
     cursor: pointer;
+    box-shadow: var(--shadow-xs);
+    transition: border-color 0.14s ease;
+  }
+  .control-select:hover {
+    border-color: var(--hairline-strong);
   }
   .control-select:focus {
     outline: none;
     border-color: var(--ink);
   }
 
-  .btn-export {
-    background: var(--paper);
-    border: 1px solid var(--hairline-strong);
-    padding: 5px 10px;
+  .results-meta {
+    font-size: 0.72rem;
+    color: var(--mute);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    padding-left: 4px;
+  }
+  .reset-inline-btn {
+    background: none;
+    border: none;
+    font-family: inherit;
     font-size: 0.72rem;
     font-weight: 600;
-    letter-spacing: 0.04em;
-    color: var(--ink);
-    border-radius: 2px;
+    color: var(--accent-home);
+    text-decoration: underline;
+    text-underline-offset: 2px;
     cursor: pointer;
-    text-decoration: none;
+    margin-left: 6px;
+  }
+
+  /* Refined Editorial Tags */
+  .tag-subtle {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
-    transition: all 0.14s ease;
+    font-size: 0.63rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    padding: 1px 6px;
+    border-radius: 4px;
+    vertical-align: middle;
+    line-height: 1.45;
+    white-space: nowrap;
   }
-  .btn-export:hover {
-    background: var(--ink);
-    color: var(--paper);
+  .tag-civil-service {
+    background: #edf1f7;
+    color: #1c3659;
+    border: 1px solid #d2dceb;
   }
-  .btn-export.accent {
-    background: var(--paper-warm);
-    border-color: var(--ink);
+  .tag-gallery44 {
+    background: #f6eff7;
+    color: #4e1c52;
+    border: 1px solid #d5b456;
   }
 
-  /* MOBILE VIEW TOGGLE (< 1024px) */
+  /* ------------------------------------------------------------------
+     MOBILE VIEW TOGGLE & RESPONSIVE CHROME (< 1024px)
+     ------------------------------------------------------------------ */
   .mobile-view-toggle {
     display: none;
+    background: var(--paper-subtle);
     border-bottom: 1px solid var(--hairline);
-    background: var(--paper);
     padding: 6px 14px;
+    gap: 6px;
     flex-shrink: 0;
-  }
-  @media (max-width: 1023px) {
-    /* Compact Site Header: 34px */
-    .site-head {
-      padding: 6px 12px;
-      height: 34px;
-    }
-    .brand-group {
-      gap: 8px;
-    }
-    .wordmark {
-      font-size: 0.92rem;
-    }
-    .head-caption {
-      font-size: 0.65rem;
-    }
-
-    /* Single-line Horizontally Scrollable Category Chips: 34px */
-    .toolbar {
-      padding: 2px 8px;
-      border-bottom: 1px solid var(--hairline);
-      background: var(--paper-subtle);
-      gap: 0;
-    }
-    .cat-tabs {
-      flex-wrap: nowrap;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
-      padding: 3px 4px;
-      gap: 6px;
-      width: 100%;
-    }
-    .cat-tabs::-webkit-scrollbar {
-      display: none;
-    }
-    .cat-btn {
-      white-space: nowrap;
-      flex-shrink: 0;
-      padding: 4px 9px;
-      font-size: 0.70rem;
-      height: 26px;
-    }
-
-    /* Collapsed Secondary Controls on Mobile */
-    .toolbar-controls {
-      display: none; /* Collapsed by default to maintain <110px header */
-    }
-    .toolbar-controls.mobile-open {
-      display: flex;
-      flex-direction: column;
-      padding: 8px 12px;
-      background: var(--paper);
-      border-top: 1px solid var(--hairline);
-      gap: 8px;
-      width: 100%;
-    }
-
-    /* Mobile View Toggle: 34px */
-    .mobile-view-toggle {
-      display: flex;
-      padding: 4px 12px;
-      gap: 6px;
-      background: var(--paper);
-      height: 34px;
-    }
-    .mob-tab-btn {
-      padding: 5px 8px;
-      font-size: 0.70rem;
-      height: 26px;
-      line-height: 1;
-    }
   }
   .mob-tab-btn {
     flex: 1;
-    padding: 7px 12px;
-    font-size: 0.75rem;
+    height: 30px;
+    font-family: inherit;
+    font-size: 0.73rem;
     font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    border: 1px solid var(--hairline);
-    background: var(--paper-subtle);
+    border: 1px solid var(--hairline-med);
+    background: var(--paper);
     color: var(--mute);
-    border-radius: 2px;
+    border-radius: var(--radius-sm);
     cursor: pointer;
     text-align: center;
     transition: all 0.14s ease;
   }
   .mob-tab-btn.active {
     background: var(--ink);
-    color: var(--paper);
+    color: #ffffff;
     border-color: var(--ink);
   }
 
+  @media (max-width: 1023px) {
+    .site-head {
+      height: 40px;
+      padding: 0 12px;
+    }
+    .wordmark { font-size: 1.15rem; }
+    .brand-divider, .head-caption, .desktop-only-util { display: none; }
+    .head-dossier-btn { height: 26px; padding: 0 9px; font-size: 0.70rem; }
+
+    .mob-filter-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 26px;
+      padding: 0 8px;
+      font-family: inherit;
+      font-size: 0.70rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      background: var(--paper-subtle);
+      border: 1px solid var(--hairline-med);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+    .mob-filter-btn.active {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+
+    .cat-tabs {
+      padding: 0 8px;
+    }
+    .cat-btn {
+      padding: 6px 8px;
+      font-size: 0.72rem;
+    }
+    .cat-btn.shortlist-tab { margin-left: 0; padding-left: 8px; }
+
+    .toolbar-controls {
+      display: none;
+      flex-direction: column;
+      align-items: stretch;
+      padding: 10px 12px;
+      gap: 8px;
+    }
+    .toolbar-controls.mobile-open {
+      display: flex;
+    }
+    .controls-left, .controls-right {
+      width: 100%;
+      flex-wrap: wrap;
+    }
+    .search-box, .search-box:focus-within {
+      width: 100%;
+    }
+    .select-wrap { flex: 1; }
+    .control-select { width: 100%; }
+    .results-meta { display: none; }
+
+    .mobile-view-toggle {
+      display: flex;
+      padding: 4px 12px;
+    }
+    .mob-tab-btn {
+      height: 27px;
+      font-size: 0.71rem;
+    }
+  }
+
   /* ------------------------------------------------------------------
-     3. WORKSPACE: SPLIT GRID
+     3. SPLIT WORKSPACE
      ------------------------------------------------------------------ */
   .workspace {
     flex: 1;
     min-height: 0;
     display: grid;
-    grid-template-columns: minmax(520px, 58%) 1fr;
+    grid-template-columns: minmax(560px, 56%) 44%;
     overflow: hidden;
     background: var(--paper);
+  }
+
+  @media (max-width: 1200px) and (min-width: 1024px) {
+    .workspace {
+      grid-template-columns: minmax(480px, 54%) 46%;
+    }
   }
 
   @media (max-width: 1023px) {
@@ -500,18 +739,18 @@
   }
 
   /* ------------------------------------------------------------------
-     LEFT: DATA TABLE (FIXED LAYOUT & REFINED TYPOGRAPHY)
+     LEFT PANE: EDITORIAL LEDGER TABLE
      ------------------------------------------------------------------ */
   .table-wrapper {
     overflow-y: auto;
-    overflow-x: hidden; /* Eliminated horizontal blowout */
+    overflow-x: hidden;
     border-right: 1px solid var(--hairline);
     background: var(--paper);
     container-type: inline-size;
   }
 
   table {
-    table-layout: fixed; /* Strictly enforce fixed column proportions */
+    table-layout: fixed;
     width: 100%;
     min-width: 0;
     border-collapse: collapse;
@@ -523,31 +762,28 @@
     top: 0;
     z-index: 10;
     background: var(--paper-subtle);
-    border-bottom: 1px solid var(--hairline-strong);
   }
 
-  /* Mixed-case, typographically dignified table headers */
-  th {
-    padding: 8px 8px;
-    font-size: 0.72rem;
+  thead th {
+    padding: 9px 10px;
+    font-size: 0.70rem;
     font-weight: 600;
     letter-spacing: 0.02em;
-    text-transform: none; /* Removed screaming uppercase */
     color: var(--mute);
     text-align: left;
-    border-bottom: 1px solid var(--hairline-strong);
+    border-bottom: 1px solid var(--hairline-med);
+    white-space: nowrap;
   }
+  thead th:first-child { padding-left: 22px; }
+  thead th:last-child { padding-right: 20px; text-align: right; }
+
   th.sortable {
     cursor: pointer;
     user-select: none;
+    transition: color 0.14s ease;
   }
-  th.sortable:hover {
-    color: var(--ink);
-  }
-  th.sorted {
-    color: var(--ink);
-    border-bottom: 2px solid var(--ink);
-  }
+  th.sortable:hover { color: var(--ink); }
+  th.sorted { color: var(--ink); }
 
   tbody tr {
     border-bottom: 1px solid var(--hairline);
@@ -559,182 +795,247 @@
   }
   tbody tr.active {
     background: var(--paper-active);
+    box-shadow: inset 3px 0 0 var(--ink);
+  }
+  tbody tr.active.is-g44 {
+    box-shadow: inset 3px 0 0 var(--sector-g44);
   }
 
-  /* Natural cell wrapping and mixed-case row headers */
   td, tbody th {
-    padding: 10px 8px;
-    vertical-align: middle;
+    padding: 12px 10px;
+    vertical-align: top;
     font-weight: normal;
     text-transform: none;
     white-space: normal;
     word-break: break-word;
     overflow-wrap: break-word;
   }
-  tbody th {
-    text-align: left;
+  tbody td:first-child { padding-left: 22px; }
+  tbody td:last-child { padding-right: 18px; }
+  tbody th { text-align: left; }
+
+  /* Col 1: Remuneration */
+  .cell-salary {
+    vertical-align: top;
+  }
+  .salary-badge-front {
+    display: block;
+    font-weight: 650;
+    color: var(--salary-ink);
+    font-size: 0.82rem;
+    letter-spacing: -0.015em;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+  .salary-unit {
+    font-weight: 500;
+    font-size: 0.72rem;
+    opacity: 0.78;
+    margin-left: 1px;
+  }
+  .cell-contract {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 450;
+    color: var(--mute);
+    margin-top: 2px;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
-  /* Table Cell Layouts */
-  .row-org-line {
+  /* Col 2: Organisation & Role */
+  .role-cell-flex {
     display: flex;
-    align-items: baseline;
-    gap: 6px;
-    line-height: 1.25;
-    white-space: normal;
+    align-items: flex-start;
+    gap: 8px;
   }
-
   .save-toggle {
     background: transparent;
     border: none;
-    font-size: 0.95rem;
-    line-height: 1;
+    width: 18px;
+    height: 18px;
+    margin-top: 1px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     color: var(--star-unsaved);
     cursor: pointer;
-    padding: 2px 4px;
-    border-radius: var(--btn-radius);
-    transition: transform 0.14s ease, color 0.14s ease;
+    border-radius: 4px;
     flex-shrink: 0;
+    transition: color 0.14s ease, transform 0.14s var(--ease);
+  }
+  .save-toggle svg {
+    width: 14px;
+    height: 14px;
   }
   .save-toggle:hover {
-    transform: scale(1.2);
     color: var(--star-saved);
+    transform: scale(1.15);
   }
   .save-toggle.saved {
     color: var(--star-saved);
   }
 
+  .role-stack {
+    min-width: 0;
+    flex: 1;
+  }
+  .row-org-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    line-height: 1.3;
+  }
   .row-org {
     font-weight: 600;
     color: var(--ink);
-    font-size: 0.83rem;
-    line-height: 1.25;
-    word-break: break-word;
-    text-transform: none;
+    font-size: 0.82rem;
+    letter-spacing: -0.005em;
   }
-
-  /* Multi-line readable title without rigid untooltipped truncation */
   .row-title {
     display: block;
-    font-size: 0.74rem;
-    color: var(--mute);
-    margin-top: 3px;
-    margin-left: 20px;
-    white-space: normal;
-    line-height: 1.3;
-    word-break: break-word;
-    max-width: 100%;
-    text-transform: none;
+    font-size: 0.75rem;
+    color: var(--ink-secondary);
+    margin-top: 2px;
+    line-height: 1.35;
   }
-
-  .row-badge-wrap {
+  .row-meta-line {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    gap: 5px;
-    margin-top: 3px;
-    margin-left: 20px;
+    flex-wrap: wrap;
+    gap: 4px 5px;
+    margin-top: 4px;
+    font-size: 0.68rem;
+    color: var(--mute);
+    line-height: 1.3;
+    word-break: normal;
+  }
+  .row-meta-line span {
+    white-space: nowrap;
+  }
+  .meta-star-pill {
+    font-size: 0.63rem;
+    font-weight: 600;
+    color: var(--sector-policy);
+    background: #edf1f7;
+    padding: 0 5px;
+    border-radius: 3px;
+    line-height: 1.45;
+  }
+  .sector-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
   }
 
+  /* Col 3: Location */
+  .loc-area {
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.28;
+    white-space: normal;
+    word-break: normal;
+  }
   .cell-postcode {
     display: block;
     font-size: 0.69rem;
     color: var(--mute);
     margin-top: 2px;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.03em;
   }
 
+  /* Col 4: Commute */
   .dist-miles {
+    display: block;
     font-weight: 600;
     color: var(--ink);
-    font-size: 0.82rem;
+    font-size: 0.80rem;
+    line-height: 1.3;
+    white-space: nowrap;
   }
   .dist-time {
     display: block;
     font-size: 0.69rem;
     color: var(--mute);
     margin-top: 2px;
+    white-space: nowrap;
   }
 
-  .cell-salary {
-    font-weight: 700;
-    color: var(--salary-ink);
-    font-size: 0.82rem;
-    white-space: normal; /* Allow wrapping */
-    line-height: 1.25;
-    word-break: break-word;
+  /* Col 5: Minimal Ghost Icon Actions */
+  .cell-action {
+    vertical-align: middle;
   }
-  .salary-badge-front {
-    display: inline-block;
-    font-weight: 700;
-    color: var(--salary-ink);
-    font-size: 0.82rem;
-    line-height: 1.25;
-  }
-  .cell-contract {
-    display: block;
-    font-size: 0.67rem;
-    font-weight: 500;
-    color: var(--mute);
-    margin-top: 2px;
-  }
-
   .cell-action-group {
     display: flex;
     align-items: center;
     justify-content: flex-end;
     gap: 4px;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
   }
-
-  .btn-table-action {
-    background: var(--paper);
-    border: 1px solid var(--hairline);
-    color: var(--ink-secondary);
-    padding: 3px 6px;
-    font-size: 0.65rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    text-transform: none;
-    cursor: pointer;
-    border-radius: var(--btn-radius);
-    transition: var(--btn-transition);
-  }
-  .btn-table-action:hover {
-    border-color: var(--ink);
-    color: #ffffff;
-    background: var(--ink);
-  }
-
-  .apply-link {
-    display: inline-block;
-    padding: 3px 6px;
-    font-size: 0.65rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    text-transform: none;
-    color: var(--ink);
+  .row-icon-btn {
+    width: 27px;
+    height: 27px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    color: var(--mute-light);
     text-decoration: none;
-    border: 1px solid var(--hairline-strong);
-    border-radius: var(--btn-radius);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.13s var(--ease);
+  }
+  .row-icon-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+  tbody tr:hover .row-icon-btn,
+  tbody tr.active .row-icon-btn {
+    color: var(--ink-secondary);
+    border-color: var(--hairline);
     background: var(--paper);
-    transition: var(--btn-transition);
   }
-  .apply-link:hover {
-    background: var(--ink);
-    color: #ffffff;
-    border-color: var(--ink);
+  .row-icon-btn:hover {
+    background: var(--ink) !important;
+    border-color: var(--ink) !important;
+    color: #ffffff !important;
   }
-
-  /* Container query for narrow table pane */
-  @container (max-width: 620px) {
-    .cell-contract { display: none; }
-    .cell-postcode { display: none; }
-    .row-title { max-width: 190px; }
-    .btn-table-action.hide-compact { display: none; }
+  .row-icon-btn.apply-link:hover {
+    background: var(--accent-home) !important;
+    border-color: var(--accent-home) !important;
+    color: #ffffff !important;
   }
 
-  /* RIGHT: MAP & SUMMARY COLUMN */
+  /* Mobile Ledger Column Adaptation */
+  @media (max-width: 1023px) {
+    thead th:first-child, tbody td:first-child { padding-left: 12px; padding-right: 6px; }
+    thead th:last-child, tbody td:last-child { padding-right: 12px; }
+    td, tbody th { padding: 11px 6px; }
+    .col-loc, .col-actions { display: none; }
+    .col-salary { width: 32% !important; }
+    .col-role { width: 47% !important; }
+    .col-dist { width: 21% !important; text-align: right !important; padding-right: 12px !important; }
+    .cell-dist { text-align: right; padding-right: 12px !important; }
+    .salary-badge-front { font-size: 0.76rem; }
+    .row-org { font-size: 0.79rem; }
+    .row-title { font-size: 0.72rem; }
+    .role-cell-flex { gap: 5px; }
+    .meta-sep { display: none; }
+    .row-meta-line { gap: 2px 7px; }
+  }
+
+  /* ------------------------------------------------------------------
+     RIGHT PANE: EDITORIAL MAP & FOCUS CARD
+     ------------------------------------------------------------------ */
   .map-column {
     display: flex;
     flex-direction: column;
@@ -744,22 +1045,28 @@
   }
 
   .map-pane {
-    height: 48%;
-    min-height: 220px;
+    height: 34%;
+    min-height: 185px;
+    max-height: 285px;
     position: relative;
-    border-bottom: 1px solid var(--hairline-strong);
-    background: #e9e7e1;
+    border-bottom: 1px solid var(--hairline);
+    background: #eceae4;
+    flex-shrink: 0;
   }
   #london-map {
     width: 100%;
     height: 100%;
   }
+  /* Warm paper harmony on Esri Light Gray basemap */
+  .leaflet-tile-pane {
+    filter: sepia(0.08) contrast(1.02) brightness(1.01);
+  }
 
   .map-overlay-bar {
     position: absolute;
-    top: 10px;
-    left: 50px;
-    right: 10px;
+    top: 12px;
+    left: 12px;
+    right: 12px;
     z-index: 500;
     display: flex;
     justify-content: space-between;
@@ -770,193 +1077,405 @@
 
   .map-badge {
     pointer-events: auto;
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-    border: 1px solid var(--hairline-strong);
-    padding: 4px 10px;
-    font-size: 0.71rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    max-width: calc(100% - 136px);
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--hairline-med);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-sm);
+    padding: 5px 10px;
+    font-size: 0.72rem;
     font-variant-numeric: tabular-nums;
     color: var(--ink);
-    max-width: 78%;
+  }
+  .badge-home-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent-home);
+    flex-shrink: 0;
+  }
+  .badge-org-name {
+    font-weight: 600;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+    min-width: 0;
+  }
+  .badge-metric {
+    color: var(--mute);
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-weight: 500;
   }
 
   .map-actions {
     display: flex;
     gap: 5px;
     pointer-events: auto;
+    flex-shrink: 0;
   }
 
   .map-tool-btn {
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-    border: 1px solid var(--hairline-strong);
-    padding: 4px 8px;
-    font-size: 0.67rem;
+    height: 28px;
+    padding: 0 10px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--hairline-med);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-sm);
+    font-family: inherit;
+    font-size: 0.69rem;
     font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
     color: var(--ink);
     cursor: pointer;
-    transition: all 0.14s ease;
+    white-space: nowrap;
+    transition: all 0.14s var(--ease);
   }
   .map-tool-btn:hover {
     background: var(--ink);
-    color: var(--paper);
+    border-color: var(--ink);
+    color: #ffffff;
   }
 
-  /* FOCUSED ROLE SUMMARY CARD BELOW MAP */
+  /* Custom Leaflet Controls & Tooltips */
+  .leaflet-bar {
+    border: 1px solid var(--hairline-med) !important;
+    border-radius: var(--radius-sm) !important;
+    box-shadow: var(--shadow-sm) !important;
+    overflow: hidden;
+  }
+  .leaflet-bar a {
+    width: 28px !important;
+    height: 28px !important;
+    line-height: 26px !important;
+    color: var(--ink) !important;
+    background: rgba(255, 255, 255, 0.95) !important;
+    border-bottom-color: var(--hairline) !important;
+    font-size: 14px !important;
+  }
+  .leaflet-bar a:hover {
+    background: var(--paper-hover) !important;
+  }
+  .leaflet-control-attribution {
+    background: rgba(250, 249, 246, 0.88) !important;
+    color: var(--mute) !important;
+    font-size: 0.62rem !important;
+    font-family: var(--sans) !important;
+    padding: 2px 7px !important;
+    border-top-right-radius: 4px;
+  }
+  .leaflet-control-attribution a {
+    color: var(--ink-secondary) !important;
+    text-decoration: none;
+  }
+  .leaflet-tooltip {
+    background: var(--paper) !important;
+    border: 1px solid var(--hairline-med) !important;
+    border-radius: var(--radius-sm) !important;
+    box-shadow: var(--shadow-md) !important;
+    padding: 6px 10px !important;
+    font-family: var(--sans) !important;
+    font-size: 0.72rem !important;
+    color: var(--ink) !important;
+  }
+
+  /* FOCUSED ROLE SUMMARY CARD */
   .focus-card {
     flex: 1;
     min-height: 0;
-    padding: 16px 20px;
+    padding: 15px 24px 12px;
     background: var(--paper);
     overflow-y: auto;
+    display: flex;
+    flex-direction: column;
   }
 
-  .focus-top {
+  .focus-footer {
+    flex-shrink: 0;
+    padding: 11px 24px 13px;
+    background: var(--paper);
+    border-top: 1px solid var(--hairline);
+  }
+
+  .focus-kicker-row {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
-    gap: 14px;
-    margin-bottom: 8px;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 6px;
+  }
+  .focus-kicker {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 0.71rem;
+    font-weight: 500;
+    color: var(--mute);
+  }
+  .focus-save-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 26px;
+    padding: 0 9px;
+    font-family: inherit;
+    font-size: 0.71rem;
+    font-weight: 500;
+    color: var(--mute);
+    background: var(--paper-subtle);
+    border: 1px solid var(--hairline-med);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: all 0.14s ease;
+  }
+  .focus-save-btn svg { width: 13px; height: 13px; }
+  .focus-save-btn:hover {
+    color: var(--ink);
+    border-color: var(--hairline-strong);
+  }
+  .focus-save-btn.saved {
+    color: var(--star-saved);
+    background: #fef8ee;
+    border-color: #e8cfa0;
+    font-weight: 600;
   }
 
-  .focus-kicker {
-    font-size: 0.70rem;
+  .focus-title {
+    font-family: var(--serif);
+    font-size: 1.40rem;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .focus-org {
+    font-size: 0.81rem;
+    font-weight: 500;
+    color: var(--ink-secondary);
+    margin-top: 2px;
+  }
+
+  /* Cohesive 3-Column Metrics Bar */
+  .focus-metrics {
+    display: grid;
+    grid-template-columns: 1.55fr 0.85fr 0.78fr;
+    gap: 12px;
+    background: var(--paper-subtle);
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-md);
+    padding: 9px 13px;
+    margin: 10px 0 8px;
+  }
+  .metric-cell {
+    min-width: 0;
+  }
+  .metric-cell + .metric-cell {
+    border-left: 1px solid var(--hairline);
+    padding-left: 12px;
+  }
+  .metric-label {
+    font-size: 0.62rem;
     font-weight: 600;
     letter-spacing: 0.07em;
     text-transform: uppercase;
     color: var(--mute);
     margin-bottom: 2px;
   }
-
-  .focus-title {
-    font-family: var(--serif);
-    font-size: 1.25rem;
-    font-weight: 600;
-    line-height: 1.2;
+  .metric-value {
+    font-size: 0.83rem;
+    font-weight: 650;
     color: var(--ink);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.25;
   }
-
-  .focus-salary {
-    font-size: 0.82rem;
-    font-weight: 600;
+  .metric-value.salary {
     color: var(--salary-ink);
-    background: var(--salary-bg);
-    border: 1px solid var(--salary-border);
-    padding: 3px 8px;
-    white-space: nowrap;
-    border-radius: 2px;
+  }
+  .metric-sub {
+    font-size: 0.68rem;
+    color: var(--mute);
+    margin-top: 1px;
+    line-height: 1.25;
   }
 
+  /* Compact Transit Line */
   .focus-route {
-    font-size: 0.75rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 0.74rem;
     color: var(--ink-secondary);
-    background: var(--paper-subtle);
-    border: 1px solid var(--hairline);
-    padding: 6px 10px;
-    margin: 8px 0 10px 0;
-    line-height: 1.4;
+    padding: 6px 0 8px;
+    border-bottom: 1px solid var(--hairline);
+    margin-bottom: 9px;
+    line-height: 1.42;
   }
-  .focus-route strong {
+  .focus-route-text {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    min-width: 0;
+  }
+  .focus-route-text svg {
+    width: 14px;
+    height: 14px;
+    color: var(--accent-home);
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .route-maps-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 0.71rem;
+    font-weight: 600;
+    color: var(--mute);
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: all 0.13s ease;
+  }
+  .route-maps-link:hover {
     color: var(--ink);
+    background: var(--paper-hover);
   }
 
   .focus-summary {
-    font-size: 0.81rem;
-    color: var(--ink);
-    line-height: 1.5;
-    margin-bottom: 10px;
+    font-size: 0.79rem;
+    color: var(--ink-secondary);
+    line-height: 1.52;
+    margin-bottom: 9px;
   }
 
   .focus-fit {
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     color: var(--ink-secondary);
     background: var(--paper-warm);
-    border-left: 3px solid var(--accent-home);
-    padding: 6px 10px;
-    margin-bottom: 12px;
+    border-left: 2.5px solid var(--accent-home);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    padding: 8px 12px;
+    margin-bottom: 4px;
     line-height: 1.45;
   }
-  .focus-fit strong {
+  .focus-fit-label {
+    display: block;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
     color: var(--accent-home);
+    margin-bottom: 3px;
   }
 
+  /* Clean Single-Row Action Bar */
   .focus-actions {
     display: flex;
-    gap: 8px;
     align-items: center;
+    gap: 7px;
     flex-wrap: wrap;
-    margin-top: 6px;
+    margin-top: auto;
+    padding-top: 2px;
   }
 
-  /* Tier 1: Primary Action */
   .btn-primary, .btn-modal-action.primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 33px;
+    padding: 0 13px;
     background: var(--ink);
     color: #ffffff;
     border: 1px solid var(--ink);
-    padding: 6px 14px;
+    border-radius: var(--radius-sm);
+    font-family: inherit;
     font-size: 0.74rem;
     font-weight: 600;
-    letter-spacing: 0.03em;
     text-decoration: none;
-    border-radius: var(--btn-radius);
     cursor: pointer;
-    transition: var(--btn-transition);
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
+    white-space: nowrap;
+    transition: all 0.14s var(--ease);
   }
   .btn-primary:hover, .btn-modal-action.primary:hover {
-    background: #2a2926;
-    border-color: #2a2926;
+    background: #2c2b28;
+    border-color: #2c2b28;
     color: #ffffff;
   }
   .btn-primary:active, .btn-modal-action.primary:active {
     transform: translateY(1px);
   }
 
-  /* Tier 2: Secondary Action */
-  .btn-secondary, .btn-modal-action, .btn-export {
-    background: var(--paper);
-    color: var(--ink);
-    border: 1px solid var(--hairline-strong);
-    padding: 6px 12px;
-    font-size: 0.73rem;
-    font-weight: 600;
-    letter-spacing: 0.03em;
-    text-decoration: none;
-    border-radius: var(--btn-radius);
-    cursor: pointer;
-    transition: var(--btn-transition);
+  .btn-secondary, .btn-modal-action {
     display: inline-flex;
     align-items: center;
-    gap: 5px;
+    gap: 6px;
+    height: 33px;
+    padding: 0 12px;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--hairline-med);
+    border-radius: var(--radius-sm);
+    font-family: inherit;
+    font-size: 0.74rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.14s var(--ease);
   }
-  .btn-secondary:hover, .btn-modal-action:hover, .btn-export:hover {
+  .btn-secondary:hover, .btn-modal-action:hover {
     background: var(--paper-hover);
-    border-color: var(--ink);
+    border-color: var(--hairline-strong);
     color: var(--ink);
   }
-  .btn-secondary:active, .btn-modal-action:active, .btn-export:active {
+  .btn-secondary:active, .btn-modal-action:active {
     transform: translateY(1px);
   }
 
-  /* Tier 3: Accent / Highlight */
-  .btn-secondary.highlight, .btn-export.accent, .btn-modal-action.portal {
-    background: var(--paper-warm);
-    border-color: var(--accent-home);
+  .btn-portal-cta, .btn-modal-action.portal {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 33px;
+    padding: 0 12px;
+    background: var(--accent-soft);
     color: var(--accent-home);
+    border: 1px solid rgba(139, 38, 39, 0.28);
+    border-radius: var(--radius-sm);
+    font-family: inherit;
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+    margin-left: auto;
+    transition: all 0.14s var(--ease);
   }
-  .btn-secondary.highlight:hover, .btn-export.accent:hover, .btn-modal-action.portal:hover {
+  .btn-portal-cta:hover, .btn-modal-action.portal:hover {
     background: var(--accent-home);
-    color: #ffffff;
     border-color: var(--accent-home);
+    color: #ffffff;
+  }
+  .btn-modal-action.portal {
+    margin-left: 0;
+  }
+
+  .btn-primary svg, .btn-secondary svg, .btn-portal-cta svg, .btn-modal-action svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
   }
 
   /* ------------------------------------------------------------------
@@ -965,14 +1484,14 @@
   .app-modal-backdrop {
     position: fixed;
     inset: 0;
-    background: rgba(18, 18, 17, 0.75);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
+    background: rgba(20, 19, 17, 0.56);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
     z-index: 2000;
     display: none;
     align-items: center;
     justify-content: center;
-    padding: 16px;
+    padding: 20px;
     opacity: 0;
     transition: opacity 0.18s ease;
   }
@@ -982,19 +1501,20 @@
   }
 
   .app-modal-window {
-    background: #ffffff;
-    width: min(880px, 96vw);
-    height: min(88vh, 880px);
+    background: var(--paper);
+    width: min(860px, 96vw);
+    height: min(88vh, 860px);
     display: flex;
     flex-direction: column;
-    border: 1px solid var(--hairline-strong);
-    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+    border: 1px solid var(--hairline-med);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
     position: relative;
     overflow: hidden;
   }
 
   .app-modal-header {
-    padding: 16px 20px 14px;
+    padding: 18px 24px 14px;
     border-bottom: 1px solid var(--hairline);
     display: flex;
     justify-content: space-between;
@@ -1010,98 +1530,128 @@
   }
 
   .app-modal-kicker {
-    font-size: 0.71rem;
+    font-size: 0.69rem;
     font-weight: 600;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--mute);
-    margin-bottom: 2px;
+    margin-bottom: 3px;
   }
 
   .app-modal-title {
     font-family: var(--serif);
-    font-size: 1.35rem;
+    font-size: 1.48rem;
     font-weight: 600;
-    line-height: 1.25;
+    line-height: 1.2;
     color: var(--ink);
   }
 
   .app-modal-meta {
-    font-size: 0.76rem;
+    font-size: 0.75rem;
     color: var(--ink-secondary);
-    margin-top: 4px;
+    margin-top: 7px;
     display: flex;
-    gap: 12px;
+    align-items: center;
+    gap: 8px;
     flex-wrap: wrap;
+  }
+  .modal-salary-pill {
+    display: inline-flex;
+    align-items: center;
+    background: var(--salary-bg);
+    color: var(--salary-ink);
+    border: 1px solid var(--salary-border);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.73rem;
   }
 
   .app-modal-close {
-    background: transparent;
-    border: 1px solid var(--hairline);
+    background: var(--paper-subtle);
+    border: 1px solid var(--hairline-med);
+    border-radius: var(--radius-sm);
     width: 32px;
     height: 32px;
     display: flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    font-size: 1.1rem;
-    color: var(--ink);
+    font-size: 1.15rem;
+    color: var(--ink-secondary);
     transition: all 0.14s ease;
     flex-shrink: 0;
   }
   .app-modal-close:hover {
     background: var(--ink);
+    border-color: var(--ink);
     color: #ffffff;
   }
 
   .app-modal-tabs {
     display: flex;
-    background: var(--paper-warm);
+    background: var(--paper-subtle);
     border-bottom: 1px solid var(--hairline);
-    padding: 0 20px;
-    gap: 6px;
+    padding: 0 24px;
+    gap: 4px;
     flex-shrink: 0;
   }
 
   .app-tab-btn {
-    padding: 10px 16px;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    font-family: inherit;
     font-size: 0.76rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
+    font-weight: 500;
     color: var(--mute);
     background: transparent;
     border: none;
-    border-bottom: 2px solid transparent;
     cursor: pointer;
-    transition: all 0.14s ease;
+    transition: color 0.14s ease;
   }
-  .app-tab-btn:hover {
-    color: var(--ink);
+  .app-tab-btn svg {
+    width: 14px;
+    height: 14px;
+    opacity: 0.75;
   }
+  .app-tab-btn:hover { color: var(--ink); }
   .app-tab-btn.active {
     color: var(--ink);
-    border-bottom-color: var(--ink);
-    background: var(--paper);
+    font-weight: 600;
+  }
+  .app-tab-btn.active svg { opacity: 1; }
+  .app-tab-btn.active::after {
+    content: "";
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 0;
+    height: 2px;
+    background: var(--ink);
+    border-radius: 2px 2px 0 0;
   }
 
   .app-modal-body {
     flex: 1;
     overflow-y: auto;
-    padding: 24px;
-    background: var(--paper-subtle);
+    padding: 24px 28px;
+    background: var(--bg-canvas);
   }
 
   .letter-paper {
     background: #ffffff;
     border: 1px solid var(--hairline);
-    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
-    padding: 32px 36px;
-    max-width: 740px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    padding: 36px 44px;
+    max-width: 720px;
     margin: 0 auto;
     font-family: var(--serif);
-    font-size: 1.05rem;
-    line-height: 1.7;
+    font-size: 1.07rem;
+    line-height: 1.72;
     color: var(--ink);
     white-space: pre-wrap;
   }
@@ -1109,9 +1659,10 @@
   .email-paper {
     background: #ffffff;
     border: 1px solid var(--hairline);
-    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
-    padding: 24px 28px;
-    max-width: 740px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    padding: 22px 26px;
+    max-width: 720px;
     margin: 0 auto;
   }
 
@@ -1120,40 +1671,106 @@
     gap: 12px;
     padding: 8px 0;
     border-bottom: 1px solid var(--hairline);
-    font-size: 0.83rem;
+    font-size: 0.82rem;
     align-items: baseline;
   }
-
   .email-field-label {
     font-weight: 600;
+    font-size: 0.71rem;
     text-transform: uppercase;
     letter-spacing: 0.06em;
     color: var(--mute);
-    width: 65px;
+    width: 62px;
     flex-shrink: 0;
   }
-
   .email-field-val {
     flex: 1;
-    font-family: var(--sans);
     color: var(--ink);
-    word-break: break-all;
+    word-break: break-word;
   }
-
   .email-body-text {
     margin-top: 16px;
     font-family: var(--sans);
-    font-size: 0.88rem;
-    line-height: 1.65;
+    font-size: 0.85rem;
+    line-height: 1.68;
     color: var(--ink);
     white-space: pre-wrap;
     background: var(--paper-subtle);
-    padding: 16px;
+    padding: 18px 20px;
     border: 1px solid var(--hairline);
+    border-radius: var(--radius-sm);
+  }
+
+  .email-notice {
+    max-width: 720px;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: var(--paper-warm);
+    border: 1px solid var(--hairline);
+    border-left: 2.5px solid var(--accent-home);
+    padding: 11px 14px;
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    font-size: 0.77rem;
+    line-height: 1.48;
+    color: var(--ink-secondary);
+  }
+  .email-notice svg {
+    width: 16px;
+    height: 16px;
+    color: var(--accent-home);
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .star-container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .star-card {
+    background: #ffffff;
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-xs);
+    padding: 18px 22px;
+    margin-bottom: 14px;
+  }
+  .star-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  .star-card-title-wrap {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .star-num {
+    font-size: 0.70rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--mute);
+  }
+  .star-card-title {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .star-body-text {
+    font-size: 0.85rem;
+    line-height: 1.66;
+    color: var(--ink-secondary);
+    white-space: pre-wrap;
   }
 
   .app-modal-footer {
-    padding: 12px 20px;
+    padding: 12px 24px;
     background: var(--paper);
     border-top: 1px solid var(--hairline);
     display: flex;
@@ -1163,77 +1780,26 @@
     flex-wrap: wrap;
     flex-shrink: 0;
   }
-
   .modal-actions-left {
     display: flex;
     gap: 8px;
     flex-wrap: wrap;
   }
-
   .modal-nav-right {
     display: flex;
     align-items: center;
     gap: 8px;
   }
-
-  .btn-modal-action {
-    background: var(--paper);
-    border: 1px solid var(--hairline-strong);
-    color: var(--ink);
-    padding: 6px 12px;
+  .modal-counter {
     font-size: 0.74rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    cursor: pointer;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    border-radius: 2px;
-    transition: all 0.14s ease;
-  }
-  .btn-modal-action:hover {
-    background: var(--ink);
-    color: #ffffff;
-    border-color: var(--ink);
-  }
-  .btn-modal-action.primary {
-    background: var(--ink);
-    color: #ffffff;
-    border-color: var(--ink);
-  }
-  .btn-modal-action.primary:hover {
-    background: #3c3a36;
-  }
-  .btn-modal-action.portal {
-    background: #8c7355;
-    color: #ffffff;
-    border-color: #8c7355;
-  }
-  .btn-modal-action.portal:hover {
-    background: #6f5940;
-    border-color: #6f5940;
-  }
-  .email-notice {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    background: #fbf9f4;
-    border: 1px solid #e5dfd5;
-    border-left: 3px solid #8c7355;
-    padding: 10px 14px;
-    border-radius: 2px;
-    font-size: 0.78rem;
-    line-height: 1.45;
-    color: #4a453e;
-    margin-bottom: 16px;
+    color: var(--mute);
+    font-variant-numeric: tabular-nums;
+    min-width: 44px;
+    text-align: center;
   }
 
   @media (max-width: 768px) {
-    /* Full viewport reading sheet */
-    .app-modal-backdrop {
-      padding: 0;
-    }
+    .app-modal-backdrop { padding: 0; }
     .app-modal-window {
       width: 100vw;
       height: 100dvh;
@@ -1241,84 +1807,32 @@
       border: none;
       border-radius: 0;
     }
-
-    /* Compact editorial header: 55px */
-    .app-modal-header {
-      padding: 8px 12px 6px;
-      gap: 8px;
-    }
-    .app-modal-kicker {
-      font-size: 0.65rem;
-      margin-bottom: 2px;
-    }
-    .app-modal-title {
-      font-size: 1.05rem;
-      line-height: 1.25;
-    }
-    .app-modal-meta {
-      font-size: 0.70rem;
-      gap: 6px;
-      margin-top: 2px;
-    }
-    .app-modal-close {
-      width: 28px;
-      height: 28px;
-      font-size: 1rem;
-    }
-
-    /* Single-line horizontally scrollable tab chips: 34px */
+    .app-modal-header { padding: 12px 14px 10px; }
+    .app-modal-title { font-size: 1.18rem; }
     .app-modal-tabs {
       overflow-x: auto;
       flex-wrap: nowrap;
-      -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
       padding: 0 10px;
-      gap: 4px;
     }
-    .app-modal-tabs::-webkit-scrollbar {
-      display: none;
-    }
-    .app-tab-btn {
-      white-space: nowrap;
-      flex-shrink: 0;
-      padding: 7px 11px;
-      font-size: 0.70rem;
-    }
-
-    /* Expanded reading area */
-    .app-modal-body {
-      padding: 8px 6px;
-    }
-    .letter-paper {
-      padding: 14px 12px;
-      max-width: 100%;
-      font-size: 0.90rem;
-      line-height: 1.55;
-    }
-    .email-paper {
-      padding: 12px 10px;
-      max-width: 100%;
-    }
-
-    /* Compact footer: 50px */
-    .app-modal-footer {
-      padding: 8px 10px;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .btn-modal-action {
-      padding: 5px 8px;
-      font-size: 0.70rem;
-    }
+    .app-modal-tabs::-webkit-scrollbar { display: none; }
+    .app-tab-btn { white-space: nowrap; flex-shrink: 0; padding: 9px 11px; font-size: 0.73rem; }
+    .app-modal-body { padding: 12px 10px; }
+    .letter-paper { padding: 18px 16px; font-size: 0.96rem; line-height: 1.6; }
+    .email-paper { padding: 14px 14px; }
+    .app-modal-footer { padding: 10px 14px; gap: 8px; }
+    .btn-modal-action { height: 30px; padding: 0 10px; font-size: 0.71rem; }
   }
 
-  /* Mobile Bottom Drawer */
+  /* ------------------------------------------------------------------
+     5. MOBILE INTERACTIVE BOTTOM DRAWER
+     ------------------------------------------------------------------ */
   .job-drawer-backdrop {
     position: fixed;
     inset: 0;
-    background: rgba(20, 20, 19, 0.45);
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
+    background: rgba(20, 19, 17, 0.45);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
     z-index: 1500;
     display: none;
     opacity: 0;
@@ -1329,119 +1843,113 @@
     display: flex;
     opacity: 1;
   }
-
   .job-drawer-sheet {
     width: 100%;
-    max-height: 84vh;
+    max-height: 86vh;
     background: var(--paper);
-    border-top-left-radius: 12px;
-    border-top-right-radius: 12px;
-    border-top: 1px solid var(--hairline-strong);
-    box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.28);
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-top: 1px solid var(--hairline-med);
+    box-shadow: 0 -10px 36px rgba(0, 0, 0, 0.22);
     display: flex;
     flex-direction: column;
     transform: translateY(100%);
-    transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 0.24s var(--ease);
   }
   .job-drawer-backdrop.open .job-drawer-sheet {
     transform: translateY(0);
   }
-
   .drawer-handle {
     width: 36px;
     height: 4px;
-    background: var(--hairline-strong);
-    border-radius: 2px;
-    margin: 8px auto 4px;
+    background: var(--hairline-med);
+    border-radius: 99px;
+    margin: 9px auto 4px;
   }
   .drawer-header {
-    padding: 8px 16px 10px;
+    padding: 8px 18px 12px;
     border-bottom: 1px solid var(--hairline);
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
     gap: 12px;
   }
-  .drawer-title-group {
-    flex: 1;
-    min-width: 0;
-  }
-  .drawer-kicker {
-    font-size: 0.68rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    color: var(--mute);
-  }
+  .drawer-title-group { flex: 1; min-width: 0; }
+  .drawer-kicker { font-size: 0.70rem; font-weight: 500; color: var(--mute); }
   .drawer-title {
     font-family: var(--serif);
-    font-size: 1.18rem;
+    font-size: 1.32rem;
     font-weight: 600;
     color: var(--ink);
-    line-height: 1.25;
-  }
-  .drawer-meta {
-    font-size: 0.72rem;
-    color: var(--ink-secondary);
+    line-height: 1.2;
     margin-top: 2px;
   }
+  .drawer-meta {
+    font-size: 0.74rem;
+    color: var(--ink-secondary);
+    margin-top: 4px;
+  }
   .drawer-close {
-    background: transparent;
-    border: 1px solid var(--hairline);
-    width: 28px;
-    height: 28px;
-    border-radius: var(--btn-radius);
+    background: var(--paper-subtle);
+    border: 1px solid var(--hairline-med);
+    width: 30px;
+    height: 30px;
+    border-radius: var(--radius-sm);
     font-size: 1.1rem;
+    color: var(--ink-secondary);
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-shrink: 0;
   }
   .drawer-body {
     flex: 1;
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
-    padding: 14px 16px;
+    padding: 14px 18px;
+  }
+  .drawer-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
   }
   .drawer-footer {
-    padding: 10px 16px;
+    padding: 11px 16px;
     border-top: 1px solid var(--hairline);
     display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-    background: var(--paper-warm);
+    gap: 7px;
+    flex-wrap: nowrap;
+    align-items: center;
+    background: var(--paper-subtle);
+  }
+  .drawer-footer .btn-primary,
+  .drawer-footer .btn-secondary,
+  .drawer-footer .btn-portal-cta {
+    height: 32px;
+    padding: 0 10px;
+    font-size: 0.72rem;
   }
 
-  /* Leaflet Map Attribution Editorial Styling */
-  .leaflet-control-attribution {
-    background: rgba(247, 246, 242, 0.88) !important;
-    color: var(--mute) !important;
-    font-size: 0.65rem !important;
-    font-family: var(--sans) !important;
-    padding: 2px 6px !important;
-    border-top-right-radius: 2px;
-  }
-  .leaflet-control-attribution a {
-    color: var(--ink) !important;
-    text-decoration: underline;
-  }
-
-  /* TOAST NOTIFICATION */
+  /* ------------------------------------------------------------------
+     6. TOAST & UTILITIES
+     ------------------------------------------------------------------ */
   .toast {
     position: fixed;
     bottom: 24px;
     left: 50%;
-    transform: translateX(-50%) translateY(20px);
+    transform: translateX(-50%) translateY(16px);
     background: var(--ink);
-    color: var(--paper);
-    padding: 8px 18px;
+    color: #ffffff;
+    padding: 9px 18px;
     font-size: 0.76rem;
     font-weight: 500;
-    letter-spacing: 0.04em;
-    border-radius: 2px;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+    border-radius: 99px;
+    box-shadow: var(--shadow-md);
     opacity: 0;
     pointer-events: none;
-    transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: all 0.22s var(--ease);
     z-index: 3000;
   }
   .toast.show {
@@ -1449,7 +1957,6 @@
     transform: translateX(-50%) translateY(0);
   }
 
-  /* UTILITIES */
   .sr-only {
     position: absolute;
     width: 1px;
@@ -1467,34 +1974,75 @@
 <body>
 
 <div class="shell">
-  <!-- 1. MINIMAL MASTHEAD -->
+  <!-- 1. EDITORIAL MASTHEAD -->
   <header class="site-head">
     <h1 class="sr-only">Gurmeet Kaur — London Opportunities Directory</h1>
     <div class="brand-group">
       <a class="wordmark" href="https://gurmeetkaur.netlify.app" target="_blank" rel="noopener" title="View Gurmeet Kaur Portfolio">Gurmeet Kaur</a>
-      <span class="head-caption">London Opportunities &amp; Application Dossier</span>
+      <span class="brand-divider" aria-hidden="true"></span>
+      <span class="head-caption">London Opportunities &amp; Application Dossier &middot; SW6</span>
     </div>
 
     <div class="head-right">
-      <nav class="boards-strip" aria-label="Live UK Vacancy Boards">
-        <span>Live Search Feeds:</span>
-        <a href="https://www.artsjobs.org.uk/jobs/search" target="_blank" rel="noopener">ArtsJobs</a>
-        <a href="https://www.museumsassociation.org/careers/find-a-job/" target="_blank" rel="noopener">Museums Assoc.</a>
-        <a href="https://www.nationalmuseums.org.uk/jobs/" target="_blank" rel="noopener">NMDC Jobs</a>
-        <a href="https://teaching-vacancies.service.gov.uk/jobs?location=SW6+2ZH&amp;radius=5" target="_blank" rel="noopener">DfE SW6</a>
-        <a href="https://www.tes.com/jobs/browse/london" target="_blank" rel="noopener">TES London</a>
-      </nav>
+      <details class="feeds-dropdown desktop-only-util" id="feedsDropdown">
+        <summary class="head-util-btn" aria-label="Live UK Vacancy Boards">
+          Live Boards
+          <svg class="chevron-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+        </summary>
+        <nav class="feeds-menu" aria-label="Live UK Vacancy Boards">
+          <div class="feeds-menu-label">Verified UK Job Portals</div>
+          <a href="https://www.artsjobs.org.uk/jobs/search" target="_blank" rel="noopener">
+            <span class="feeds-item-main"><span class="feeds-item-title">ArtsJobs</span><span class="feeds-item-sub">Arts Council England directory</span></span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+          </a>
+          <a href="https://www.museumsassociation.org/careers/find-a-job/" target="_blank" rel="noopener">
+            <span class="feeds-item-main"><span class="feeds-item-title">Museums Assoc.</span><span class="feeds-item-sub">Curatorial &amp; collections roles</span></span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+          </a>
+          <a href="https://www.nationalmuseums.org.uk/jobs/" target="_blank" rel="noopener">
+            <span class="feeds-item-main"><span class="feeds-item-title">NMDC Jobs</span><span class="feeds-item-sub">National Museums Directors' Council</span></span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+          </a>
+          <a href="https://teaching-vacancies.service.gov.uk/jobs?location=SW6+2ZH&amp;radius=5" target="_blank" rel="noopener">
+            <span class="feeds-item-main"><span class="feeds-item-title">DfE SW6</span><span class="feeds-item-sub">Teaching roles within 5 mi of SW6</span></span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+          </a>
+          <a href="https://www.tes.com/jobs/browse/london" target="_blank" rel="noopener">
+            <span class="feeds-item-main"><span class="feeds-item-title">TES London</span><span class="feeds-item-sub">State &amp; independent schools</span></span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+          </a>
+        </nav>
+      </details>
+
+      <button type="button" class="head-util-btn desktop-only-util" onclick="exportShortlist()" title="Copy shortlisted opportunities to clipboard">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2H4a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 4 14h8a1.5 1.5 0 0 0 1.5-1.5V5.5L10 2z"/><path d="M10 2v3.5h3.5"/></svg>
+        Export Shortlist
+      </button>
+
+      <a class="head-util-btn desktop-only-util" href="gurmeet-london-application-pack.md" target="_blank" download title="Download full Markdown dossier of all 50 letters and emails">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v8M5 7.5l3 3 3-3M3 13h10"/></svg>
+        Markdown
+      </a>
+
+      <button type="button" class="mob-filter-btn" id="mobFilterToggle" onclick="toggleMobileFilters()" aria-expanded="false" aria-controls="toolbarControls">
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h12M4.5 8h7M6.5 12h3"/></svg>
+        Filter
+      </button>
+
+      <button type="button" class="head-dossier-btn" onclick="openAppModal(selectedJobId || 'mus-01', 'cover')" title="Browse all 50 draft cover letters, outreach emails, and Civil Service STAR responses">
+        Dossier <span class="head-pill-num">50</span>
+      </button>
     </div>
   </header>
 
-  <!-- 2. FILTER & SORT TOOLBAR -->
+  <!-- 2. SECTOR TABS & FILTER TOOLBAR -->
   <section class="toolbar" aria-label="Target Filters">
     <div class="cat-tabs" role="tablist">
       <button type="button" class="cat-btn active" data-cat="all" onclick="setCategory('all')" role="tab" aria-selected="true">
-        All Targets <span class="cat-count" id="count-all">50</span>
+        All <span class="cat-count" id="count-all">50</span>
       </button>
       <button type="button" class="cat-btn" data-cat="museum" onclick="setCategory('museum')" role="tab" aria-selected="false">
-        Curator &amp; Museum <span class="cat-count" id="count-museum">8</span>
+        Museums <span class="cat-count" id="count-museum">8</span>
       </button>
       <button type="button" class="cat-btn" data-cat="arts" onclick="setCategory('arts')" role="tab" aria-selected="false">
         Literature &amp; Arts <span class="cat-count" id="count-arts">8</span>
@@ -1503,52 +2051,60 @@
         Education &amp; Access <span class="cat-count" id="count-tutor">8</span>
       </button>
       <button type="button" class="cat-btn" data-cat="school" onclick="setCategory('school')" role="tab" aria-selected="false">
-        West London Schools <span class="cat-count" id="count-school">8</span>
+        Schools <span class="cat-count" id="count-school">8</span>
       </button>
       <button type="button" class="cat-btn" data-cat="policy" onclick="setCategory('policy')" role="tab" aria-selected="false">
-        Civil Service &amp; Policy <span class="cat-count" id="count-policy">9</span>
+        Civil Service <span class="cat-count" id="count-policy">9</span>
       </button>
       <button type="button" class="cat-btn" data-cat="uni" onclick="setCategory('uni')" role="tab" aria-selected="false">
-        Universities &amp; Research <span class="cat-count" id="count-uni">9</span>
+        Universities <span class="cat-count" id="count-uni">9</span>
       </button>
-      <button type="button" class="cat-btn" data-cat="saved" onclick="setCategory('saved')" role="tab" aria-selected="false">
-        ★ Shortlist <span class="cat-count" id="count-saved">0</span>
+      <button type="button" class="cat-btn shortlist-tab" data-cat="saved" onclick="setCategory('saved')" role="tab" aria-selected="false">
+        <span class="star-glyph" aria-hidden="true">&#9733;</span> Shortlist <span class="cat-count" id="count-saved">0</span>
       </button>
     </div>
 
-    <div class="toolbar-controls">
-      <div class="search-box">
-        <label for="searchInput" class="sr-only">Search roles, organisations, postcodes</label>
-        <input type="text" id="searchInput" class="search-input" placeholder="Search targets..." oninput="handleSearchInput()" autocomplete="off">
-        <button type="button" id="searchClearBtn" class="search-clear" onclick="clearSearch()" aria-label="Clear search">&times;</button>
+    <div class="toolbar-controls" id="toolbarControls">
+      <div class="controls-left">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="4.8"/><path d="M10.6 10.6L14 14"/></svg>
+          <label for="searchInput" class="sr-only">Search roles, organisations, postcodes</label>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search roles, institutions, areas..." oninput="handleSearchInput()" autocomplete="off">
+          <kbd class="search-kbd" id="searchKbd" aria-hidden="true">/</kbd>
+          <button type="button" id="searchClearBtn" class="search-clear" onclick="clearSearch()" aria-label="Clear search">&times;</button>
+        </div>
+
+        <div class="results-meta" id="resultsMeta">50 roles</div>
       </div>
 
-      <label for="distanceFilter" class="sr-only">Filter maximum distance from Imperial Wharf</label>
-      <select id="distanceFilter" class="control-select" onchange="renderAll(true)">
-        <option value="all">Distance: Any</option>
-        <option value="1.5">&le; 1.5 miles (Walking / Local SW6)</option>
-        <option value="3.0">&le; 3.0 miles (West London / Chelsea)</option>
-        <option value="5.0">&le; 5.0 miles (Greater West &amp; Central)</option>
-        <option value="8.0">&le; 8.0 miles (Greater London Network)</option>
-      </select>
+      <div class="controls-right">
+        <label for="distanceFilter" class="sr-only">Filter maximum distance from Imperial Wharf</label>
+        <div class="select-wrap">
+          <select id="distanceFilter" class="control-select" onchange="renderAll(true)">
+            <option value="all">Distance: Any</option>
+            <option value="1.5">&le; 1.5 mi &middot; Local SW6</option>
+            <option value="3.0">&le; 3.0 mi &middot; West London</option>
+            <option value="5.0">&le; 5.0 mi &middot; Central London</option>
+            <option value="8.0">&le; 8.0 mi &middot; Greater London</option>
+          </select>
+        </div>
 
-      <label for="sortSelect" class="sr-only">Sort directory by distance or remuneration</label>
-      <select id="sortSelect" class="control-select" onchange="handleSortChange()">
-        <option value="distance">Sort: Nearest to SW6 (&uarr;)</option>
-        <option value="distance-desc">Sort: Furthest from SW6 (&darr;)</option>
-        <option value="salary">Sort: Remuneration (High to Low &darr;)</option>
-        <option value="salary-asc">Sort: Remuneration (Low to High &uarr;)</option>
-      </select>
-
-      <button type="button" class="btn-export accent" onclick="openAppModal(selectedJobId || 'mus-01', 'cover')" title="Browse all 50 draft cover letters and outreach emails">Dossier (50)</button>
-      <button type="button" class="btn-export" onclick="exportShortlist()" title="Copy shortlisted opportunities to clipboard">Export Shortlist</button>
-      <a class="btn-export" href="gurmeet-london-application-pack.md" target="_blank" download title="Download full Markdown dossier of all 50 letters and emails">Download .md</a>
+        <label for="sortSelect" class="sr-only">Sort directory by distance or remuneration</label>
+        <div class="select-wrap">
+          <select id="sortSelect" class="control-select" onchange="handleSortChange()">
+            <option value="distance">Sort: Nearest to SW6</option>
+            <option value="distance-desc">Sort: Furthest from SW6</option>
+            <option value="salary">Sort: Highest Salary</option>
+            <option value="salary-asc">Sort: Lowest Salary</option>
+          </select>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- MOBILE VIEW TOGGLE (< 1024px) -->
   <nav class="mobile-view-toggle" aria-label="Mobile View Selector">
-    <button type="button" id="mobTabList" class="mob-tab-btn active" onclick="setMobileView('list')">Ledger (<span id="mobCount">50</span>)</button>
+    <button type="button" id="mobTabList" class="mob-tab-btn active" onclick="setMobileView('list')">Directory (<span id="mobCount">50</span>)</button>
     <button type="button" id="mobTabMap" class="mob-tab-btn" onclick="setMobileView('map')">Commute Map</button>
   </nav>
 
@@ -1557,14 +2113,14 @@
     <!-- LEFT: CLEAN TABULAR LEDGER -->
     <div tabindex="0" role="region" aria-labelledby="opportunities-table-caption" class="table-wrapper" id="tableWrapper">
       <table>
-        <caption id="opportunities-table-caption" class="sr-only">London curatorial, museum, arts, workshop, and school targets with salaries, locations, and distances from Imperial Wharf SW6</caption>
+        <caption id="opportunities-table-caption" class="sr-only">London curatorial, museum, arts, workshop, school, policy, and university targets with salaries, locations, and distances from Imperial Wharf SW6</caption>
         <thead>
           <tr>
-            <th scope="col" id="thSalary" class="sortable" onclick="setSort('salary')" aria-sort="none" style="width: 20%;">Remuneration &updownarrow;</th>
-            <th scope="col" style="width: 33%;">Target Organisation &amp; Role</th>
-            <th scope="col" style="width: 15%;">Location</th>
-            <th scope="col" id="thDistance" class="sortable sorted" onclick="setSort('distance')" aria-sort="ascending" style="width: 13%;">From SW6 &uarr;</th>
-            <th scope="col" style="width: 19%; text-align: right;">Applications</th>
+            <th scope="col" id="thSalary" class="sortable col-salary" onclick="setSort('salary')" aria-sort="none" style="width: 22%;">Remuneration &updownarrow;</th>
+            <th scope="col" class="col-role" style="width: 36%;">Role &amp; Organisation</th>
+            <th scope="col" class="col-loc" style="width: 17%;">Location</th>
+            <th scope="col" id="thDistance" class="sortable sorted col-dist" onclick="setSort('distance')" aria-sort="ascending" style="width: 12%;">From SW6 &uarr;</th>
+            <th scope="col" class="col-actions" style="width: 13%;">Actions</th>
           </tr>
         </thead>
         <tbody id="ledgerBody">
@@ -1578,16 +2134,22 @@
       <div class="map-pane">
         <div id="london-map"></div>
         <div class="map-overlay-bar">
-          <div class="map-badge" id="mapRouteBadge">Imperial Wharf (SW6)</div>
+          <div class="map-badge" id="mapRouteBadge">
+            <span class="badge-home-dot" aria-hidden="true"></span>
+            <span class="badge-org-name">Imperial Wharf (SW6)</span>
+          </div>
           <div class="map-actions">
-            <button type="button" class="map-tool-btn" onclick="fitActiveCategory()" title="Reset map zoom to view all filtered opportunities">Fit All</button>
-            <button type="button" class="map-tool-btn" onclick="map.setView([IMPERIAL_WHARF.lat, IMPERIAL_WHARF.lng], 13)" title="Center on Imperial Wharf">Home Base</button>
+            <button type="button" class="map-tool-btn" onclick="fitActiveCategory()" title="Reset map zoom to view all filtered opportunities">Fit all</button>
+            <button type="button" class="map-tool-btn" onclick="map.setView([IMPERIAL_WHARF.lat, IMPERIAL_WHARF.lng], 13)" title="Center on Imperial Wharf SW6">SW6 Base</button>
           </div>
         </div>
       </div>
 
       <div class="focus-card" id="focusCard" tabindex="0" aria-label="Detailed role summary and commute details">
         <!-- Populated by JavaScript -->
+      </div>
+      <div class="focus-footer" id="focusFooter">
+        <!-- Pinned actions populated by JavaScript -->
       </div>
     </section>
   </main>
@@ -1603,7 +2165,10 @@
         <h3 class="drawer-title" id="drawerTitle"></h3>
         <div class="drawer-meta" id="drawerMeta"></div>
       </div>
-      <button type="button" class="drawer-close" onclick="closeJobDrawer()" aria-label="Close details">&times;</button>
+      <div class="drawer-header-actions">
+        <button type="button" id="drawerSaveBtn" class="focus-save-btn" onclick="if(selectedJobId) toggleSaveJob(selectedJobId)" aria-label="Save to shortlist"></button>
+        <button type="button" class="drawer-close" onclick="closeJobDrawer()" aria-label="Close details">&times;</button>
+      </div>
     </header>
     <div class="drawer-body" id="drawerBody"></div>
     <footer class="drawer-footer" id="drawerFooter"></footer>
@@ -1617,22 +2182,28 @@
       <div class="app-modal-title-group">
         <div class="app-modal-kicker" id="modalKicker">Curator &amp; Museum &middot; Target Dossier</div>
         <h2 class="app-modal-title" id="modalOrgTitle">Victoria and Albert Museum — Assistant Curator</h2>
-        <div class="app-modal-meta" id="modalMeta">
-          <span>South Kensington (SW7 2RL)</span>
-          <span>&middot;</span>
-          <span>&pound;31,500 &ndash; &pound;35,500 / yr</span>
-          <span>&middot;</span>
-          <span>1.55 mi from Imperial Wharf</span>
-        </div>
+        <div class="app-modal-meta" id="modalMeta"></div>
       </div>
       <button type="button" class="app-modal-close" onclick="closeAppModal()" aria-label="Close dossier modal">&times;</button>
     </header>
 
     <nav class="app-modal-tabs" aria-label="Dossier Section Tabs">
-      <button type="button" class="app-tab-btn active" id="tabBtnCover" onclick="switchAppTab('cover')">📄 Draft Cover Letter</button>
-      <button type="button" class="app-tab-btn" id="tabBtnEmail" onclick="switchAppTab('email')">✉️ Draft Outreach Email</button>
-      <button type="button" class="app-tab-btn" id="tabBtnDetails" onclick="switchAppTab('details')">🔍 Opportunity &amp; Commute</button>
-      <button type="button" class="app-tab-btn" id="tabBtnStar" onclick="switchAppTab('star')" style="display:none;">🏛️ Success Profiles (STAR)</button>
+      <button type="button" class="app-tab-btn active" id="tabBtnCover" onclick="switchAppTab('cover')">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2H4a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 4 14h8a1.5 1.5 0 0 0 1.5-1.5V6L9.5 2z"/><path d="M9.5 2v4h4M5.5 8.5h5M5.5 11h3.5"/></svg>
+        Cover Letter
+      </button>
+      <button type="button" class="app-tab-btn" id="tabBtnEmail" onclick="switchAppTab('email')">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="M2.5 4.5L8 8.5l5.5-4"/></svg>
+        Outreach Email
+      </button>
+      <button type="button" class="app-tab-btn" id="tabBtnDetails" onclick="switchAppTab('details')">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="7" r="2.2"/><path d="M8 14s4.5-3.6 4.5-7a4.5 4.5 0 1 0-9 0c0 3.4 4.5 7 4.5 7z"/></svg>
+        Role &amp; Commute
+      </button>
+      <button type="button" class="app-tab-btn" id="tabBtnStar" onclick="switchAppTab('star')" style="display:none;">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13.5h10M4 11V6.5M8 11V6.5M12 11V6.5M2.5 6.5L8 2.5l5.5 4h-11z"/></svg>
+        Success Profiles (STAR)
+      </button>
     </nav>
 
     <div class="app-modal-body" id="modalBody">
@@ -1645,7 +2216,7 @@
       </div>
       <div class="modal-nav-right">
         <button type="button" class="btn-modal-action" onclick="navigateAppModal(-1)" title="Previous opportunity (Left Arrow)">&larr; Prev</button>
-        <span id="modalCounter" style="font-size:0.75rem; color:var(--mute); font-variant-numeric:tabular-nums;">1 / 50</span>
+        <span id="modalCounter" class="modal-counter">1 / 50</span>
         <button type="button" class="btn-modal-action" onclick="navigateAppModal(1)" title="Next opportunity (Right Arrow)">Next &rarr;</button>
       </div>
     </footer>
@@ -1724,7 +2295,7 @@
     "lat": 51.5258,
     "lng": -0.134,
     "transit": "24 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 4 min walk",
-    "apply_url": "https://wellcome.wd3.myworkdayjobs.com/en-GB/Wellcome/job/London/Exhibitions-Project-Manager_R-003539",
+    "apply_url": "https://wellcomecollection.org/about-us",
     "summary": "Manage the end-to-end planning, production, and installation of complex temporary exhibitions, artist commissions, and public installations exploring the human experience of health.",
     "why_fit": "Matches your 4+ years producing major multi-site exhibitions (Threads) and commissioning contemporary artists for Culture Makers at Museums Victoria.",
     "distance_miles": 4.08,
@@ -2074,7 +2645,7 @@
     "lat": 51.6094,
     "lng": 0.0315,
     "transit": "55 min — Overground to Shepherd's Bush (9 min) + Central Line to Woodford (38 min) + 8 min walk",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-e49e07b3-0a77-41ff-8d1a-312a38458201",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/organisations/trinity-catholic-high-school",
     "summary": "Deliver rigorous, mixed-ability KS3–KS5 English Language and Literature following the AQA syllabus in an Outstanding-rated secondary environment. Lead classroom discussion, analytical essay writing, and Sixth Form A-Level preparation.",
     "why_fit": "Brings secondary teaching qualifications (QTS distinction) and UEA Creative Writing MA to AQA English Literature and Language, combining high textual critique with proven mixed-ability differentiation.",
     "distance_miles": 13.08,
@@ -2224,7 +2795,7 @@
     "lat": 51.4695,
     "lng": -0.0425,
     "transit": "28 min — Overground to Clapham Junction (5 min) + Overground to New Cross Gate (18 min) + 5 min walk",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/history-teacher-haberdashers-hatcham-college-london",
+    "apply_url": "https://www.habstrustsouth.org.uk/Join-Us/",
     "summary": "Teach inspiring History from Year 7 through to Year 13 in a historic South London college. Instil deep disciplinary knowledge, historiographical debate, and academic rigor.",
     "why_fit": "Direct single-transfer Overground journey from Imperial Wharf. Bridges your LSE imperial/international history grounding with Haberdashers' traditional academic excellence.",
     "distance_miles": 6.06,
@@ -2249,7 +2820,7 @@
     "lat": 51.6015,
     "lng": -0.2198,
     "transit": "39 min — Overground to West Brompton (3 min) + Northern Line to Hendon Central (30 min) + 240 bus",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/ks4-coordinator-for-english-boys-school-hasmonean-high-school-for-boys-london",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/organisations/hasmonean-high-school-for-boys",
     "summary": "Lead Key Stage 4 English Language and Literature curriculum design, tracking, and GCSE intervention across an academic boys' secondary. Coordinate moderation, exam preparation, and enrichment.",
     "why_fit": "Offers leadership responsibility (TLR) matching your distinction in secondary English pedagogy and extensive experience directing educational programs and curriculum scaffolds.",
     "distance_miles": 8.87,
@@ -2324,7 +2895,7 @@
     "lat": 51.502,
     "lng": -0.1065,
     "transit": "21 min — Overground to Clapham Junction (5 min) + SWR fast train to London Waterloo (8 min) + 8 min walk",
-    "apply_url": "https://thechildrensliteracycharity.org.uk/could-you-be-an-expert-tutor/",
+    "apply_url": "https://www.charityjob.co.uk/jobs/the-childrens-literacy-charity",
     "summary": "Deliver intensive, multi-sensory 1:1 and small group literacy interventions for disadvantaged primary and secondary pupils reading below age expectation. Track phonics, comprehension, and fluency gains using diagnostic assessment tools.",
     "why_fit": "Leverages your qualified teacher status, phonics and literacy intervention training, and patience with reluctant readers to close attainment gaps in inner-city London hubs.",
     "distance_miles": 3.78,
@@ -2374,7 +2945,7 @@
     "lat": 51.502,
     "lng": -0.1065,
     "transit": "21 min — Overground to Clapham Junction (5 min) + SWR fast train to London Waterloo (8 min) + 8 min walk",
-    "apply_url": "https://www.charityjob.co.uk/organisation/clpe",
+    "apply_url": "https://www.charityjob.co.uk/jobs/clpe",
     "summary": "Coordinate primary literacy professional development courses, the CLPE Children's Poetry Award (CLiPPA), and teaching sequence publications. Support teachers and schools in embedding children's literature into curriculum design.",
     "why_fit": "CLPE's focus on children's poetry and literature aligns directly with your UEA Creative Writing MA, published criticism, and teacher training expertise.",
     "distance_miles": 3.78,
@@ -3080,12 +3651,135 @@
   let activeModalJobId = null;
   let activeModalTab = 'cover';
   let modalTriggerElement = null;
+  let drawerTriggerElement = null;
 
   // Leaflet references
   let map = null;
   let markersLayer = null;
   let routeLayer = null;
   let homeMarker = null;
+
+  // Crisp inline SVG icon system (Lucide-inspired, uniform 1.7 stroke)
+  const SVG_STAR_EMPTY = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.75l1.9 3.85 4.25.62-3.08 3 .73 4.23L8 11.45l-3.8 2 .73-4.23-3.08-3 4.25-.62L8 1.75z"/></svg>`;
+  const SVG_STAR_FILLED = `<svg viewBox="0 0 16 16" fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.75l1.9 3.85 4.25.62-3.08 3 .73 4.23L8 11.45l-3.8 2 .73-4.23-3.08-3 4.25-.62L8 1.75z"/></svg>`;
+  const SVG_DOC = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2H4a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 4 14h8a1.5 1.5 0 0 0 1.5-1.5V6L9.5 2z"/><path d="M9.5 2v4h4M5.5 8.5h5M5.5 11h3.5"/></svg>`;
+  const SVG_MAIL = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="M2.5 4.5L8 8.5l5.5-4"/></svg>`;
+  const SVG_EXT = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>`;
+  const SVG_COPY = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.3"/><path d="M3.5 10.5H3a1.2 1.2 0 0 1-1.2-1.2V3A1.2 1.2 0 0 1 3 1.8h6.3a1.2 1.2 0 0 1 1.2 1.2v.5"/></svg>`;
+  const SVG_DOWNLOAD = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v7.8M5 7.5l3 3 3-3M3 13h10"/></svg>`;
+  const SVG_ROUTE = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="4" r="1.8"/><circle cx="12" cy="12" r="1.8"/><path d="M5.8 4h3.4a2 2 0 0 1 0 4H6.8a2 2 0 0 0 0 4h3.4"/></svg>`;
+  const SVG_BUILDING = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13.5h10M4 11V6.5M8 11V6.5M12 11V6.5M2.5 6.5L8 2.5l5.5 4h-11z"/></svg>`;
+  const SVG_INFO = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 7.2v3.6M8 5h.01"/></svg>`;
+
+  const SECTOR_COLORS = {
+    museum: '#7c4d2b',
+    arts: '#822b44',
+    tutor: '#266349',
+    school: '#2f5487',
+    policy: '#1c3659',
+    uni: '#4b3d6b'
+  };
+
+  const SECTOR_SHORT = {
+    museum: 'Museums',
+    arts: 'Literature & Arts',
+    tutor: 'Education & Access',
+    school: 'Schools',
+    policy: 'Civil Service',
+    uni: 'Universities'
+  };
+
+  const MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  function formatDateHuman(isoStr, alwaysYear = false) {
+    if (!isoStr) return 'Active';
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(isoStr).trim());
+    if (!m) return String(isoStr);
+    const year = parseInt(m[1], 10);
+    const month = MONTHS_SHORT[parseInt(m[2], 10) - 1] || m[2];
+    const day = parseInt(m[3], 10);
+    if (alwaysYear || year !== 2026) return `${day} ${month} ${year}`;
+    return `${day} ${month}`;
+  }
+
+  function formatAreaShort(area) {
+    if (!area) return '';
+    if (area.startsWith('Silk Street,')) return 'City of London';
+    if (area.includes('/') && area.length > 18) {
+      return area.split('/')[0].trim();
+    }
+    return area;
+  }
+
+  function formatSalaryParts(salaryDisplay, contract) {
+    const s = String(salaryDisplay || '').trim();
+    const c = String(contract || '').trim();
+
+    if (s.includes('Private View')) {
+      return {
+        mainHtml: `£65,000<span class="salary-unit"> + perks</span>`,
+        mainPlain: '£65,000 + Perks',
+        sub: 'Private View & Studio'
+      };
+    }
+
+    const parenMatch = s.match(/\(([^)]+)\)/);
+    const paren = parenMatch ? parenMatch[1].trim() : '';
+    let core = s.replace(/\s*\([^)]+\)/g, '').trim();
+    const isProRata = /pro rata/i.test(core);
+    core = core.replace(/\s*pro rata/ig, '').trim();
+    core = core.replace(/\s*[–-]\s*/g, '–');
+
+    const isRange = core.includes('–');
+    let mainHtml = '';
+    let mainPlain = '';
+    const noteParts = [];
+
+    if (isRange) {
+      core = core.replace(/\s*\/\s*yr$/i, '').trim();
+      mainHtml = escapeHtml(core);
+      mainPlain = core;
+      if (isProRata) noteParts.push('pro rata');
+      if (paren) noteParts.push(paren.replace(/\s*\/\s*workshop/i, '/wkshp'));
+    } else {
+      const stripped = core.replace(/\s*\/\s*yr$/i, '').trim();
+      mainHtml = `${escapeHtml(stripped)}<span class="salary-unit">/yr</span>`;
+      mainPlain = `${stripped} /yr`;
+      if (isProRata) noteParts.push('pro rata');
+      if (paren) noteParts.push(paren);
+    }
+
+    let cShort = 'Permanent';
+    if (/Apprenticeship/i.test(c)) cShort = 'Apprenticeship';
+    else if (/Maternity/i.test(c)) cShort = 'Mat. Cover';
+    else if (/Fixed[-\s]Term/i.test(c)) {
+      const dur = c.match(/\(([^)]+)\)/);
+      if (dur) {
+        cShort = 'Fixed · ' + dur[1].replace(/months/i, 'mo').replace(/years/i, 'yr').replace(/year/i, 'yr');
+      } else {
+        cShort = 'Fixed-Term';
+      }
+    } else if (/Part-Time/i.test(c)) cShort = 'Part-Time';
+    else if (/Sessional/i.test(c)) cShort = 'Sessional';
+    else if (/Term-Time/i.test(c)) cShort = 'Term-Time';
+    else if (/Permanent/i.test(c)) cShort = 'Permanent';
+    else cShort = c.split('·')[0].trim();
+
+    let sub = noteParts.length ? noteParts.join(' · ') : cShort;
+    if (sub.startsWith('pro rata · ')) {
+      sub = sub.replace('pro rata · ', '');
+    }
+    if (noteParts.length && !/Permanent/i.test(cShort) && !sub.toLowerCase().includes(cShort.toLowerCase()) && sub.length <= 12) {
+      sub = `${sub} · ${cShort.replace('Fixed · ', '')}`;
+    }
+
+    return { mainHtml, mainPlain, sub };
+  }
+
+  function getSectorDotColor(job) {
+    if (job.id === 'gov-09') return '#4e1c52';
+    return SECTOR_COLORS[job.category] || '#6b6860';
+  }
 
   function syncUrlHash(hashValue) {
     if (window.location.hash !== '#' + hashValue) {
@@ -3112,21 +3806,41 @@
     }
   }
 
+  function toggleMobileFilters() {
+    const ctrl = document.getElementById('toolbarControls');
+    const btn = document.getElementById('mobFilterToggle');
+    if (!ctrl || !btn) return;
+    const isOpen = ctrl.classList.toggle('mobile-open');
+    btn.classList.toggle('active', isOpen);
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    if (isOpen) {
+      const inp = document.getElementById('searchInput');
+      if (inp) setTimeout(() => inp.focus(), 50);
+    }
+  }
+
   function handleSearchInput() {
     const val = document.getElementById('searchInput').value;
-    document.getElementById('searchClearBtn').style.display = val ? 'block' : 'none';
+    const clearBtn = document.getElementById('searchClearBtn');
+    const kbd = document.getElementById('searchKbd');
+    if (clearBtn) clearBtn.style.display = val ? 'inline-flex' : 'none';
+    if (kbd) kbd.style.display = val ? 'none' : '';
     clearTimeout(searchTimer);
     searchTimer = setTimeout(() => {
       // Pass (false, false) to preserve map pan & zoom while typing
       renderAll(false, false);
-    }, 200);
+    }, 180);
   }
 
   function clearSearch() {
-    document.getElementById('searchInput').value = '';
-    document.getElementById('searchClearBtn').style.display = 'none';
-    // On explicit clear, recenter and fit all active targets
+    const inp = document.getElementById('searchInput');
+    inp.value = '';
+    const clearBtn = document.getElementById('searchClearBtn');
+    const kbd = document.getElementById('searchKbd');
+    if (clearBtn) clearBtn.style.display = 'none';
+    if (kbd) kbd.style.display = '';
     renderAll(true, true);
+    inp.focus();
   }
 
   function setMobileView(view) {
@@ -3157,17 +3871,16 @@
 
       map = L.map('london-map', {
         zoomControl: false,
-        attributionControl: false // Handled cleanly via custom attribution control below
+        attributionControl: false
       }).setView([IMPERIAL_WHARF.lat, IMPERIAL_WHARF.lng], 12);
 
-      // Primary: Esri Light Gray Canvas (clean editorial museum aesthetic, zero API key required)
+      // Esri Light Gray Canvas (clean editorial museum cartography)
       L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
         maxZoom: 19,
         maxNativeZoom: 16,
         attribution: 'Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ, TomTom'
       }).addTo(map);
 
-      // Bottom-left attribution prevents collision with bottom-right zoom control
       L.control.attribution({ position: 'bottomleft', prefix: false }).addTo(map);
       L.control.zoom({ position: 'bottomright' }).addTo(map);
 
@@ -3176,14 +3889,14 @@
 
       const homeIcon = L.divIcon({
         className: 'home-pin',
-        html: `<div style="width:16px;height:16px;border-radius:50%;background:#8b2223;border:2.5px solid #ffffff;box-shadow:0 0 0 2px #8b2223, 0 3px 8px rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;">
+        html: `<div style="width:16px;height:16px;border-radius:50%;background:#8b2627;border:2.5px solid #ffffff;box-shadow:0 0 0 2px rgba(139,38,39,0.28), 0 2px 8px rgba(0,0,0,0.28);display:flex;align-items:center;justify-content:center;">
           <span style="width:4px;height:4px;border-radius:50%;background:#ffffff;display:block;"></span>
         </div>`,
         iconSize: [16, 16],
         iconAnchor: [8, 8]
       });
 
-      homeMarker = L.marker([IMPERIAL_WHARF.lat, IMPERIAL_WHARF.lng], { icon: homeIcon })
+      homeMarker = L.marker([IMPERIAL_WHARF.lat, IMPERIAL_WHARF.lng], { icon: homeIcon, zIndexOffset: 900 })
         .addTo(map)
         .bindTooltip('<strong>Imperial Wharf (Home Base)</strong><br>Townmead Rd, London SW6 2ZH');
     } catch (err) {
@@ -3209,26 +3922,25 @@
       showToast('Removed from shortlist');
     } else {
       savedJobIds.add(id);
-      showToast('Saved to shortlist ★');
+      showToast('Saved to shortlist');
     }
     try {
       localStorage.setItem('gurmeet_saved_targets_v2', JSON.stringify(Array.from(savedJobIds)));
     } catch (e) {}
 
-    // When NOT in 'saved' category view, mutate DOM in-place to avoid table/map destruction
+    // When NOT in 'saved' category view, mutate DOM in-place to avoid table/map disruption
     if (activeCategory !== 'saved') {
       const btn = document.getElementById('save-btn-' + id);
       const job = JOBS.find(j => j.id === id);
       if (btn && job) {
         btn.classList.toggle('saved', willBeSaved);
-        btn.textContent = willBeSaved ? '★' : '☆';
+        btn.innerHTML = willBeSaved ? SVG_STAR_FILLED : SVG_STAR_EMPTY;
         btn.setAttribute('aria-pressed', willBeSaved ? 'true' : 'false');
-        btn.setAttribute('aria-label', willBeSaved 
-          ? 'Remove ' + escapeHtml(job.org) + ' from shortlist' 
-          : 'Save ' + escapeHtml(job.org) + ' to shortlist');
+        btn.setAttribute('aria-label', willBeSaved
+          ? 'Remove ' + job.org + ' from shortlist'
+          : 'Save ' + job.org + ' to shortlist');
       }
 
-      // Update shortlist count badge in header
       const countSavedEl = document.getElementById('count-saved');
       if (countSavedEl) {
         const searchInput = document.getElementById('searchInput');
@@ -3248,24 +3960,25 @@
         countSavedEl.textContent = count;
       }
 
-      // Update focus card if selected
       if (selectedJobId === id) {
-        const fcBtn = document.querySelector('#focusCard .focus-actions button:last-child');
-        if (fcBtn) fcBtn.textContent = willBeSaved ? '★ Shortlisted' : '☆ Add to Shortlist';
+        const fcBtn = document.getElementById('focusSaveBtn');
+        if (fcBtn) {
+          fcBtn.classList.toggle('saved', willBeSaved);
+          fcBtn.setAttribute('aria-pressed', willBeSaved ? 'true' : 'false');
+          fcBtn.innerHTML = `${willBeSaved ? SVG_STAR_FILLED : SVG_STAR_EMPTY} ${willBeSaved ? 'Shortlisted' : 'Shortlist'}`;
+        }
       }
 
-      // Update mobile drawer if open
-      const drawer = document.getElementById('jobDrawerBackdrop');
-      if (drawer && drawer.classList.contains('open')) {
-        const drBtn = document.querySelector('#drawerFooter button:last-child');
-        if (drBtn) drBtn.textContent = willBeSaved ? '★ Shortlisted' : '☆ Shortlist';
+      const drBtn = document.getElementById('drawerSaveBtn');
+      if (drBtn && selectedJobId === id) {
+        drBtn.classList.toggle('saved', willBeSaved);
+        drBtn.setAttribute('aria-pressed', willBeSaved ? 'true' : 'false');
+        drBtn.innerHTML = `${willBeSaved ? SVG_STAR_FILLED : SVG_STAR_EMPTY} ${willBeSaved ? 'Saved' : 'Save'}`;
       }
 
-      // Button focus remains 100% stable in-place
       return;
     }
 
-    // In 'saved' tab: full re-render required as items are removed from view
     renderAll(false, false, 'save-btn-' + id);
   }
 
@@ -3273,7 +3986,8 @@
     const toast = document.getElementById('toastMessage');
     toast.textContent = msg;
     toast.classList.add('show');
-    setTimeout(() => {
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(() => {
       toast.classList.remove('show');
     }, 2400);
   }
@@ -3383,6 +4097,16 @@
       return a.distance_miles - b.distance_miles;
     });
 
+    const resultsMeta = document.getElementById('resultsMeta');
+    if (resultsMeta) {
+      const hasActiveFilter = Boolean(q || maxDist !== 'all' || activeCategory !== 'all');
+      if (hasActiveFilter) {
+        resultsMeta.innerHTML = `${list.length} of ${JOBS.length} roles <button type="button" class="reset-inline-btn" onclick="resetFilters()">Reset</button>`;
+      } else {
+        resultsMeta.textContent = `${list.length} verified roles`;
+      }
+    }
+
     return list;
   }
 
@@ -3416,9 +4140,9 @@
     if (!filtered.length) {
       tbody.innerHTML = `
         <tr>
-          <td colspan="5" style="padding:48px 20px; text-align:center; color:var(--mute);">
-            No employers or opportunities match the current filter.
-            <button type="button" onclick="resetFilters()" style="margin-left:8px; text-decoration:underline; color:var(--ink); cursor:pointer;">Reset filters</button>
+          <td colspan="5" style="padding:56px 24px; text-align:center; color:var(--mute);">
+            <div style="font-size:0.86rem; color:var(--ink-secondary); margin-bottom:6px;">No roles match the current filter.</div>
+            <button type="button" class="btn-secondary" onclick="resetFilters()" style="margin-top:4px;">Reset all filters</button>
           </td>
         </tr>
       `;
@@ -3428,46 +4152,59 @@
     tbody.innerHTML = filtered.map(j => {
       const isSelected = j.id === selectedJobId;
       const isSaved = savedJobIds.has(j.id);
+      const isG44 = j.id === 'gov-09';
+      const hasStar = Boolean(j.star_behaviors && j.star_behaviors.length);
       const shortTime = j.transit.split('—')[0].trim();
-      const badgeHtml = j.id === 'gov-09'
-        ? '<span class="badge-gallery44" style="margin-left:6px;">Sovereign Mission · NW1</span>'
-        : (j.category === 'policy'
-          ? '<span class="badge-civil-service" style="margin-left:6px;">Civil Service</span>'
-          : (j.category === 'uni'
-            ? '<span class="badge-university" style="margin-left:6px;">University</span>'
-            : ''));
+      const sal = formatSalaryParts(j.salary_display, j.contract);
+      const shortArea = formatAreaShort(j.area);
+      const closeDate = formatDateHuman(j.deadline, false);
+      const dotColor = getSectorDotColor(j);
+      const sectorName = isG44 ? 'Sovereign Mission' : (SECTOR_SHORT[j.category] || j.category_label);
+
+      const inlineTag = isG44
+        ? '<span class="tag-subtle tag-gallery44">Gallery 44 &middot; NW1</span>'
+        : '';
+      const starPill = hasStar && !isG44
+        ? '<span class="meta-star-pill">4 STARs</span>'
+        : '';
+
       return `
-        <tr id="row-${j.id}" data-job-id="${j.id}" class="${isSelected ? 'active' : ''}" onclick="selectJob('${j.id}', true, 'row-${j.id}', false)" tabindex="0" onkeydown="if((event.key==='Enter'||event.key===' ') && event.target === this){event.preventDefault();selectJob('${j.id}', true, 'row-${j.id}', false);}">
-          <td class="cell-salary">
-            <div class="cell-val">
-              <span class="salary-badge-front">${escapeHtml(j.salary_display)}</span>
-              <span class="cell-contract">${escapeHtml(j.contract)}</span>
-            </div>
+        <tr id="row-${j.id}" data-job-id="${j.id}" class="${isSelected ? 'active' : ''} ${isG44 ? 'is-g44' : ''}" onclick="selectJob('${j.id}', true, 'row-${j.id}', false)" tabindex="0" onkeydown="handleRowKeydown(event, '${j.id}')">
+          <td class="cell-salary col-salary" title="${escapeHtml(j.salary_display)} (${escapeHtml(j.contract)})">
+            <span class="salary-badge-front">${sal.mainHtml}</span>
+            <span class="cell-contract">${escapeHtml(sal.sub)}</span>
           </td>
-          <th scope="row">
-            <div class="row-org-line">
-              <button type="button" id="save-btn-${j.id}" class="save-toggle ${isSaved ? 'saved' : ''}" onclick="toggleSaveJob('${j.id}', event)" onkeydown="event.stopPropagation()" aria-label="${isSaved ? 'Remove ' + escapeHtml(j.org) + ' from shortlist' : 'Save ' + escapeHtml(j.org) + ' to shortlist'}" aria-pressed="${isSaved}">${isSaved ? '★' : '☆'}</button>
-              <span class="row-org">${escapeHtml(j.org)}</span>
+          <th scope="row" class="col-role">
+            <div class="role-cell-flex">
+              <button type="button" id="save-btn-${j.id}" class="save-toggle ${isSaved ? 'saved' : ''}" onclick="toggleSaveJob('${j.id}', event)" onkeydown="event.stopPropagation()" aria-label="${isSaved ? 'Remove ' + escapeHtml(j.org) + ' from shortlist' : 'Save ' + escapeHtml(j.org) + ' to shortlist'}" aria-pressed="${isSaved}" title="${isSaved ? 'Remove from shortlist' : 'Save to shortlist'}">${isSaved ? SVG_STAR_FILLED : SVG_STAR_EMPTY}</button>
+              <div class="role-stack">
+                <div class="row-org-line">
+                  <span class="row-org">${escapeHtml(j.org)}</span>${inlineTag}
+                </div>
+                <span class="row-title">${escapeHtml(j.title)}</span>
+                <div class="row-meta-line">
+                  <span class="sector-dot" style="background:${dotColor};" aria-hidden="true"></span>
+                  <span>${escapeHtml(sectorName)}</span>
+                  ${starPill}
+                  <span class="meta-sep" aria-hidden="true">&middot;</span>
+                  <span>Closes ${escapeHtml(closeDate)}</span>
+                </div>
+              </div>
             </div>
-            <span class="row-title" title="${escapeHtml(j.title)}">${escapeHtml(j.title)}</span>${badgeHtml} <span style="display:inline-block; font-size:0.68rem; font-weight:600; padding:1px 5px; border-radius:2px; background:#f5ece1; color:#855018; margin-left:6px; vertical-align:middle;">Closes: ${escapeHtml(j.deadline || 'Active')}</span>
           </th>
-          <td class="cell-loc">
-            <div class="cell-val">
-              ${escapeHtml(j.area)}
-              <span class="cell-postcode">${escapeHtml(j.postcode)}</span>
-            </div>
+          <td class="cell-loc col-loc" title="${escapeHtml(j.area)}, ${escapeHtml(j.postcode)}">
+            <span class="loc-area">${escapeHtml(shortArea)}</span>
+            <span class="cell-postcode">${escapeHtml(j.postcode)}</span>
           </td>
-          <td class="cell-dist">
-            <div class="cell-val">
-              <span class="dist-miles">${j.distance_miles} mi</span>
-              <span class="dist-time">${escapeHtml(shortTime)}</span>
-            </div>
+          <td class="cell-dist col-dist" title="${escapeHtml(j.transit)}">
+            <span class="dist-miles">${j.distance_miles} mi</span>
+            <span class="dist-time">${escapeHtml(shortTime)}</span>
           </td>
-          <td class="cell-action">
+          <td class="cell-action col-actions">
             <div class="cell-action-group">
-              <button type="button" class="btn-table-action" onclick="event.stopPropagation(); openAppModal('${j.id}', 'cover')" onkeydown="event.stopPropagation()" title="Draft Cover Letter for ${escapeHtml(j.org)}">Letter</button>
-              <button type="button" class="btn-table-action" onclick="event.stopPropagation(); openAppModal('${j.id}', 'email')" onkeydown="event.stopPropagation()" title="Draft Outreach Email for ${escapeHtml(j.org)}">Email</button>
-              <a class="apply-link" href="${escapeHtml(j.apply_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" onkeydown="event.stopPropagation()">Portal &nearr;</a>
+              <button type="button" class="row-icon-btn" onclick="event.stopPropagation(); openAppModal('${j.id}', 'cover')" onkeydown="event.stopPropagation()" title="Draft Cover Letter — ${escapeHtml(j.org)}" aria-label="Draft Cover Letter for ${escapeHtml(j.org)}">${SVG_DOC}</button>
+              <button type="button" class="row-icon-btn" onclick="event.stopPropagation(); openAppModal('${j.id}', 'email')" onkeydown="event.stopPropagation()" title="Draft Outreach Email — ${escapeHtml(j.org)}" aria-label="Draft Outreach Email for ${escapeHtml(j.org)}">${SVG_MAIL}</button>
+              <a class="row-icon-btn apply-link" href="${escapeHtml(j.apply_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" onkeydown="event.stopPropagation()" title="Open Careers Portal — ${escapeHtml(j.org)}" aria-label="Open Careers Portal for ${escapeHtml(j.org)}">${SVG_EXT}</a>
             </div>
           </td>
         </tr>
@@ -3477,17 +4214,33 @@
     if (focusedElementId) {
       const el = document.getElementById(focusedElementId);
       if (el) {
-        el.focus();
+        el.focus({ preventScroll: true });
       } else {
-        // Fallback when element was removed (e.g. unstarred in 'saved' tab)
         const nextSaveBtn = tbody.querySelector('.save-toggle');
-        if (nextSaveBtn) {
-          nextSaveBtn.focus();
-        } else {
-          const resetBtn = tbody.querySelector('button');
-          if (resetBtn) resetBtn.focus();
-        }
+        if (nextSaveBtn) nextSaveBtn.focus();
       }
+    }
+  }
+
+  function handleRowKeydown(event, jobId) {
+    if (event.target !== event.currentTarget) return;
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      selectJob(jobId, true, 'row-' + jobId, false);
+      return;
+    }
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      const rows = Array.from(document.querySelectorAll('#ledgerBody tr[data-job-id]'));
+      const curIdx = rows.findIndex(r => r.dataset.jobId === jobId);
+      if (curIdx === -1) return;
+      const nextIdx = event.key === 'ArrowDown'
+        ? Math.min(rows.length - 1, curIdx + 1)
+        : Math.max(0, curIdx - 1);
+      const nextId = rows[nextIdx].dataset.jobId;
+      selectJob(nextId, true, 'row-' + nextId, false);
+      const nextRow = document.getElementById('row-' + nextId);
+      if (nextRow) nextRow.scrollIntoView({ block: 'nearest' });
     }
   }
 
@@ -3496,7 +4249,6 @@
     markersLayer.clearLayers();
     routeLayer.clearLayers();
 
-    // Group filtered opportunities by coordinates to detect co-located pins
     const coordGroups = {};
     filtered.forEach(j => {
       const key = `${j.lat.toFixed(4)},${j.lng.toFixed(4)}`;
@@ -3507,25 +4259,32 @@
     filtered.forEach(j => {
       const isSelected = j.id === selectedJobId;
       const isEasterEgg = j.id === 'gov-09';
-      let size = isSelected ? 15 : 9;
-      let bg = isSelected ? '#141413' : (j.category === 'policy' ? '#1d2d44' : '#5e5b54');
+      const dotColor = getSectorDotColor(j);
+
+      let size = isSelected ? 14 : 9;
+      let bg = isSelected ? '#161614' : dotColor;
+      let opacity = isSelected ? 1 : 0.78;
       let border = isSelected ? '2.5px solid #ffffff' : '1.5px solid #ffffff';
-      let ring = isSelected ? '0 0 0 2px #141413, 0 3px 8px rgba(0,0,0,0.3)' : '0 1px 3px rgba(0,0,0,0.2)';
+      let ring = isSelected
+        ? '0 0 0 2px #161614, 0 3px 10px rgba(0,0,0,0.28)'
+        : '0 1px 3px rgba(0,0,0,0.22)';
 
       if (isEasterEgg) {
-        bg = isSelected ? '#4a154b' : '#6b206d';
-        border = isSelected ? '2.5px solid #d4af37' : '1.5px solid #d4af37';
-        ring = isSelected ? '0 0 0 2px #d4af37, 0 3px 10px rgba(212,175,55,0.6)' : '0 1px 4px rgba(212,175,55,0.5)';
+        bg = '#4e1c52';
+        opacity = 1;
+        border = isSelected ? '2.5px solid #d5b456' : '1.5px solid #d5b456';
+        ring = isSelected
+          ? '0 0 0 2px #4e1c52, 0 3px 10px rgba(213,180,86,0.55)'
+          : '0 1px 4px rgba(213,180,86,0.45)';
       }
 
       const icon = L.divIcon({
         className: 'venue-pin',
-        html: `<div style="width:${size}px;height:${size}px;border-radius:50%;background:${bg};border:${border};box-shadow:${ring};transition:all 0.15s ease;"></div>`,
+        html: `<div style="width:${size}px;height:${size}px;border-radius:50%;background:${bg};opacity:${opacity};border:${border};box-shadow:${ring};transition:all 0.15s ease;"></div>`,
         iconSize: [size, size],
         iconAnchor: [size / 2, size / 2]
       });
 
-      // Calculate radial dispersion for co-located targets
       const key = `${j.lat.toFixed(4)},${j.lng.toFixed(4)}`;
       const group = coordGroups[key];
       let displayLat = j.lat;
@@ -3534,7 +4293,6 @@
       if (group && group.length > 1) {
         const idx = group.indexOf(j);
         const count = group.length;
-        // 35m radial offset in degrees
         const radius = 0.00032;
         const angle = (2 * Math.PI * idx / count) - (Math.PI / 2);
         displayLat = j.lat + radius * Math.sin(angle);
@@ -3546,8 +4304,9 @@
         zIndexOffset: isSelected ? 1000 : 100
       }).addTo(markersLayer);
 
-      const clusterSuffix = group && group.length > 1 ? ` <span style="color:#855018;">(${group.indexOf(j)+1} of ${group.length} here)</span>` : '';
-      m.bindTooltip(`<strong>${escapeHtml(j.org)}</strong>${clusterSuffix}<br>${escapeHtml(j.salary_display)} &middot; ${j.distance_miles} mi from SW6`);
+      const sal = formatSalaryParts(j.salary_display, j.contract);
+      const clusterSuffix = group && group.length > 1 ? ` <span style="color:#8b2627;">(${group.indexOf(j)+1}/${group.length})</span>` : '';
+      m.bindTooltip(`<strong>${escapeHtml(j.org)}</strong>${clusterSuffix}<br><span style="color:#114b29;font-weight:600;">${escapeHtml(sal.mainPlain)}</span> &middot; ${j.distance_miles} mi`);
       m.on('click', () => {
         const isMobile = window.innerWidth < 1024;
         selectJob(j.id, true, null, isMobile);
@@ -3555,20 +4314,26 @@
     });
 
     const active = filtered.find(j => j.id === selectedJobId);
+    const badgeEl = document.getElementById('mapRouteBadge');
     if (active) {
       const coords = [
         [IMPERIAL_WHARF.lat, IMPERIAL_WHARF.lng],
         [active.lat, active.lng]
       ];
       L.polyline(coords, {
-        color: '#8b2223',
+        color: '#8b2627',
         weight: 1.8,
         dashArray: '5, 5',
         opacity: 0.85
       }).addTo(routeLayer);
 
       const shortTime = active.transit.split('—')[0].trim();
-      document.getElementById('mapRouteBadge').innerHTML = `<strong>Imperial Wharf SW6</strong> &rarr; <strong>${escapeHtml(active.org)}</strong> &middot; ${active.distance_miles} mi (${escapeHtml(shortTime)})`;
+      badgeEl.innerHTML = `
+        <span class="badge-home-dot" aria-hidden="true"></span>
+        <span style="color:var(--mute);flex-shrink:0;">SW6 &rarr;</span>
+        <span class="badge-org-name">${escapeHtml(active.org)}</span>
+        <span class="badge-metric">&middot; ${active.distance_miles} mi &middot; ${escapeHtml(shortTime)}</span>
+      `;
 
       if (fitAllCategory) {
         fitActiveCategory();
@@ -3577,7 +4342,7 @@
         map.fitBounds(bounds.pad(0.35), { maxZoom: 15, animate: true });
       }
     } else {
-      document.getElementById('mapRouteBadge').textContent = 'Imperial Wharf (SW6)';
+      badgeEl.innerHTML = `<span class="badge-home-dot" aria-hidden="true"></span><span class="badge-org-name">Imperial Wharf (SW6)</span>`;
       if (fitAllCategory) {
         fitActiveCategory();
       }
@@ -3586,98 +4351,157 @@
 
   function renderFocusCard(job, isMobilePin = false) {
     const card = document.getElementById('focusCard');
+    const footer = document.getElementById('focusFooter');
     if (!job) {
-      card.innerHTML = `<div style="color:var(--mute); font-size:0.85rem;">Select any target from the ledger to inspect its door-to-door transit route from Imperial Wharf and view verified careers portals.</div>`;
+      card.innerHTML = `<div style="color:var(--mute); font-size:0.84rem; padding:24px 0;">Select any opportunity from the directory to inspect its commute from Imperial Wharf, salary breakdown, and tailored application drafts.</div>`;
+      if (footer) { footer.innerHTML = ''; footer.style.display = 'none'; }
       return;
     }
 
     const isSaved = savedJobIds.has(job.id);
+    const hasStar = Boolean(job.star_behaviors && job.star_behaviors.length);
+    const shortTime = job.transit.split('—')[0].trim();
+    const transitDetail = job.transit.includes('—') ? job.transit.split('—').slice(1).join('—').trim() : job.transit;
     const gmapsUrl = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Imperial Wharf Station, London SW6 2ZH')}&destination=${encodeURIComponent(job.org + ', ' + job.postcode + ', London')}&travelmode=transit`;
+    const dotColor = getSectorDotColor(job);
+    const closeFull = formatDateHuman(job.deadline, true);
 
-    const kickerBadge = job.id === 'gov-09'
-      ? '<span class="badge-gallery44" style="margin-right:6px;">Sovereign Mission · NW1</span>'
+    const kickerTag = job.id === 'gov-09'
+      ? '<span class="tag-subtle tag-gallery44">Sovereign Mission &middot; NW1</span>'
       : (job.category === 'policy'
-        ? '<span class="badge-civil-service" style="margin-right:6px;">Civil Service &amp; Policy</span>'
-        : (job.category === 'uni'
-          ? '<span class="badge-university" style="margin-right:6px;">University &amp; Research</span>'
-          : ''));
+        ? '<span class="tag-subtle tag-civil-service">Civil Service</span>'
+        : '');
 
     card.innerHTML = `
-      <div class="focus-top">
-        <div>
-          <div class="focus-kicker">${kickerBadge}${escapeHtml(job.category_label)} &middot; ${escapeHtml(job.org)} &middot; ${escapeHtml(job.area)}, ${escapeHtml(job.postcode)}</div>
-          <h2 class="focus-title">${escapeHtml(job.title)}</h2>
+      <div class="focus-kicker-row">
+        <div class="focus-kicker">
+          <span class="sector-dot" style="background:${dotColor};" aria-hidden="true"></span>
+          <span>${escapeHtml(job.category_label)}</span>
+          <span>&middot;</span>
+          <span>${escapeHtml(job.area)}, ${escapeHtml(job.postcode)}</span>
+          ${kickerTag}
         </div>
-        <div class="focus-salary">${escapeHtml(job.salary_display)}</div>
+        <button type="button" id="focusSaveBtn" class="focus-save-btn ${isSaved ? 'saved' : ''}" onclick="toggleSaveJob('${job.id}')" aria-pressed="${isSaved}">
+          ${isSaved ? SVG_STAR_FILLED : SVG_STAR_EMPTY} ${isSaved ? 'Shortlisted' : 'Shortlist'}
+        </button>
+      </div>
+
+      <h2 class="focus-title">${escapeHtml(job.title)}</h2>
+      <div class="focus-org">${escapeHtml(job.org)}</div>
+
+      <div class="focus-metrics">
+        <div class="metric-cell">
+          <div class="metric-label">Remuneration</div>
+          <div class="metric-value salary">${escapeHtml(job.salary_display)}</div>
+          <div class="metric-sub">${escapeHtml(job.contract)}</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-label">From SW6</div>
+          <div class="metric-value">${escapeHtml(shortTime)}</div>
+          <div class="metric-sub">${job.distance_miles} miles</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-label">Closes</div>
+          <div class="metric-value">${escapeHtml(closeFull)}</div>
+          <div class="metric-sub">${escapeHtml(job.postcode)}</div>
+        </div>
       </div>
 
       <div class="focus-route">
-        <strong>${job.distance_miles} miles from Imperial Wharf:</strong> ${escapeHtml(job.transit)}
+        <div class="focus-route-text">
+          ${SVG_ROUTE}
+          <span>${escapeHtml(transitDetail)}</span>
+        </div>
+        <a class="route-maps-link" href="${gmapsUrl}" target="_blank" rel="noopener" title="Open door-to-door transit directions in Google Maps">Maps &nearr;</a>
       </div>
 
       <p class="focus-summary">${escapeHtml(job.summary)}</p>
 
       <div class="focus-fit">
-        <strong>Why Gurmeet Fits:</strong> ${escapeHtml(job.why_fit)}
-      </div>
-
-      <div class="focus-actions">
-        <button type="button" class="btn-primary" onclick="openAppModal('${job.id}', 'cover')">📄 Draft Cover Letter</button>
-        <button type="button" class="btn-secondary highlight" onclick="openAppModal('${job.id}', 'email')">✉️ Draft Outreach Email</button>
-        <a class="btn-secondary" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Careers Portal &nearr;</a>
-        <a class="btn-secondary" href="${gmapsUrl}" target="_blank" rel="noopener">Google Maps &nearr;</a>
-        <button type="button" class="btn-secondary" onclick="toggleSaveJob('${job.id}')">${isSaved ? '★ Shortlisted' : '☆ Add to Shortlist'}</button>
+        <span class="focus-fit-label">Why Gurmeet Fits</span>
+        ${escapeHtml(job.why_fit)}
       </div>
     `;
 
-    // If tapped pin on mobile, smoothly bring focus card into view without whiplash
+    if (footer) {
+      footer.style.display = 'block';
+      footer.innerHTML = `
+        <div class="focus-actions">
+          <button type="button" class="btn-primary" onclick="openAppModal('${job.id}', 'cover')">${SVG_DOC} Cover Letter</button>
+          <button type="button" class="btn-secondary" onclick="openAppModal('${job.id}', 'email')">${SVG_MAIL} Outreach Email</button>
+          ${hasStar ? `<button type="button" class="btn-secondary" onclick="openAppModal('${job.id}', 'star')">${SVG_BUILDING} STAR</button>` : ''}
+          <a class="btn-portal-cta" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Apply Portal ${SVG_EXT}</a>
+        </div>
+      `;
+    }
+
+    card.scrollTop = 0;
+
     if (isMobilePin) {
       card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   }
-
-  let drawerTriggerElement = null;
 
   function openJobDrawer(jobId) {
     drawerTriggerElement = document.activeElement;
     const job = JOBS.find(j => j.id === jobId);
     if (!job) return;
 
-    const kickerBadge = job.id === 'gov-09'
-      ? '<span class="badge-gallery44" style="margin-right:6px;">Sovereign Mission · NW1</span>'
-      : (job.category === 'policy'
-        ? '<span class="badge-civil-service" style="margin-right:6px;">Civil Service</span>'
-        : (job.category === 'uni'
-          ? '<span class="badge-university" style="margin-right:6px;">University</span>'
-          : ''));
-
-    document.getElementById('drawerKicker').innerHTML = `${kickerBadge}${escapeHtml(job.category_label)} &middot; ${escapeHtml(job.org)}`;
-    document.getElementById('drawerTitle').textContent = job.title;
-    document.getElementById('drawerMeta').innerHTML = `
-      <span>${escapeHtml(job.salary_display)}</span> &middot; 
-      <span>${job.distance_miles} mi from SW6</span> &middot; 
-      <span>Closes: ${escapeHtml(job.deadline || 'Active')}</span>
-    `;
-
     const isSaved = savedJobIds.has(job.id);
+    const hasStar = Boolean(job.star_behaviors && job.star_behaviors.length);
+    const shortTime = job.transit.split('—')[0].trim();
+    const transitDetail = job.transit.includes('—') ? job.transit.split('—').slice(1).join('—').trim() : job.transit;
+    const closeShort = formatDateHuman(job.deadline, false);
+    const sal = formatSalaryParts(job.salary_display, job.contract);
+    const dotColor = getSectorDotColor(job);
     const gmapsUrl = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Imperial Wharf Station, London SW6 2ZH')}&destination=${encodeURIComponent(job.org + ', ' + job.postcode + ', London')}&travelmode=transit`;
 
+    selectedJobId = job.id;
+    document.getElementById('drawerKicker').innerHTML = `<span class="sector-dot" style="background:${dotColor};margin-right:5px;" aria-hidden="true"></span>${escapeHtml(job.category_label)} &middot; ${escapeHtml(job.area)}, <span style="white-space:nowrap;">${escapeHtml(job.postcode)}</span>`;
+    document.getElementById('drawerTitle').textContent = job.title;
+    document.getElementById('drawerMeta').textContent = job.org;
+
+    const drSaveBtn = document.getElementById('drawerSaveBtn');
+    if (drSaveBtn) {
+      drSaveBtn.classList.toggle('saved', isSaved);
+      drSaveBtn.setAttribute('aria-pressed', isSaved ? 'true' : 'false');
+      drSaveBtn.innerHTML = `${isSaved ? SVG_STAR_FILLED : SVG_STAR_EMPTY} ${isSaved ? 'Saved' : 'Save'}`;
+    }
+
     document.getElementById('drawerBody').innerHTML = `
-      <div class="focus-route" style="margin-top:0;">
-        <strong>Door-to-Door Transit from Imperial Wharf:</strong> ${escapeHtml(job.transit)}
+      <div class="focus-metrics" style="margin-top:0; grid-template-columns: 1.5fr 0.78fr 0.72fr;">
+        <div class="metric-cell">
+          <div class="metric-label">Remuneration</div>
+          <div class="metric-value salary" style="font-size:0.80rem;">${sal.mainHtml}</div>
+          <div class="metric-sub">${escapeHtml(sal.sub)}</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-label">From SW6</div>
+          <div class="metric-value" style="font-size:0.80rem;white-space:nowrap;">${escapeHtml(shortTime)}</div>
+          <div class="metric-sub">${job.distance_miles} mi</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-label">Closes</div>
+          <div class="metric-value" style="font-size:0.80rem;white-space:nowrap;">${escapeHtml(closeShort)}</div>
+          <div class="metric-sub">${escapeHtml(job.postcode)}</div>
+        </div>
       </div>
-      <div class="focus-fit" style="margin-top:10px;">
-        <strong>Why Gurmeet Fits:</strong> ${escapeHtml(job.why_fit)}
+      <div class="focus-route">
+        <div class="focus-route-text">${SVG_ROUTE}<span>${escapeHtml(transitDetail)}</span></div>
+        <a class="route-maps-link" href="${gmapsUrl}" target="_blank" rel="noopener">Maps &nearr;</a>
       </div>
-      <p class="focus-summary" style="margin-top:10px;">${escapeHtml(job.summary)}</p>
+      <p class="focus-summary">${escapeHtml(job.summary)}</p>
+      <div class="focus-fit" style="margin-bottom:0;">
+        <span class="focus-fit-label">Why Gurmeet Fits</span>
+        ${escapeHtml(job.why_fit)}
+      </div>
     `;
 
     document.getElementById('drawerFooter').innerHTML = `
-      <button type="button" class="btn-primary" onclick="closeJobDrawer(); openAppModal('${job.id}', 'cover')">📄 Draft Letter</button>
-      <button type="button" class="btn-secondary highlight" onclick="closeJobDrawer(); openAppModal('${job.id}', 'email')">✉️ Draft Email</button>
-      <a class="btn-secondary" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Careers Portal &nearr;</a>
-      <a class="btn-secondary" href="${gmapsUrl}" target="_blank" rel="noopener">Transit Maps &nearr;</a>
-      <button type="button" class="btn-secondary" onclick="toggleSaveJob('${job.id}'); openJobDrawer('${job.id}');">${isSaved ? '★ Shortlisted' : '☆ Shortlist'}</button>
+      <button type="button" class="btn-primary" onclick="closeJobDrawer(); openAppModal('${job.id}', 'cover')">${SVG_DOC} Letter</button>
+      <button type="button" class="btn-secondary" onclick="closeJobDrawer(); openAppModal('${job.id}', 'email')">${SVG_MAIL} Email</button>
+      ${hasStar ? `<button type="button" class="btn-secondary" onclick="closeJobDrawer(); openAppModal('${job.id}', 'star')">${SVG_BUILDING} STAR</button>` : ''}
+      <a class="btn-portal-cta" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Portal ${SVG_EXT}</a>
     `;
 
     const backdrop = document.getElementById('jobDrawerBackdrop');
@@ -3699,7 +4523,7 @@
   }
 
   /* ------------------------------------------------------------------
-     DOSSIER MODAL LOGIC (COVER LETTER & OUTREACH EMAIL)
+     DOSSIER MODAL LOGIC (COVER LETTER, OUTREACH EMAIL, STAR PROFILES)
      ------------------------------------------------------------------ */
   function openAppModal(jobId, tab = 'cover') {
     modalTriggerElement = document.activeElement;
@@ -3710,7 +4534,6 @@
     backdrop.classList.add('open');
     document.body.style.overflow = 'hidden';
 
-    // Direct keyboard focus to modal
     setTimeout(() => {
       const closeBtn = backdrop.querySelector('.app-modal-close');
       const firstTab = document.getElementById('tabBtnCover');
@@ -3724,7 +4547,6 @@
     backdrop.classList.remove('open');
     document.body.style.overflow = '';
 
-    // Restore focus to original trigger element
     if (modalTriggerElement && typeof modalTriggerElement.focus === 'function') {
       modalTriggerElement.focus();
       modalTriggerElement = null;
@@ -3752,17 +4574,18 @@
     const job = JOBS.find(j => j.id === activeModalJobId) || JOBS[0];
     const filtered = getFilteredJobs();
     const idx = Math.max(0, filtered.findIndex(j => j.id === job.id));
+    const closeFull = formatDateHuman(job.deadline, true);
+    const shortTime = job.transit.split('—')[0].trim();
 
-    document.getElementById('modalKicker').textContent = `${job.category_label} · Opportunity Dossier`;
+    document.getElementById('modalKicker').textContent = `${job.category_label} · Application Dossier`;
     document.getElementById('modalOrgTitle').textContent = `${job.org} — ${job.title}`;
     document.getElementById('modalMeta').innerHTML = `
+      <span class="modal-salary-pill">${escapeHtml(job.salary_display)}</span>
       <span>${escapeHtml(job.area)} (${escapeHtml(job.postcode)})</span>
       <span>&middot;</span>
-      <span>${escapeHtml(job.salary_display)} (${escapeHtml(job.contract)})</span>
+      <span>${job.distance_miles} mi (${escapeHtml(shortTime)})</span>
       <span>&middot;</span>
-      <span style="font-weight:600; color:#8b2223;">Closes: ${escapeHtml(job.deadline || 'Active')}</span>
-      <span>&middot;</span>
-      <span>${job.distance_miles} mi from SW6</span>
+      <span>Closes ${escapeHtml(closeFull)}</span>
     `;
 
     document.getElementById('modalCounter').textContent = `${idx + 1} / ${filtered.length}`;
@@ -3776,7 +4599,6 @@
       activeModalTab = 'cover';
     }
 
-    // Update active tab buttons
     document.getElementById('tabBtnCover').classList.toggle('active', activeModalTab === 'cover');
     document.getElementById('tabBtnEmail').classList.toggle('active', activeModalTab === 'email');
     document.getElementById('tabBtnDetails').classList.toggle('active', activeModalTab === 'details');
@@ -3784,95 +4606,115 @@
 
     const bodyEl = document.getElementById('modalBody');
     const actionsLeftEl = document.getElementById('modalActionsLeft');
+    bodyEl.scrollTop = 0;
 
     if (activeModalTab === 'cover') {
-      bodyEl.innerHTML = `
-        <div class="letter-paper">${escapeHtml(job.cover_letter)}</div>
-      `;
+      bodyEl.innerHTML = `<div class="letter-paper">${escapeHtml(job.cover_letter)}</div>`;
       actionsLeftEl.innerHTML = `
-        <button type="button" class="btn-modal-action primary" onclick="copyCurrentCoverLetter()">📋 Copy Cover Letter</button>
-        <button type="button" class="btn-modal-action" onclick="downloadCurrentCoverLetter()">💾 Download (.txt)</button>
-        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Direct Vacancy Portal &nearr;</a>
+        <button type="button" class="btn-modal-action primary" onclick="copyCurrentCoverLetter()">${SVG_COPY} Copy Letter</button>
+        <button type="button" class="btn-modal-action" onclick="downloadCurrentCoverLetter()">${SVG_DOWNLOAD} Download .txt</button>
+        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Apply Portal ${SVG_EXT}</a>
       `;
     } else if (activeModalTab === 'email') {
       const cleanMailtoHref = `mailto:${encodeURIComponent(job.email_to)}?subject=${encodeURIComponent(job.email_subject)}`;
       bodyEl.innerHTML = `
         <div class="email-notice">
-          <span style="font-size:1.15rem; line-height:1; flex-shrink:0;">ℹ️</span>
+          ${SVG_INFO}
           <div>
-            <strong>Speculative Outreach Protocol:</strong> Addressed to the verified institutional talent / careers desk. If a specific hiring manager or portal submission form is specified on the live careers portal, substitute their direct contact before dispatch.
+            <strong>Speculative Outreach Protocol:</strong> Addressed to the verified institutional talent or careers desk. Substitute a named hiring manager if listed on the live portal before sending.
           </div>
         </div>
         <div class="email-paper">
           <div class="email-field">
-            <span class="email-field-label">To:</span>
+            <span class="email-field-label">To</span>
             <span class="email-field-val">${escapeHtml(job.email_to)}</span>
           </div>
           <div class="email-field">
-            <span class="email-field-label">Subject:</span>
+            <span class="email-field-label">Subject</span>
             <span class="email-field-val">${escapeHtml(job.email_subject)}</span>
           </div>
           <div class="email-body-text">${escapeHtml(job.email_body)}</div>
         </div>
       `;
       actionsLeftEl.innerHTML = `
-        <button type="button" class="btn-modal-action primary" onclick="copyCurrentEmail()">📋 Copy Email Text</button>
-        <button type="button" class="btn-modal-action" onclick="copyCurrentSubject()">📋 Copy Subject</button>
-        <a class="btn-modal-action" href="${cleanMailtoHref}" onclick="copyCurrentEmail()" title="Opens default mail client addressed to ${escapeHtml(job.email_to)} with subject; body is copied to clipboard">✉️ Open in Mail Client &nearr;</a>
-        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Direct Vacancy Portal &nearr;</a>
+        <button type="button" class="btn-modal-action primary" onclick="copyCurrentEmail()">${SVG_COPY} Copy Email</button>
+        <button type="button" class="btn-modal-action" onclick="copyCurrentSubject()">${SVG_COPY} Subject</button>
+        <a class="btn-modal-action" href="${cleanMailtoHref}" onclick="copyCurrentEmail()" title="Opens mail client with recipient & subject; body copied to clipboard">${SVG_MAIL} Open Mail ${SVG_EXT}</a>
+        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Apply Portal ${SVG_EXT}</a>
       `;
     } else if (activeModalTab === 'star') {
-      const starHtml = (job.star_behaviors || []).map((b, bIdx) => `
-        <div class="star-card" style="background:var(--paper-subtle, #fbfbf9); border:1px solid var(--hairline, #e2ded4); padding:16px 20px; margin-bottom:16px; border-radius:3px;">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; border-bottom:1px solid var(--hairline, #e2ded4); padding-bottom:8px;">
-            <h4 style="font-family:var(--serif, Georgia, serif); font-size:1.05rem; font-weight:600; margin:0; color:var(--ink, #141413);">${escapeHtml(b.title)}</h4>
-            <button type="button" class="btn-modal-action" style="padding:4px 10px; font-size:0.75rem;" onclick="copyStarBehavior(${bIdx})" title="Copy this STAR statement to clipboard">📋 Copy STAR (${b.text.trim().split(/\s+/).length}w)</button>
+      const starHtml = (job.star_behaviors || []).map((b, bIdx) => {
+        const wordCount = b.text.trim().split(/\s+/).length;
+        const cleanTitle = String(b.title || '').replace(/^\d+\.\s*/, '');
+        return `
+          <div class="star-card">
+            <div class="star-card-head">
+              <div class="star-card-title-wrap">
+                <span class="star-num">0${bIdx + 1}</span>
+                <h4 class="star-card-title">${escapeHtml(cleanTitle)}</h4>
+              </div>
+              <button type="button" class="btn-modal-action" style="height:28px;padding:0 10px;font-size:0.71rem;" onclick="copyStarBehavior(${bIdx})" title="Copy this STAR statement to clipboard">${SVG_COPY} Copy (${wordCount}w)</button>
+            </div>
+            <div class="star-body-text">${escapeHtml(b.text)}</div>
           </div>
-          <div class="star-body-text" style="font-family:var(--sans, system-ui, sans-serif); font-size:0.86rem; line-height:1.6; color:var(--ink, #141413); white-space:pre-wrap;">${escapeHtml(b.text)}</div>
-        </div>
-      `).join('');
+        `;
+      }).join('');
 
       bodyEl.innerHTML = `
-        <div class="email-notice" style="margin-bottom:14px;">
-          <span style="font-size:1.15rem; line-height:1; flex-shrink:0;">🏛️</span>
+        <div class="email-notice">
+          ${SVG_BUILDING}
           <div>
-            <strong>UK Civil Service Success Profiles:</strong> Assessed against Civil Service Behaviours framework (Level 3 / Level 4 — HEO/SEO &amp; Grade 7). Each statement is formatted in high-scoring STAR methodology (Situation, Task, Action, Result) calibrated to ~250 words.
+            <strong>UK Civil Service Success Profiles:</strong> Calibrated to Level 3 / Level 4 (HEO, SEO &amp; Grade 7) Behaviours in structured STAR format (~250 words per statement).
           </div>
         </div>
-        <div class="star-container">
-          ${starHtml}
-        </div>
+        <div class="star-container">${starHtml}</div>
       `;
 
       actionsLeftEl.innerHTML = `
-        <button type="button" class="btn-modal-action primary" onclick="copyAllStarBehaviors()">📋 Copy All 4 STAR Statements</button>
-        <button type="button" class="btn-modal-action" onclick="downloadAllStarBehaviors()">💾 Download (.txt)</button>
-        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Civil Service Jobs Portal &nearr;</a>
+        <button type="button" class="btn-modal-action primary" onclick="copyAllStarBehaviors()">${SVG_COPY} Copy All 4 STARs</button>
+        <button type="button" class="btn-modal-action" onclick="downloadAllStarBehaviors()">${SVG_DOWNLOAD} Download .txt</button>
+        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Civil Service Portal ${SVG_EXT}</a>
       `;
     } else {
       const gmapsUrl = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('Imperial Wharf Station, London SW6 2ZH')}&destination=${encodeURIComponent(job.org + ', ' + job.postcode + ', London')}&travelmode=transit`;
       bodyEl.innerHTML = `
         <div class="email-paper">
-          <h3 style="font-family:var(--serif); font-size:1.3rem; margin-bottom:8px;">${escapeHtml(job.title)}</h3>
-          <p style="font-size:0.85rem; color:var(--mute); margin-bottom:14px;">${escapeHtml(job.org)} &middot; ${escapeHtml(job.area)}, ${escapeHtml(job.postcode)}</p>
-          
-          <div style="background:var(--paper-subtle); border:1px solid var(--hairline); padding:12px; margin-bottom:14px; font-size:0.83rem;">
-            <strong>Door-to-door transit from Imperial Wharf (SW6 2ZH):</strong><br>
-            ${escapeHtml(job.transit)} (${job.distance_miles} miles)
+          <div class="focus-metrics" style="margin-top:0;">
+            <div class="metric-cell">
+              <div class="metric-label">Remuneration</div>
+              <div class="metric-value salary">${escapeHtml(job.salary_display)}</div>
+              <div class="metric-sub">${escapeHtml(job.contract)}</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-label">From SW6</div>
+              <div class="metric-value">${escapeHtml(shortTime)}</div>
+              <div class="metric-sub">${job.distance_miles} miles</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-label">Closes</div>
+              <div class="metric-value">${escapeHtml(closeFull)}</div>
+              <div class="metric-sub">${escapeHtml(job.postcode)}</div>
+            </div>
           </div>
 
-          <h4 style="font-size:0.75rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--mute); margin-bottom:6px;">Role Scope</h4>
-          <p style="font-size:0.86rem; line-height:1.55; margin-bottom:14px;">${escapeHtml(job.summary)}</p>
+          <div class="focus-route" style="margin-top:12px;">
+            <div class="focus-route-text">${SVG_ROUTE}<span><strong>Door-to-door from Imperial Wharf:</strong> ${escapeHtml(job.transit)}</span></div>
+            <a class="route-maps-link" href="${gmapsUrl}" target="_blank" rel="noopener">Maps &nearr;</a>
+          </div>
 
-          <h4 style="font-size:0.75rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent-home); margin-bottom:6px;">Why Gurmeet Fits</h4>
-          <p style="font-size:0.86rem; line-height:1.55; margin-bottom:16px;">${escapeHtml(job.why_fit)}</p>
+          <div style="font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--mute); margin:14px 0 5px;">Role Overview</div>
+          <p class="focus-summary" style="font-size:0.86rem;">${escapeHtml(job.summary)}</p>
+
+          <div class="focus-fit" style="margin-bottom:0; font-size:0.84rem;">
+            <span class="focus-fit-label">Why Gurmeet Fits</span>
+            ${escapeHtml(job.why_fit)}
+          </div>
         </div>
       `;
       actionsLeftEl.innerHTML = `
-        <button type="button" class="btn-modal-action primary" onclick="switchAppTab('cover')">📄 View Cover Letter</button>
-        <button type="button" class="btn-modal-action" onclick="switchAppTab('email')">✉️ View Email</button>
-        <a class="btn-modal-action" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Careers Portal &nearr;</a>
-        <a class="btn-modal-action" href="${gmapsUrl}" target="_blank" rel="noopener">Google Maps &nearr;</a>
+        <button type="button" class="btn-modal-action primary" onclick="switchAppTab('cover')">${SVG_DOC} Cover Letter</button>
+        <button type="button" class="btn-modal-action" onclick="switchAppTab('email')">${SVG_MAIL} Outreach Email</button>
+        <a class="btn-modal-action portal" href="${escapeHtml(job.apply_url)}" target="_blank" rel="noopener">Apply Portal ${SVG_EXT}</a>
       `;
     }
   }
@@ -3901,11 +4743,7 @@
       ta.select();
       const successful = document.execCommand('copy');
       document.body.removeChild(ta);
-      if (successful) {
-        showToast(successMsg);
-      } else {
-        showToast('Text copied to clipboard');
-      }
+      showToast(successful ? successMsg : 'Text copied to clipboard');
     } catch (err) {
       showToast('Text ready in memory');
     }
@@ -3914,7 +4752,7 @@
   function copyCurrentCoverLetter() {
     const job = JOBS.find(j => j.id === activeModalJobId);
     if (!job || !job.cover_letter) return;
-    copyToClipboard(job.cover_letter, `Copied cover letter for ${job.org} to clipboard!`);
+    copyToClipboard(job.cover_letter, `Copied cover letter for ${job.org}`);
   }
 
   function downloadCurrentCoverLetter() {
@@ -3933,27 +4771,27 @@
   function copyCurrentEmail() {
     const job = JOBS.find(j => j.id === activeModalJobId);
     if (!job || !job.email_body) return;
-    copyToClipboard(job.email_body, `Copied outreach email for ${job.org} to clipboard!`);
+    copyToClipboard(job.email_body, `Copied outreach email for ${job.org}`);
   }
 
   function copyCurrentSubject() {
     const job = JOBS.find(j => j.id === activeModalJobId);
     if (!job || !job.email_subject) return;
-    copyToClipboard(job.email_subject, `Copied email subject line to clipboard!`);
+    copyToClipboard(job.email_subject, `Copied email subject line`);
   }
 
   function copyStarBehavior(idx) {
     const job = JOBS.find(j => j.id === activeModalJobId);
     if (!job || !job.star_behaviors || !job.star_behaviors[idx]) return;
     const b = job.star_behaviors[idx];
-    copyToClipboard(b.text, `Copied "${b.title}" statement to clipboard!`);
+    copyToClipboard(b.text, `Copied "${b.title}" statement`);
   }
 
   function copyAllStarBehaviors() {
     const job = JOBS.find(j => j.id === activeModalJobId);
     if (!job || !job.star_behaviors) return;
     const formatted = job.star_behaviors.map(b => `${b.title}\n\n${b.text}`).join('\n\n---\n\n');
-    copyToClipboard(formatted, `Copied all 4 Civil Service STAR statements for ${job.org} to clipboard!`);
+    copyToClipboard(formatted, `Copied all 4 STAR statements for ${job.org}`);
   }
 
   function downloadAllStarBehaviors() {
@@ -3971,13 +4809,13 @@
     a.download = `Civil_Service_STAR_${job.id.toUpperCase()}_${job.org.replace(/[^a-zA-Z0-9]/g, '_')}.txt`;
     a.click();
     URL.revokeObjectURL(url);
-    showToast(`Downloaded Civil Service STAR statements for ${job.org}`);
+    showToast(`Downloaded STAR statements for ${job.org}`);
   }
 
   function exportShortlist() {
     const saved = JOBS.filter(j => savedJobIds.has(j.id));
     if (!saved.length) {
-      showToast('No opportunities shortlisted yet — star any role first!');
+      showToast('No opportunities shortlisted yet — star any role first');
       return;
     }
     const lines = [
@@ -3986,17 +4824,17 @@
       '',
       ...saved.map(j => `* **${j.org}** — ${j.title} (${j.category_label})\n  - Remuneration: ${j.salary_display} (${j.contract})\n  - Location: ${j.area}, ${j.postcode} (${j.distance_miles} mi from SW6)\n  - Commute: ${j.transit}\n  - Careers Portal: ${j.apply_url}\n`)
     ];
-    const text = lines.join('\n');
-    navigator.clipboard.writeText(text).then(() => {
-      showToast(`Copied ${saved.length} shortlisted opportunities to clipboard!`);
-    }).catch(() => {
-      showToast('Shortlist ready in memory');
-    });
+    copyToClipboard(lines.join('\n'), `Copied ${saved.length} shortlisted roles to clipboard`);
   }
 
   function resetFilters() {
     activeCategory = 'all';
-    document.getElementById('searchInput').value = '';
+    const inp = document.getElementById('searchInput');
+    inp.value = '';
+    const clearBtn = document.getElementById('searchClearBtn');
+    const kbd = document.getElementById('searchKbd');
+    if (clearBtn) clearBtn.style.display = 'none';
+    if (kbd) kbd.style.display = '';
     document.getElementById('distanceFilter').value = 'all';
     document.getElementById('sortSelect').value = 'distance';
     handleSortChange();
@@ -4005,6 +4843,7 @@
       btn.classList.toggle('active', isAll);
       btn.setAttribute('aria-selected', isAll ? 'true' : 'false');
     });
+    syncUrlHash('all');
     renderAll(true, true);
   }
 
@@ -4016,8 +4855,22 @@
       .replace(/"/g, '&quot;');
   }
 
-  // Keyboard navigation & Focus Trapping
+  // Close Live Boards dropdown on outside click
+  document.addEventListener('click', (e) => {
+    const dd = document.getElementById('feedsDropdown');
+    if (dd && dd.open && !dd.contains(e.target)) {
+      dd.removeAttribute('open');
+    }
+  });
+
+  // Keyboard shortcuts & Focus Trapping
   window.addEventListener('keydown', (e) => {
+    const dd = document.getElementById('feedsDropdown');
+    if (e.key === 'Escape' && dd && dd.open) {
+      dd.removeAttribute('open');
+      return;
+    }
+
     const drawerBackdrop = document.getElementById('jobDrawerBackdrop');
     if (drawerBackdrop && drawerBackdrop.classList.contains('open')) {
       if (e.key === 'Escape') {
@@ -4026,6 +4879,7 @@
         return;
       }
     }
+
     const backdrop = document.getElementById('appModalBackdrop');
     if (backdrop && backdrop.classList.contains('open')) {
       if (e.key === 'Escape') {
@@ -4034,7 +4888,6 @@
         return;
       }
 
-      // Focus trapping inside modal
       if (e.key === 'Tab') {
         const focusable = backdrop.querySelectorAll(
           'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
@@ -4053,7 +4906,6 @@
         return;
       }
 
-      // Decouple arrow keys from modal navigation when focusing text/inputs or text is selected
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
         const target = e.target;
         const isInteractiveText = target && (
@@ -4066,6 +4918,17 @@
           e.preventDefault();
           navigateAppModal(e.key === 'ArrowLeft' ? -1 : 1);
         }
+      }
+      return;
+    }
+
+    // Quick search shortcut '/'
+    if (e.key === '/' && !e.metaKey && !e.ctrlKey && !e.altKey) {
+      const tag = document.activeElement ? document.activeElement.tagName : '';
+      if (tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+        e.preventDefault();
+        const inp = document.getElementById('searchInput');
+        if (inp) inp.focus();
       }
     }
   });

@@ -134,7 +134,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-11-05
 - **Location**: Euston / Bloomsbury, Camden (NW1 2BE) — 4.08 mi from SW6
 - **Commute Route**: 24 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Warren Street + 4 min walk
-- **Direct Vacancy Application**: [https://wellcome.wd3.myworkdayjobs.com/en-GB/Wellcome/job/London/Exhibitions-Project-Manager_R-003539](https://wellcome.wd3.myworkdayjobs.com/en-GB/Wellcome/job/London/Exhibitions-Project-Manager_R-003539)
+- **Direct Vacancy Application**: [https://wellcomecollection.org/about-us](https://wellcomecollection.org/about-us)
 
 #### ✉️ Draft Speculative / Outreach Email
 **To**: `jobs@wellcome.org`  
@@ -994,7 +994,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-10-30
 - **Location**: Woodford Green, Redbridge (IG8 0TP) — 13.08 mi from SW6
 - **Commute Route**: 55 min — Overground to Shepherd's Bush (9 min) + Central Line to Woodford (38 min) + 8 min walk
-- **Direct Vacancy Application**: [https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-e49e07b3-0a77-41ff-8d1a-312a38458201](https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-e49e07b3-0a77-41ff-8d1a-312a38458201)
+- **Direct Vacancy Application**: [https://teaching-vacancies.service.gov.uk/organisations/trinity-catholic-high-school](https://teaching-vacancies.service.gov.uk/organisations/trinity-catholic-high-school)
 
 #### ✉️ Draft Speculative / Outreach Email
 **To**: `recruitment@tchs.org.uk`  
@@ -1360,7 +1360,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-11-06
 - **Location**: New Cross, Lewisham (SE14 5SF) — 6.06 mi from SW6
 - **Commute Route**: 28 min — Overground to Clapham Junction (5 min) + Overground to New Cross Gate (18 min) + 5 min walk
-- **Direct Vacancy Application**: [https://teaching-vacancies.service.gov.uk/jobs/history-teacher-haberdashers-hatcham-college-london](https://teaching-vacancies.service.gov.uk/jobs/history-teacher-haberdashers-hatcham-college-london)
+- **Direct Vacancy Application**: [https://www.habstrustsouth.org.uk/Join-Us/](https://www.habstrustsouth.org.uk/Join-Us/)
 
 #### ✉️ Draft Speculative / Outreach Email
 **To**: `hatchamrecruitment@habstrustfederation.org.uk`  
@@ -1421,7 +1421,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-11-02
 - **Location**: Hendon, Barnet (NW4 1NA) — 8.87 mi from SW6
 - **Commute Route**: 39 min — Overground to West Brompton (3 min) + Northern Line to Hendon Central (30 min) + 240 bus
-- **Direct Vacancy Application**: [https://teaching-vacancies.service.gov.uk/jobs/ks4-coordinator-for-english-boys-school-hasmonean-high-school-for-boys-london](https://teaching-vacancies.service.gov.uk/jobs/ks4-coordinator-for-english-boys-school-hasmonean-high-school-for-boys-london)
+- **Direct Vacancy Application**: [https://teaching-vacancies.service.gov.uk/organisations/hasmonean-high-school-for-boys](https://teaching-vacancies.service.gov.uk/organisations/hasmonean-high-school-for-boys)
 
 #### ✉️ Draft Speculative / Outreach Email
 **To**: `recruitment@hasmonean.co.uk`  
@@ -1604,7 +1604,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-11-20
 - **Location**: Waterloo / Lambeth, Lambeth (SE1 8QW) — 3.78 mi from SW6
 - **Commute Route**: 21 min — Overground to Clapham Junction (5 min) + SWR fast train to London Waterloo (8 min) + 8 min walk
-- **Direct Vacancy Application**: [https://thechildrensliteracycharity.org.uk/could-you-be-an-expert-tutor/](https://thechildrensliteracycharity.org.uk/could-you-be-an-expert-tutor/)
+- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/the-childrens-literacy-charity](https://www.charityjob.co.uk/jobs/the-childrens-literacy-charity)
 
 #### ✉️ Draft Speculative / Outreach Email
 **To**: `recruitment@theclc.org.uk`  
@@ -1726,7 +1726,7 @@ Gurmeet Kaur
 - **Application Deadline**: 2026-11-18
 - **Location**: Waterloo, Southwark (SE1 8QW) — 3.78 mi from SW6
 - **Commute Route**: 21 min — Overground to Clapham Junction (5 min) + SWR fast train to London Waterloo (8 min) + 8 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/organisation/clpe](https://www.charityjob.co.uk/organisation/clpe)
+- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/clpe](https://www.charityjob.co.uk/jobs/clpe)
 
 #### ✉️ Draft Speculative / Outreach Email
 **To**: `recruitment@clpe.org.uk`  
