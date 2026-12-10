@@ -6534,30 +6534,26 @@ Gurmeet Kaur
 
 ---
 
-### [TUT-29] Anne Frank Trust UK — Operations and Engagement Assistant
-- **Remuneration**: £28,850 / yr (Full-Time · Permanent)
-- **Match Rating**: 9.0 / 10 (Top Match)
-- **Application Deadline**: 2026-12-09
-- **Location**: Camden Town, Camden (NW1 8NP) — 4.85 mi from SW6
-- **Commute Route**: 31 min — Overground to West Brompton, District Line to Victoria, Victoria Line to Euston / Warren Street + 6 min walk
-- **Direct Vacancy Application**: [https://www.charityjob.co.uk/jobs/anne-frank-trust-uk/operations-and-engagement-assistant/1092163](https://www.charityjob.co.uk/jobs/anne-frank-trust-uk/operations-and-engagement-assistant/1092163)
+### [TUT-37] Ealing Alternative Provision — Reintegration Coordinator
+- **Remuneration**: £35,236 – £36,174 / yr (Full-Time · Permanent · Term-Time)
+- **Match Rating**: 8.8 / 10 (Strong Fit)
+- **Application Deadline**: 2027-01-04
+- **Location**: West Ealing, Ealing (W13 0LR) — 6.95 mi from SW6
+- **Commute Route**: 50 min — Overground to Shepherd’s Bush, Central Line to Ealing Broadway, E1 bus to Drayton Green + 5 min walk
+- **Direct Vacancy Application**: [https://schoolsjobs.ealing.gov.uk/job/997838](https://schoolsjobs.ealing.gov.uk/job/997838)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@annefrank.org.uk`  
-**Subject**: `Application: Operations and Engagement Assistant — Gurmeet Kaur`
+#### ✉️ Draft Speculative / Outreach Email (Verified Desk)
+**To**: `recruitment@eap.ealing.sch.uk`\
+**Subject**: `Application for Reintegration Coordinator (RC-EAP-021226) — Gurmeet Kaur`
 
 ```text
-Dear Anne Frank Trust UK Selection Panel,
+Dear Ealing Alternative Provision Recruitment Team,
 
-I am writing to express my strong interest in the Operations and Engagement Assistant opportunity at Anne Frank Trust UK.
+I would like to apply for the Reintegration Coordinator role (RC-EAP-021226). My experience teaching secondary English and Humanities and coordinating education programmes at Museums Victoria has taught me to work with school partners and plan learning around what pupils need to participate.
 
-With four years as Producer of Education Programs at Museums Victoria, classroom experience teaching Secondary Humanities and English, a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE, and an MA in Poetry (Birch Family Scholar) from UEA, I am passionate about widening educational opportunity and youth engagement.
+I am relocating to London from Melbourne in February 2027 and would welcome a conversation about the start date. Please find my application form and supporting statement attached.
 
-I bring hands-on programme coordination, inclusive facilitation, and strong impact evaluation directly relevant to Operations and Engagement Assistant at Anne Frank Trust UK.
-
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is at https://gurmeet-kaur.com, and my CV is attached for your consideration.
-
-Warm regards,
+Kind regards,
 
 Gurmeet Kaur
 Melbourne, Australia
@@ -6571,18 +6567,18 @@ Melbourne, Australia
 Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
 Selection Panel
-Anne Frank Trust UK
-Camden Town, London NW1 8NP
+Ealing Alternative Provision
+Compton Close, London W13 0LR
 
 Dear Selection Panel,
 
-Re: Operations and Engagement Assistant
+Re: Reintegration Coordinator (RC-EAP-021226)
 
-I am writing to apply for Operations and Engagement Assistant at Anne Frank Trust UK. Widening educational access and empowering young people sits at the core of my work, and I am eager to bring my classroom and public-programming experience to supporting anti-prejudice secondary-school workshops and youth engagement during the Anne Frank Trust UK's 80th anniversary year.
+As a qualified secondary teacher in English and Humanities, I understand how important it is for a pupil returning to mainstream education to know what the next step looks like. I am interested in the Reintegration Coordinator role because it brings together classroom practice, work with families and schools, and the practical follow-through pupils need to sustain a transition.
 
-Over four years as Producer of Education Programs at Museums Victoria—alongside teaching Secondary Humanities and English—I designed and evaluated large-scale youth outreach, curriculum enrichment, and community-access initiatives for under-represented cohorts. Supported by my BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and UEA MA in Poetry (Birch Family Scholar), I balance safeguarding-conscious facilitation with meticulous project coordination and measurable impact evaluation.
+For four years at Museums Victoria, I produced education and community programmes with school and community partners. That work meant agreeing what each partner could deliver, listening to feedback from teachers and participants, and adapting activities when a plan was not working. In the classroom, I used feedback to adjust teaching and give pupils clearer ways into a task. I would bring those habits to reintegration meetings, agreeing clear responsibilities and review dates and making sure pupils and families can shape the plan.
 
-I am relocating from Melbourne to London in February 2027. I would welcome the opportunity to discuss how I can contribute to Anne Frank Trust UK.
+I am relocating from Melbourne to London in February 2027 and would be glad to discuss start dates. I would welcome the chance to explain how my teaching and programme coordination could support Ealing pupils as they return to mainstream school.
 
 Yours sincerely,
 
@@ -8461,30 +8457,26 @@ Coordinating a multi-partner public symposium on migration, civic belonging, and
 
 ---
 
-### [GOV-23] CPRE, the countryside charity — Policy and Advocacy Officer
+### [GOV-23] CPRE, the countryside charity — Policy & Advocacy Officer
 - **Remuneration**: £36,000 – £42,000 / yr (Full-Time · Permanent)
 - **Match Rating**: 8.7 / 10 (Strong Fit)
 - **Application Deadline**: 2026-12-14
-- **Location**: Southwark / Waterloo, Lambeth (SE1 7TP) — 2.7 mi from SW6
-- **Commute Route**: 27 min — Overground to Clapham Junction, South Western Railway to Waterloo + 8 min walk to Southwark
-- **Direct Vacancy Application**: [https://www.cpre.org.uk/about-us/jobs/policy-and-advocacy-officer/](https://www.cpre.org.uk/about-us/jobs/policy-and-advocacy-officer/)
+- **Location**: South Bank / Waterloo, Lambeth (SE1 7PB) — 3.32 mi from SW6
+- **Commute Route**: 25 min — Overground to Clapham Junction, South Western Railway to Waterloo + 5 min walk to County Hall
+- **Direct Vacancy Application**: [https://talent.sage.hr/jobs/1a0f15ac-b695-4c65-96c5-910e5691496a](https://talent.sage.hr/jobs/1a0f15ac-b695-4c65-96c5-910e5691496a)
 
-#### ✉️ Draft Speculative / Outreach Email (Inferred Desk)
-**To**: `recruitment@cpre.org.uk`  
-**Subject**: `Application: Policy and Advocacy Officer — Gurmeet Kaur`
+#### ✉️ Draft Speculative / Outreach Email (Named Contact)
+**To**: `clairec@cpre.org.uk`\
+**Subject**: `Enquiry about Policy & Advocacy Officer (PAO) — Gurmeet Kaur`
 
 ```text
-Dear CPRE, the countryside charity Selection Panel,
+Dear Claire Convallaria,
 
-I am writing to express my strong interest in the Policy and Advocacy Officer opportunity at CPRE, the countryside charity.
+I am interested in the Policy & Advocacy Officer role (PAO) and would be grateful to know which area of the Landscapes and Land Use programme the new officer would take on first. My studies in International Relations and History at LSE and my work bringing research and stakeholder perspectives into public programmes at Museums Victoria have drawn me to the role.
 
-Combining Upper Second Class Honours (2:1) in International Relations and History from LSE, an MA in Poetry (Birch Family Scholar) from UEA, and four years leading evidence-based public programmes and multi-stakeholder consultations at Museums Victoria, I bring sharp policy analysis and persuasive briefing skills to Policy and Advocacy Officer.
+I am relocating to London from Melbourne in February 2027. I will submit my application through the Sage HR portal.
 
-I thrive on translating complex research and community evidence into clear strategic recommendations, stakeholder coalitions, and public-facing communications.
-
-I am relocating from Melbourne to London in February 2027. I would be glad to discuss interview arrangements. My portfolio is at https://gurmeet-kaur.com, and my CV is attached for your consideration.
-
-Warm regards,
+Kind regards,
 
 Gurmeet Kaur
 Melbourne, Australia
@@ -8499,13 +8491,13 @@ Gurmeetkaur31392@gmail.com | https://gurmeet-kaur.com
 
 Selection Panel
 CPRE, the countryside charity
-Southwark / Waterloo, London SE1 7TP
+Sustainable Ventures, County Hall, Belvedere Road, London SE1 7PB
 
 Dear Selection Panel,
 
-Re: Policy and Advocacy Officer
+Re: Policy & Advocacy Officer
 
-I am writing to apply for Policy and Advocacy Officer at CPRE, the countryside charity. My background bridges rigorous public-policy analysis with frontline education and cultural leadership, making me eager to contribute directly to shaping national policy briefs and parliamentary advocacy for CPRE, the countryside charity.
+I am writing to apply for Policy & Advocacy Officer at CPRE, the countryside charity. My background bridges rigorous public-policy analysis with frontline education and cultural leadership, making me eager to contribute directly to shaping national policy briefs and parliamentary advocacy for CPRE, the countryside charity.
 
 Holding a BSc in International Relations and History (Upper Second Class Honours, 2:1) from LSE and an MA in Poetry (Birch Family Scholar) from UEA, I have spent over four years at Museums Victoria translating practitioner surveys, demographic equity data, and stakeholder consultations into persuasive briefings, strategic roadmaps, and public narratives—including producing the 'Threads' animation and editing 'Culture Makers' (2025). My Secondary Humanities teaching experience further anchors my drafting in real-world public outcomes and inclusive coalition-building.
 

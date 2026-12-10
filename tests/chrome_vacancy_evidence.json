@@ -48,13 +48,6 @@
     "outcome": "live",
     "source": "automated_chrome"
   },
-  "tut-29": {
-    "url": "https://www.charityjob.co.uk/jobs/anne-frank-trust-uk/operations-and-engagement-assistant/1092163",
-    "observed_at": "2026-12-09T23:52:45.970315+00:00",
-    "outcome": "inconclusive",
-    "source": "automated_chrome",
-    "detail": "This job is closed."
-  },
   "tut-30": {
     "url": "https://www.charityjob.co.uk/jobs/caxton-youth-organisation/senior-youth-worker/1091297",
     "observed_at": "2026-12-09T23:52:45.203Z",
@@ -67,7 +60,7 @@
   },
   "tut-31": {
     "url": "https://www.charityjob.co.uk/jobs/echo/youth-worker/1092855",
-    "observed_at": "2026-12-09T23:52:44.976Z",
+    "observed_at": "2026-12-10T00:12:35.515Z",
     "closes_at": "2027-01-05T16:00:00+00:00",
     "employer": "ECHO",
     "title": "Youth Worker",
@@ -77,7 +70,7 @@
   },
   "tut-32": {
     "url": "https://www.charityjob.co.uk/jobs/everyone-s-invited/impact-insight-manager/1092725",
-    "observed_at": "2026-12-09T23:52:45.550Z",
+    "observed_at": "2026-12-10T00:12:35.499Z",
     "closes_at": "2026-12-31T09:00:00+00:00",
     "employer": "Everyone's Invited",
     "title": "Impact & Insight Manager",
