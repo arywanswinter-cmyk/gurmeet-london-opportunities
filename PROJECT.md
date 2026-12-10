@@ -69,6 +69,14 @@ python3 -m tests.run_chrome_review observations.json
 
 The command writes `suite-report.json` and `next-observations.json` in a new directory. Use `--output-dir` to name the new directory. It still creates the checklist when the suite reports inconclusive links and returns exit code `2` for that outcome. An empty checklist lets the workflow run without updating the evidence. An invalid import stops the workflow before the tests run.
 
+To recheck a Chrome checklist, refresh the evidence, and run the same workflow in one step, use the `--recheck-chrome` option.
+
+```sh
+python3 -m tests.run_chrome_review next-observations.json --recheck-chrome
+```
+
+The option opens the checklist URLs in a temporary visible Chrome profile and saves the new results as `observations.json` in the run directory. A CharityJob advert earns live evidence when Chrome renders the exact vacancy URL, the matching title and employer, an enabled application button, and a future closing time. An access check, missing evidence, or expired deadline produces an inconclusive observation. These observations go through the same dated evidence import before the full suite runs.
+
 The vacancy check fails on a confirmed missing or closed vacancy, or a redirect that loses the direct vacancy page. It reports unresolved access errors as inconclusive, including when the browser cannot start and there is no usable dated evidence. The full runner exits with code `1` for failures or errors and code `2` when the only remaining issue is inconclusive verification. Use `--json-report` to save live and manual verification details for each vacancy.
 
 After updating the HTML or Markdown, refresh both Desktop mirrors and confirm matching SHA-256 hashes.

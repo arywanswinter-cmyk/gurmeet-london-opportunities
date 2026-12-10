@@ -145,7 +145,7 @@ def find_chrome():
     return None
 
 
-def probe_browser(urls, *, regular_chrome=False):
+def probe_browser(urls, *, regular_chrome=False, capture_evidence=False):
     """Render fallback requests in a temporary Chrome profile, with no sign-in."""
     node = shutil.which('node')
     chrome = find_chrome()
@@ -154,9 +154,12 @@ def probe_browser(urls, *, regular_chrome=False):
     script = Path(__file__).with_name('chrome_vacancy_probe.mjs')
     command = [node, str(script), chrome]
     worker_budget = 14
+    if regular_chrome or capture_evidence:
+        command.append('regular' if regular_chrome else 'headless')
     if regular_chrome:
-        command.append('regular')
         worker_budget = 32
+    if capture_evidence:
+        command.append('--capture-evidence')
     try:
         with subprocess.Popen(
             command, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
@@ -286,7 +289,7 @@ def manual_chrome_rejection(job, row, record, now):
     if rejection:
         return rejection
     if record.get('outcome') == 'inconclusive':
-        return 'the latest manual Chrome observation was inconclusive'
+        return record.get('detail') or 'the latest Chrome observation was inconclusive'
     return None
 
 

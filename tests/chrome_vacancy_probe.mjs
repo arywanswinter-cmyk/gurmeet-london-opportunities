@@ -19,6 +19,31 @@ const FRAME_SNAPSHOT = `(() => ({
   text: (document.body?.innerText || '').trim().slice(0, 24_000),
 }))()`;
 
+function readVacancyEvidence() {
+  const article = document.querySelector('article.article-job-detail');
+  const heading = article?.querySelector('h1.job-title');
+  const summary = heading?.closest('.job-summary');
+  const visible = (element) => element?.checkVisibility?.({ checkOpacity: true, checkVisibilityCSS: true })
+    && !element.closest('[hidden], [aria-hidden="true"], [inert]');
+  if (!summary || !visible(heading)) return null;
+
+  const employer = Array.from(summary.querySelectorAll('a[href*="/organisation/"]'))
+    .find((link) => visible(link) && link.innerText.trim());
+  const application = Array.from(summary.querySelectorAll('button[id="ApplyButton"]'))
+    .find((button) => visible(button) && !button.matches(':disabled')
+      && !button.closest('[aria-disabled="true"]')
+      && ['Apply Now', 'How to apply'].includes(button.innerText.trim()));
+
+  return {
+    url: location.href,
+    title: heading.innerText.trim(),
+    employer: employer?.innerText.trim() || '',
+    application_button: application?.innerText.trim() || '',
+    text: article.innerText.trim(),
+    observed_at: new Date().toISOString(),
+  };
+}
+
 async function browserEndpoint(profile, stopped) {
   const deadline = performance.now() + STARTUP_TIMEOUT;
   while (performance.now() < deadline) {
@@ -86,7 +111,7 @@ async function connect(socket) {
   return { send, events };
 }
 
-async function probe(browser, url, regular) {
+async function probe(browser, url, regular, captureEvidence) {
   const result = { status: 0, url, title: '', text: '', content_type: '', error: null };
   const pageTimeout = regular ? REGULAR_PAGE_TIMEOUT : PAGE_TIMEOUT;
   const deadline = performance.now() + pageTimeout;
@@ -120,6 +145,7 @@ async function probe(browser, url, regular) {
       result.content_type = response.mimeType;
       result.title = '';
       result.text = '';
+      delete result.vacancy_evidence;
       previousText = undefined;
       receivedAt = performance.now();
     });
@@ -148,6 +174,13 @@ async function probe(browser, url, regular) {
           && previousText === page.text;
         const settled = receivedAt && performance.now() - receivedAt >= SETTLE_TIME;
         if (result.error || fileLoaded || (rendered && settled)) {
+          if (captureEvidence && rendered && settled && !result.error && result.status >= 200 && result.status < 300) {
+            const { result: evidenceSnapshot } = await send('Runtime.evaluate', {
+              expression: `(${readVacancyEvidence})()`, returnByValue: true,
+            });
+            const { url: observedUrl, ...evidence } = evidenceSnapshot.value ?? {};
+            if (observedUrl === result.url) result.vacancy_evidence = evidence;
+          }
           ready = true;
           break;
         }
@@ -166,13 +199,13 @@ async function probe(browser, url, regular) {
   return result;
 }
 
-async function checkAll(browser, urls, regular) {
+async function checkAll(browser, urls, regular, captureEvidence) {
   const results = new Map();
   let next = 0;
   async function worker() {
     while (next < urls.length) {
       const url = urls[next++];
-      results.set(url, await probe(browser, url, regular));
+      results.set(url, await probe(browser, url, regular, captureEvidence));
     }
   }
   await Promise.all(Array.from({ length: Math.min(WORKERS, urls.length) }, worker));
@@ -180,11 +213,13 @@ async function checkAll(browser, urls, regular) {
 }
 
 async function main() {
-  const [chromeExecutable, mode = 'headless'] = process.argv.slice(2);
+  const [chromeExecutable, mode = 'headless', evidenceFlag] = process.argv.slice(2);
   if (!chromeExecutable) throw new Error('Pass the Chrome or Chromium executable path');
   if (mode !== 'headless' && mode !== 'regular') throw new Error('Expected Chrome mode headless or regular');
+  if (evidenceFlag && evidenceFlag !== '--capture-evidence') throw new Error('Expected --capture-evidence or no flag');
   if (typeof WebSocket !== 'function') throw new Error('The browser probe requires Node.js 22 or newer');
   const regular = mode === 'regular';
+  const captureEvidence = evidenceFlag === '--capture-evidence';
   let input = '';
   for await (const chunk of process.stdin.setEncoding('utf8')) input += chunk;
   const urls = JSON.parse(input);
@@ -225,7 +260,7 @@ async function main() {
     });
     socket = new WebSocket(await browserEndpoint(profile, () => failure));
     browser = await connect(socket);
-    const results = await checkAll(browser, [...new Set(urls)], regular);
+    const results = await checkAll(browser, [...new Set(urls)], regular, captureEvidence);
     if (failure === 'Chrome probe interrupted') throw new Error(failure);
     return results;
   } finally {
