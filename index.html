@@ -1132,6 +1132,29 @@
   .row-meta-line span {
     white-space: nowrap;
   }
+  .applied-check {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 7px;
+    min-height: 26px;
+    margin-top: 3px;
+    color: var(--ink-secondary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.3;
+    cursor: pointer;
+  }
+  .applied-check input {
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    accent-color: var(--salary-ink);
+    cursor: pointer;
+  }
+  .applied-check input:checked + span {
+    color: var(--salary-ink);
+  }
   .meta-star-pill {
     font-size: 0.63rem;
     font-weight: 600;
@@ -1263,6 +1286,7 @@
   @media (max-width: 767px) {
     .desk-only-lbl { display: none !important; }
     .mob-only-inline { display: inline !important; }
+    .applied-check { min-height: 32px; }
 
     .table-wrapper {
       background: var(--bg-canvas);
@@ -2746,6 +2770,7 @@
         <div class="app-modal-kicker" id="modalKicker">Curator &amp; Museum &middot; Target Dossier</div>
         <h2 class="app-modal-title" id="modalOrgTitle">Victoria and Albert Museum — Assistant Curator</h2>
         <div class="app-modal-meta" id="modalMeta"></div>
+        <div id="modalApplied"></div>
       </div>
       <button type="button" class="app-modal-close" onclick="closeAppModal()" aria-label="Close dossier modal">&times;</button>
     </header>
@@ -9197,6 +9222,8 @@
   let activeCategory = 'all';
   let selectedJobId = null;
   let savedJobIds = new Set();
+  const appliedJobIds = new Set();
+  const APPLIED_STORAGE_PREFIX = 'gurmeet_applied_v1:';
   let searchTimer = null;
   let mobileView = 'list';
   let activeModalJobId = null;
@@ -9528,6 +9555,41 @@
         savedJobIds = new Set(arr);
       }
     } catch (e) {}
+  }
+
+  function loadAppliedStatus() {
+    try {
+      JOBS.forEach(({ id }) => {
+        if (localStorage.getItem(APPLIED_STORAGE_PREFIX + id) === '1') appliedJobIds.add(id);
+      });
+    } catch (e) {}
+  }
+
+  function renderAppliedCheckbox(job) {
+    return `<label class="applied-check" onclick="event.stopPropagation()">
+      <input type="checkbox" data-applied-job="${job.id}" aria-label="Applied for ${escapeHtml(job.title)} at ${escapeHtml(job.org)}" onchange="setJobApplied(this.dataset.appliedJob, this.checked)" ${appliedJobIds.has(job.id) ? 'checked' : ''}>
+      <span>Applied</span>
+    </label>`;
+  }
+
+  function syncAppliedStatus(id, applied) {
+    if (applied) appliedJobIds.add(id);
+    else appliedJobIds.delete(id);
+
+    document.querySelectorAll('[data-applied-job]').forEach(checkbox => {
+      if (checkbox.dataset.appliedJob === id) checkbox.checked = applied;
+    });
+  }
+
+  function setJobApplied(id, applied) {
+    syncAppliedStatus(id, applied);
+    try {
+      const key = APPLIED_STORAGE_PREFIX + id;
+      if (applied) localStorage.setItem(key, '1');
+      else localStorage.removeItem(key);
+    } catch (e) {
+      showToast('This browser could not save your Applied status');
+    }
   }
 
   function toggleSaveJob(id, e) {
@@ -9868,6 +9930,7 @@
                     <span class="mob-card-chevron" aria-hidden="true">&rsaquo;</span>
                   </span>
                 </div>
+                ${renderAppliedCheckbox(j)}
               </div>
             </div>
           </th>
@@ -10076,6 +10139,7 @@
 
       <h2 class="focus-title">${escapeHtml(job.title)}</h2>
       <div class="focus-org">${escapeHtml(job.org)}</div>
+      ${renderAppliedCheckbox(job)}
 
       <div class="focus-metrics">
         <div class="metric-cell">
@@ -10157,6 +10221,7 @@
     }
 
     document.getElementById('drawerBody').innerHTML = `
+      ${renderAppliedCheckbox(job)}
       <div class="focus-metrics" style="margin-top:0;">
         <div class="metric-cell">
           <div class="metric-label">Remuneration</div>
@@ -10269,6 +10334,7 @@
 
     document.getElementById('modalKicker').textContent = `${job.org} · ${job.category_label}`;
     document.getElementById('modalOrgTitle').textContent = job.title;
+    document.getElementById('modalApplied').innerHTML = renderAppliedCheckbox(job);
     const modalUrg = getUrgencyInfo(job.deadline);
     document.getElementById('modalMeta').innerHTML = `
       <span class="modal-salary-pill"><span class="desk-only-lbl">${escapeHtml(job.salary_display)}</span><span class="mob-only-inline">${escapeHtml(sal.mainPlain)}</span></span>
@@ -10644,8 +10710,15 @@
 
   window.addEventListener('hashchange', handleHashChange);
 
+  window.addEventListener('storage', (event) => {
+    if (event.key?.startsWith(APPLIED_STORAGE_PREFIX)) {
+      syncAppliedStatus(event.key.slice(APPLIED_STORAGE_PREFIX.length), localStorage.getItem(event.key) === '1');
+    }
+  });
+
   window.addEventListener('DOMContentLoaded', () => {
     loadSavedStatus();
+    loadAppliedStatus();
     initMap();
     renderAll(false);
     handleHashChange();
