@@ -491,6 +491,15 @@
     color: #ffffff;
   }
 
+  .shortlist-transfer {
+    padding: 8px clamp(12px, 2vw, 24px);
+    border-bottom: 1px solid var(--hairline);
+    color: var(--mute);
+    font-size: 0.80rem;
+  }
+  .shortlist-transfer [hidden] { display: none; }
+  .shortlist-transfer button:not([hidden]) + span:not(:empty) { margin-left: 8px; }
+
   .toolbar-controls {
     display: flex;
     align-items: center;
@@ -2626,6 +2635,11 @@
       <button type="button" class="cat-btn shortlist-tab" data-cat="saved" onclick="setCategory('saved')" role="tab" aria-selected="false">
         <span class="star-glyph" aria-hidden="true">&#9733;</span> Shortlist <span class="cat-count" id="count-saved">0</span>
       </button>
+    </div>
+
+    <div class="shortlist-transfer" id="shortlistTransfer" hidden>
+      <button type="button" class="btn-secondary" id="shortlistTransferButton" onclick="openShortlistOnline()" hidden>Open shortlist online</button>
+      <span id="shortlistTransferNotice" role="status"></span>
     </div>
 
     <div class="toolbar-controls" id="toolbarControls">
@@ -9222,6 +9236,11 @@
   let activeCategory = 'all';
   let selectedJobId = null;
   let savedJobIds = new Set();
+  const SAVED_STORAGE_KEY = 'gurmeet_saved_targets_v2';
+  const PUBLISHED_DIRECTORY_URL = 'https://arywanswinter-cmyk.github.io/gurmeet-london-opportunities/';
+  const SHORTLIST_TRANSFER_PREFIX = 'shortlist-transfer=';
+  const LISTING_ID_FORMAT = /^(?:mus|art|tut|sch|gov|uni)-\d{2}$/;
+  const currentListingIds = new Set(JOBS.map(({ id }) => id));
   const appliedJobIds = new Set();
   const APPLIED_STORAGE_PREFIX = 'gurmeet_applied_v1:';
   let searchTimer = null;
@@ -9374,6 +9393,12 @@
   function handleHashChange() {
     const raw = (window.location.hash || '').replace(/^#\/?/, '').trim().toLowerCase();
     if (!raw) return;
+
+    if (raw.startsWith(SHORTLIST_TRANSFER_PREFIX) &&
+        window.location.origin + window.location.pathname === PUBLISHED_DIRECTORY_URL) {
+      importShortlist(raw.slice(SHORTLIST_TRANSFER_PREFIX.length));
+      return;
+    }
 
     const validCats = ['all', 'museum', 'arts', 'school', 'tutor', 'policy', 'uni', 'saved'];
     if (validCats.includes(raw)) {
@@ -9549,11 +9574,8 @@
 
   function loadSavedStatus() {
     try {
-      const raw = localStorage.getItem('gurmeet_saved_targets_v2');
-      if (raw) {
-        const arr = JSON.parse(raw);
-        savedJobIds = new Set(arr);
-      }
+      const stored = JSON.parse(localStorage.getItem(SAVED_STORAGE_KEY));
+      savedJobIds = new Set(Array.isArray(stored) ? stored : []);
     } catch (e) {}
   }
 
@@ -9603,7 +9625,7 @@
       showToast('Saved to shortlist');
     }
     try {
-      localStorage.setItem('gurmeet_saved_targets_v2', JSON.stringify(Array.from(savedJobIds)));
+      localStorage.setItem(SAVED_STORAGE_KEY, JSON.stringify(Array.from(savedJobIds)));
     } catch (e) {}
 
     // When NOT in 'saved' category view, mutate DOM in-place to avoid table/map disruption
@@ -9857,6 +9879,7 @@
     renderTable(filtered, focusedElementId);
     renderMap(filtered, flyMap, fitAllCategory);
     renderFocusCard(filtered.find(j => j.id === selectedJobId) || null, isMobilePin);
+    renderShortlistTransfer();
 
     if (map) {
       setTimeout(() => map.invalidateSize(), 50);
@@ -10602,6 +10625,51 @@
     copyToClipboard(lines.join('\n'), `Copied ${saved.length} shortlisted roles to clipboard`);
   }
 
+  function renderShortlistTransfer() {
+    const localCopy = window.location.protocol === 'file:';
+    const unavailable = [...savedJobIds].filter(id => !currentListingIds.has(id));
+    document.getElementById('shortlistTransfer').hidden = activeCategory !== 'saved' || (!localCopy && !unavailable.length);
+    document.getElementById('shortlistTransferButton').hidden = !localCopy;
+    document.getElementById('shortlistTransferNotice').textContent = unavailable.length
+      ? `Saved listings no longer in this directory (${unavailable.join(', ')}).`
+      : '';
+  }
+
+  function openShortlistOnline() {
+    const ids = [...savedJobIds];
+    if (!ids.length) {
+      showToast('No starred jobs to transfer');
+      return;
+    }
+    if (!ids.every(id => LISTING_ID_FORMAT.test(id))) {
+      showToast('This shortlist contains an unreadable listing ID');
+      return;
+    }
+    // The fragment carries only IDs and is omitted from HTTP requests.
+    window.open(`${PUBLISHED_DIRECTORY_URL}#${SHORTLIST_TRANSFER_PREFIX}${ids.join(',')}`, '_blank', 'noopener,noreferrer');
+  }
+
+  function importShortlist(payload) {
+    const ids = payload.split(',');
+    syncUrlHash('saved');
+    if (ids.length <= 600 && ids.every(id => LISTING_ID_FORMAT.test(id))) {
+      const incoming = new Set(ids);
+      const unchanged = savedJobIds.size === incoming.size && [...incoming].every(id => savedJobIds.has(id));
+      if (unchanged || !savedJobIds.size || window.confirm(`Replace the ${savedJobIds.size} saved jobs on this site with the ${incoming.size} jobs from the local copy?`)) {
+        try {
+          localStorage.setItem(SAVED_STORAGE_KEY, JSON.stringify([...incoming]));
+          savedJobIds = incoming;
+          showToast(`Shortlist copied from the local page (${incoming.size})`);
+        } catch (e) {
+          showToast('This browser could not save the transferred shortlist');
+        }
+      }
+    } else {
+      showToast('This shortlist transfer link is invalid');
+    }
+    setCategory('saved');
+  }
+
   function resetFilters() {
     activeCategory = 'all';
     const inp = document.getElementById('searchInput');
@@ -10711,7 +10779,10 @@
   window.addEventListener('hashchange', handleHashChange);
 
   window.addEventListener('storage', (event) => {
-    if (event.key?.startsWith(APPLIED_STORAGE_PREFIX)) {
+    if (event.key === SAVED_STORAGE_KEY) {
+      loadSavedStatus();
+      renderAll();
+    } else if (event.key?.startsWith(APPLIED_STORAGE_PREFIX)) {
       syncAppliedStatus(event.key.slice(APPLIED_STORAGE_PREFIX.length), localStorage.getItem(event.key) === '1');
     }
   });
